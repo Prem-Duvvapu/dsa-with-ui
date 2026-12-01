@@ -1,0 +1,26 @@
+{
+  "finished": "2026-12-01T05:28:29.978603+00:00",
+  "services": [
+    {
+      "label": "backend",
+      "pid": 152680,
+      "verifiedCwd": "/home/prem/dsa-p8",
+      "verifiedCommand": "java -jar backend/target/dsa-backend-1.0.0.jar",
+      "signal": "SIGTERM"
+    },
+    {
+      "label": "frontend",
+      "pid": 152815,
+      "verifiedCwd": "/home/prem/dsa-p8/frontend",
+      "verifiedCommand": "node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 5180 --strictPort",
+      "signal": "SIGTERM"
+    }
+  ],
+  "portsFree": [
+    8923,
+    5180
+  ],
+  "jarSha256": "1f33231836a25d2266855b3ca261b848b316f74338e04084a47c333aecd7b3b5",
+  "targetFilesMatchingJar": 1114,
+  "sourceHashesUnchanged": true
+}

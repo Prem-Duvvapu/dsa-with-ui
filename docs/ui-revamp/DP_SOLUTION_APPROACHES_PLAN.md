@@ -1,6 +1,21 @@
 # DP solution approaches: implementation and UX plan
 
-## Current verification checkpoint — 2026-11-30
+## Current verification checkpoint — 2026-12-01
+
+Edit Distance merged #243 / `b18eed6`. Exact-head push/PR CI46579878948/46579964701
+and post-merge CI46580206014 pass. Inventory26/56 verified/merged,29 planned,1 different
+formulation. The long-helper prerequisite now passes11 focused and8,428 backend tests
+(500 unchanged skips),432 unchanged golden checks,1,940 identical normalized existing
+approach payloads,1,078 frontend tests/build,223 Node guards,36 representative live
+executions and6 directly inspected screenshots. [Verification](dp-approaches/long-tracing/VERIFICATION.md)
+records hashes, mutation proof, exclusions and limitations. Exact-head CI gates helper
+publication; it adds no candidate and no public long-valued problem.
+
+Distinct Subsequences remains planned until this prerequisite merges and its own actual
+source/runtime/API/browser gates pass. Proposed limits are not accepted limits yet.
+Broader source/dependency, D6/D7, device/human, performance and release gates stay open.
+
+## Edit Distance verification checkpoint — 2026-11-30
 
 The owner resumed the completion goal after the prior LPS publication/stop. LPS merged
 in #242 / `1e4636f`, with exact-head and post-merge CI44679571531 passing. Edit Distance

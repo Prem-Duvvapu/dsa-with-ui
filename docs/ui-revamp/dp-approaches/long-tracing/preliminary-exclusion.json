@@ -1,0 +1,7 @@
+{
+  "excluded": [
+    "after-preliminary-excluded.log"
+  ],
+  "reason": "An early external AFTER harness launch overlapped Maven incremental recompilation. It exited immediately with NoClassDefFoundError for DsaApplication before starting a context or capturing payloads. No preliminary data was accepted. Final AFTER capture ran after Maven exited and strict before/after equality passed.",
+  "applicationOrSourceFixClaim": false
+}
