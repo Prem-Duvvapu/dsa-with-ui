@@ -2379,6 +2379,24 @@ Full build, live proof and publication remain separately gated; see the LPS pack
 verification record when those gates complete. This repairs one owner's metadata, not
 all remaining generic catalogue declarations.
 
+### RCA-073 metadata follow-up — 2026-11-30 Edit Distance full-table storage
+
+Edit Distance likewise inherited generic O(N*K) time/O(N) space despite allocating the
+whole source/target prefix matrix. Registration and canonical metadata fail two intended
+checks before this package. Its owner now states O(M*N) time and auxiliary space for
+nonempty visualizer inputs, with the exact base-inclusive bound, scalar output and
+excluded animation/bookkeeping storage stated separately. Source, execution, examples,
+input spec and14-character cap are preserved; only this owner's metadata changes.
+
+Ten accepted focused tests verify registry/catalogue/detail/nested/default/custom/full/
+delta identity and complexity together, alongside independent ordered-index alignment
+answers, explicit edit-operation BFS, exact source execution, real child order/cache/
+stack/anchors, nonzero empty-prefix bases, refusals and honest truncation. A preliminary
+metadata-switch placement compile error is retained/excluded; the accepted run uses
+stable corrected source hashes. Full/local live/publication gates are separate and
+recorded in docs/ui-revamp/dp-approaches/edit-distance/VERIFICATION.md. Other generic
+catalogue complexity declarations remain outside this owner's repair.
+
 ## RCA-074 — A phone input echo had labels but no readable values
 
 - **Status:** fixed and merged in #238 / `6548b87`; exact-head and post-merge CI pass.
@@ -2399,3 +2417,27 @@ all remaining generic catalogue declarations.
   `evidence/paired-input/` records the before/after measurements and bounded screenshots.
 - **Scope:** readable short input echoes, not full long-value disclosure, every device,
   native zoom, screen-reader or whole-layout certification.
+
+
+## RCA-075 — Legacy evidence could bypass a mandatory rollout gate
+
+- **Discovered:** 2026-11-30 independent review of Edit Distance's evidence admission.
+- **Symptom:** the inventory status writer OR-ed old generic verification routes before
+  the mandatory LCS/LPS/Edit Distance routes. A same-ID legacy-shaped proof could return
+  true early, admitting a candidate even when its required API/sampler/recovery/navigation
+  evidence was missing. Those legacy files do not currently exist for these owners;
+  review does not claim a real existing row was falsely promoted.
+- **Cause:** helper-level rejection tests did not exercise a competing true predecessor
+  in the actual status expression. Testing the new positive branch with all old gates
+  false proved wiring, but not exclusivity.
+- **Fix:** derive mandatory owners from their authored profile cases and route them
+  exclusively through their own complete proof. Unrelated generic and climbing-pilot
+  paths retain their previous behavior. No application, backend trace, source, budget,
+  dependency or live browser-probe bytes change for this fix.
+- **RED-first guard:** six failures/25 controls in the actual writer/routing before the
+  fix cover each mandatory profile with generic-true/own-false and own-true/no-legacy
+  cases. All219 Node evidence tests then pass, including positive complete admission,
+  unrelated fallback and pilot controls. Independent re-review confirms the real writer
+  calls the exclusive route. This is stronger admission logic, not proof by itself that
+  a browser ran; captured real exits, artifact identity and actual image review remain
+  required. Package verification is in dp-approaches/edit-distance/VERIFICATION.md.

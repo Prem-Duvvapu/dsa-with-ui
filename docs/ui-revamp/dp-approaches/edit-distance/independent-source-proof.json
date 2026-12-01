@@ -1,0 +1,26 @@
+[
+  {
+    "form": "recursion",
+    "sourceOrCanonicalOwnerSha256": "c4fd244ac244c8935a137a7665e320826081270b1b43634686e44f1ac428ada8",
+    "cases": 1080,
+    "result": "1080 independent source cases passed",
+    "context": "Complete standalone resource, unchanged Java code including marker comments.",
+    "oracle": "Exhaustive ordered-index alignments cross-checked with generic shortest paths; binary length<=3 also actual-string BFS. Extra100 larger canonical cases use shortest paths. Public-source checks beyond UI caps do not authorize larger visualizer inputs."
+  },
+  {
+    "form": "memoization",
+    "sourceOrCanonicalOwnerSha256": "7e7419c62840099826a701d387ce388fcf44ca9929fd0206a06aa70cf4198946",
+    "cases": 1086,
+    "result": "1086 independent source cases passed",
+    "context": "Complete standalone resource, unchanged Java code including marker comments.",
+    "oracle": "Exhaustive ordered-index alignments cross-checked with generic shortest paths; binary length<=3 also actual-string BFS. Extra100 larger canonical cases use shortest paths. Public-source checks beyond UI caps do not authorize larger visualizer inputs."
+  },
+  {
+    "form": "canonical",
+    "sourceOrCanonicalOwnerSha256": "890a41049145a3ab32fd4783df58f1cb82dd1d77c342ff86905c6ed95fbb8f78",
+    "cases": 1186,
+    "result": "1186 independent source cases passed",
+    "context": "Unchanged complete displayed method enclosed only in public Solution class; no helper injection. Not standalone displayed class.",
+    "oracle": "Exhaustive ordered-index alignments cross-checked with generic shortest paths; binary length<=3 also actual-string BFS. Extra100 larger canonical cases use shortest paths. Public-source checks beyond UI caps do not authorize larger visualizer inputs."
+  }
+]

@@ -2,7 +2,22 @@
 
 Prepared: 2026-10-05. Inspected main: `dad2640`, merged PR #191.
 
-### Current execution checkpoint — 2026-11-20
+### Current execution checkpoint — 2026-11-30
+
+Edit Distance's full local/source/API/browser/inventory gates pass, with26/56 locally
+verified candidates and the previous25 merged. Exact-head CI gates publication; see the
+[verification record](dp-approaches/edit-distance/VERIFICATION.md). Its canonical algorithm,
+source, spec and examples stay exact; full-table complexity is intentionally corrected.
+The shared evidence writer now requires mandatory string-owner proofs exclusively.
+
+Continue toward the full objective after this medium package merges. Distinct Subsequences
+first needs genuine long-valued instrumentation rather than narrowing its authored type.
+The proposed helper prerequisite must preserve existing int callers and registry-derived
+old trace payloads. Its candidate implementation follows on a separate branch. These
+packages do not close remaining source/dependency, human/device, performance or final
+acceptance/release/rollback gates.
+
+#### Previous LPS verification checkpoint — 2026-11-20
 
 LPS's implementation, full local suites, package/startup, API/browser proof, screenshots
 and inventory reconciliation pass. The pre-publication snapshot is 25/56 locally verified,

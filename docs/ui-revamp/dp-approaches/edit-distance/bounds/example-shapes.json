@@ -1,0 +1,115 @@
+{
+  "basis": "Proposed recurrence arithmetic checked by independent monotone index-alignment enumeration; no production execution",
+  "cases": [
+    {
+      "word1": "cat",
+      "word2": "cut",
+      "independentAlignmentAnswer": 1,
+      "memoShape": {
+        "answer": 1,
+        "calls": 12,
+        "branches": 5,
+        "hits": 2,
+        "evaluations": 10,
+        "events": 43
+      },
+      "recursionShape": {
+        "answer": 1,
+        "calls": 14,
+        "branches": 7,
+        "hits": 0,
+        "evaluations": 14,
+        "events": 51
+      }
+    },
+    {
+      "word1": "abc",
+      "word2": "xyz",
+      "independentAlignmentAnswer": 3,
+      "memoShape": {
+        "answer": 3,
+        "calls": 28,
+        "branches": 9,
+        "hits": 12,
+        "evaluations": 16,
+        "events": 95
+      },
+      "recursionShape": {
+        "answer": 3,
+        "calls": 94,
+        "branches": 31,
+        "hits": 0,
+        "evaluations": 94,
+        "events": 315
+      }
+    },
+    {
+      "word1": "horse",
+      "word2": "ros",
+      "independentAlignmentAnswer": 3,
+      "memoShape": {
+        "answer": 3,
+        "calls": 28,
+        "branches": 11,
+        "hits": 10,
+        "evaluations": 18,
+        "events": 97
+      },
+      "recursionShape": {
+        "answer": 3,
+        "calls": 77,
+        "branches": 34,
+        "hits": 0,
+        "evaluations": 77,
+        "events": 267
+      }
+    },
+    {
+      "word1": "kitten",
+      "word2": "sitting",
+      "independentAlignmentAnswer": 3,
+      "memoShape": {
+        "answer": 3,
+        "calls": 98,
+        "branches": 37,
+        "hits": 48,
+        "evaluations": 50,
+        "events": 333
+      }
+    },
+    {
+      "word1": "intention",
+      "word2": "execution",
+      "independentAlignmentAnswer": 5,
+      "memoShape": {
+        "answer": 5,
+        "calls": 76,
+        "branches": 29,
+        "hits": 36,
+        "evaluations": 40,
+        "events": 259
+      }
+    },
+    {
+      "word1": "aba",
+      "word2": "aca",
+      "independentAlignmentAnswer": 1,
+      "memoShape": {
+        "answer": 1,
+        "calls": 12,
+        "branches": 5,
+        "hits": 2,
+        "evaluations": 10,
+        "events": 43
+      },
+      "recursionShape": {
+        "answer": 1,
+        "calls": 14,
+        "branches": 7,
+        "hits": 0,
+        "evaluations": 14,
+        "events": 51
+      }
+    }
+  ]
+}

@@ -210,3 +210,74 @@ test('independent references match authored examples and zero/base/boundary cont
   assert.equal(oracle('frog-jump-k-distance',{heights:[0,999,0],k:2}),0);
   assert.equal(oracle('frog-jump-k-distance',{heights:[0,999,0],k:1}),1998);
 });
+test('Edit Distance cannot borrow a complete generic matrix without its own API and string evidence',()=>{
+  const docs=documents();
+  for(const doc of Object.values(docs))for(const row of doc.rows){row.problemId='edit-distance';row.rootCount=1;row.allStateCoordinatesVisible=true;}
+  assert.equal(verified(docs,'edit-distance','edit-distance'),false);
+});
+test('Edit Distance admits only its complete same-build own proof with real roots and navigation',()=>{
+  const complete=()=>{
+    const docs=documents();
+    for(const doc of Object.values(docs))for(const row of doc.rows){row.problemId='edit-distance';row.rootCount=1;row.allStateCoordinatesVisible=true;}
+    Object.assign(docs,require('./edit-distance-evidence-fixture.cjs')());return docs;
+  };
+  const check=docs=>verified(docs,'edit-distance','edit-distance');
+  assert.equal(check(complete()),true);
+  for(const mutate of [
+    docs=>{delete docs['navigation-results.json'];},
+    docs=>{delete docs['sampler-api-results.json'];},
+    docs=>{delete docs['api-results.json'];},
+    docs=>{delete docs['input-recovery-results.json'];},
+    docs=>{docs['firefox-maximum-zoom1.json'].rows[0].rootCount=0;},
+    docs=>{docs['firefox-maximum-zoom1.json'].rows[0].allStateCoordinatesVisible=false;},
+    docs=>{docs['navigation-results.json'].rows[0].reverseCanonicalEmptyMapResetsDirtyDraft=false;},
+    docs=>{docs['input-recovery-results.json'].rows[0].canonicalAlternateRetainedWhenMemoSelected=false;}
+  ]) {const docs=complete();mutate(docs);assert.equal(check(docs),false);}
+});
+function mandatoryOwners(){
+  return ['lcs','lps','edit-distance'].flatMap(folder=>require(`./${folder}-cases.cjs`).cases.map(candidate=>({id:candidate.id,folder})));
+}
+function writtenStatus(problemId,{legacy=false,own=false,pilot=false,teaching=false}={}){
+  const context={__dirname,process:{env:{}},require};
+  vm.runInNewContext(script,context);
+  const legacyCalls=[],ownCalls=[],profile=mandatoryOwners().find(candidate=>candidate.id===problemId);
+  Object.assign(context,{detail:{approaches:[{},{}]},problem:{id:problemId},verifiedPilot:pilot,
+    verifiedTeachingComparison:teaching,reviewed:new Map([[problemId,{plannedForms:['recursion','memoization','tabulation']}]]),
+    candidateUiVerified:id=>{legacyCalls.push(['legacy',id]);return legacy;},
+    requestedCandidateUiVerified:id=>{legacyCalls.push(['requested',id]);return legacy;},
+    linearGridCandidateUiVerified:(id,folder)=>{ownCalls.push([id,folder]);return Boolean(profile&&id===profile.id&&folder===profile.folder&&own);}});
+  const start=source.indexOf('alternativeStatus:')+'alternativeStatus:'.length;
+  const end=source.indexOf(',\n      alternativeSafetyBounds:',start);
+  assert(start>0&&end>start);
+  vm.runInNewContext('result='+source.slice(start,end),context);
+  return {status:context.result,legacyCalls,ownCalls};
+}
+test('Edit Distance status writer actually invokes its own completed-proof gate',()=>{
+  const result=writtenStatus('edit-distance',{own:true});
+  assert.equal(result.status,'backend-and-UI-candidate-verified; family rollout pending');
+  assert(result.ownCalls.some(([id,folder])=>id==='edit-distance'&&folder==='edit-distance'));
+});
+for(const {id,folder} of mandatoryOwners()){
+  test(`${folder} mandatory own proof cannot be bypassed by a successful legacy gate`,()=>{
+    const result=writtenStatus(id,{legacy:true,own:false});
+    assert.equal(result.status,'backend-pilot; UI pending');
+    assert.deepEqual(result.legacyCalls,[]);
+    assert.deepEqual(result.ownCalls,[[id,folder]]);
+  });
+  test(`${folder} complete own proof admits without consulting legacy gates`,()=>{
+    const result=writtenStatus(id,{legacy:true,own:true});
+    assert.equal(result.status,'backend-and-UI-candidate-verified; family rollout pending');
+    assert.deepEqual(result.legacyCalls,[]);
+    assert.deepEqual(result.ownCalls,[[id,folder]]);
+  });
+}
+test('unrelated owners retain their existing generic fallback behavior',()=>{
+  assert.equal(writtenStatus('frog-jump',{legacy:true}).status,'backend-and-UI-candidate-verified; family rollout pending');
+  assert.equal(writtenStatus('frog-jump').status,'backend-pilot; UI pending');
+});
+test('the existing climbing-stairs pilot branches retain precedence',()=>{
+  const teaching=writtenStatus('climbing-stairs',{pilot:true,teaching:true});
+  assert.equal(teaching.status,'backend-and-UI-teaching-comparison-pilot-verified; family rollout pending');
+  assert.deepEqual(teaching.legacyCalls,[]);assert.deepEqual(teaching.ownCalls,[]);
+  assert.equal(writtenStatus('climbing-stairs',{pilot:true}).status,'backend-and-UI-pilot-verified; family rollout pending');
+});

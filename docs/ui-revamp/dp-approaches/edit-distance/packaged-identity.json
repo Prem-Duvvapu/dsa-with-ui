@@ -1,0 +1,42 @@
+{
+  "generated": "2026-11-30T19:10:58.837113+00:00",
+  "base": "1e4636fb8914fea9189bf1dd565fe73cafb13263",
+  "jar": "/home/prem/dsa-p8/backend/target/dsa-backend-1.0.0.jar",
+  "jarSha256": "9b622bcfdfdba9cae382fccdb2a95a9b98adf741bf9be87dd26ef2a0033650f0",
+  "targetJarFilesEqual": true,
+  "targetFileCount": 1114,
+  "classCount": 623,
+  "resourceCount": 491,
+  "preservedGoldenCount": 431,
+  "preservedOtherSourceFiles": [
+    "backend/src/main/java/com/dsa/ui/tracer/impl/EditDistanceTracer.java",
+    "backend/src/main/java/com/dsa/ui/approach/RecursiveDpExecution.java",
+    "backend/src/main/resources/statements/edit-distance.json"
+  ],
+  "allPreserved": true,
+  "editDistanceAlternativeSourceHashes": {
+    "recursion": "c4fd244ac244c8935a137a7665e320826081270b1b43634686e44f1ac428ada8",
+    "memoization": "7e7419c62840099826a701d387ce388fcf44ca9929fd0206a06aa70cf4198946"
+  },
+  "packagedAt": "2026-11-30T19:01:54.227953+00:00",
+  "limits": "Exact tested local backend/frontend identities. Public binary and broader acceptance separate.",
+  "frontend": {
+    "sourceHashes": {
+      "frontend/src/hooks/useProblemSession.js": "bc78da8e3b3129e9054b9a90f2725fac09d8095e656fe6bf870a1dcb38ad8ff7",
+      "frontend/src/hooks/useProblemSession.stringApproaches.test.jsx": "adc8eab6292ea85b6c6f71d7724eb48a1d7c09befa16c96c9cbb51a767b04abe",
+      "frontend/src/workspace/ApproachSelector.strings.test.jsx": "d795636956bfd8d8d3766f63ca683691c6429b0b822832c76d0f5856c7866f29"
+    },
+    "assets": [
+      {
+        "file": "index-BW7qIb8i.js",
+        "bytes": 396175,
+        "sha256": "ca5b4215f7b9b9a9786098c8cfa73123d0d83e433520af0815f8f743c81c910d"
+      },
+      {
+        "file": "index-DL2roZqZ.css",
+        "bytes": 99092,
+        "sha256": "eb4f6bec44a27d20c1b4344ebae01871fcd0d3575962dc49cc3d2ee9324b1fe7"
+      }
+    ]
+  }
+}

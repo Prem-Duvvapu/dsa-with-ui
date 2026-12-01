@@ -1,6 +1,31 @@
 # DP solution approaches: implementation and UX plan
 
-## Current verification checkpoint — 2026-11-20
+## Current verification checkpoint — 2026-11-30
+
+The owner resumed the completion goal after the prior LPS publication/stop. LPS merged
+in #242 / `1e4636f`, with exact-head and post-merge CI44679571531 passing. Edit Distance
+now passes its local implementation, source, build, live and review gates on
+`feat/edit-distance-approaches`, preserving canonical source/runtime/spec/examples and
+correcting its full-table complexity. Recursion/memoization/canonical caps are 3/7/14;
+smaller own examples are explicit rather than clipped from the canonical examples.
+
+Evidence: RED registration/metadata2/2, accepted focused10, full backend8,417 with500
+unchanged skips, all432 golden checks/all431 fixture bytes unchanged, normal frontend
+1,056/93files plus build,219 Node guards,66 API requests,52 browser journeys and12
+inspected screenshots. Initial unchanged frontend readiness failures are retained and
+excluded; isolated15 cases and a complete rerun pass without test-setting changes.
+A separate inventory-routing defect is fixed RED6/31 and reviewed: generic legacy proof
+cannot bypass mandatory LCS/LPS/Edit Distance evidence. [Verification](dp-approaches/edit-distance/VERIFICATION.md)
+records actual hashes, source-compilation context, scope and exclusions.
+
+The pre-publication inventory has26/56 locally verified candidates,29 planned and one
+different formulation. The previous25 are merged; exact-head CI governs this package's
+publication, with GitHub recording the final outcome. The next prerequisite is genuine
+long-valued tracing support before Distinct Subsequences, preserving existing int callers
+and old trace bytes. No next implementation starts before this package merges. Broader
+source/dependency, D6/D7, human/device, performance and release/rollback gates remain open.
+
+## Historical LPS verification checkpoint — 2026-11-20
 
 LPS implementation and local verification are complete on `feat/lps-solution-approaches`,
 based on #241 / `dc1c04a`. Real recursion and nullable memoization preserve the existing
