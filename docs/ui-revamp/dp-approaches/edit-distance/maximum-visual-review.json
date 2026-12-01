@@ -1,0 +1,32 @@
+{
+  "generated": "2026-11-30T19:19:42.084678+00:00",
+  "reviewer": "root",
+  "screenshots": [
+    {
+      "file": "edit-distance-recursion-320-dark.png",
+      "sha256": "0acd896d79e5a05f6d9ed48fd3f7e117db54c870d1c8ac39bb0f21c77fa483dc",
+      "inspected": true
+    },
+    {
+      "file": "edit-distance-recursion-1366-light.png",
+      "sha256": "61225cf64403b0e2c41be9541c3e8e11b77c8537e8199914bc3f6ab4d8100347",
+      "inspected": true
+    },
+    {
+      "file": "edit-distance-memoization-320-dark.png",
+      "sha256": "8d8881c2e98f169f01c432a93b908d71afa5b7e6ab6936ec486f255021bd2482",
+      "inspected": true
+    },
+    {
+      "file": "edit-distance-memoization-1366-light.png",
+      "sha256": "7e0ad34ca5c20d1fc398a630f674daf7ccbc65f5ee8fa5fb829c9ccb719e35b1",
+      "inspected": true
+    }
+  ],
+  "observations": [
+    "All four PNGs viewed directly. Real root labels are visible; large trees require local horizontal/vertical panning.",
+    "This does not claim all94/148 nodes fit simultaneously on a phone.",
+    "Desktop recursion shows step315/315 and actual answer3. Memo base row visibly has nonzero insertion costs1through7, distinct from zero.",
+    "Selected screenshot inspection is separate from automated complete-node count, coordinate, root reachability and whole-page overflow checks."
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "backend": {
+    "registration-metadata-red": {
+      "tests": 2,
+      "failures": 2,
+      "errors": 0,
+      "skips": 0,
+      "terminal": "BUILD FAILURE"
+    },
+    "backend-focused": {
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "terminal": "BUILD SUCCESS"
+    },
+    "backend-full-clean": {
+      "tests": 8417,
+      "failures": 0,
+      "errors": 0,
+      "skips": 500,
+      "terminal": "BUILD SUCCESS"
+    },
+    "backend-golden": {
+      "tests": 432,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "terminal": "BUILD SUCCESS"
+    },
+    "preliminaryCompileAttempt": {
+      "file": "focused-preliminary.log",
+      "excluded": true,
+      "reason": "Wrong metadata switch placement, caught by independent review/compiler. Corrected before accepted unchanged-source focused/full gates."
+    },
+    "canonicalSourceContext": "Complete minDistance method, compiled with only an enclosing Solution class; no helper injection. Alternative sources are standalone Solution classes.",
+    "jarFreeze": {
+      "jar": "/home/prem/dsa-p8/backend/target/dsa-backend-1.0.0.jar",
+      "jarSha256": "9b622bcfdfdba9cae382fccdb2a95a9b98adf741bf9be87dd26ef2a0033650f0",
+      "targetJarFilesEqual": true,
+      "targetFileCount": 1114,
+      "classCount": 623,
+      "resourceCount": 491,
+      "preservedGoldenCount": 431,
+      "preservedOtherSourceFiles": [
+        "backend/src/main/java/com/dsa/ui/tracer/impl/EditDistanceTracer.java",
+        "backend/src/main/java/com/dsa/ui/approach/RecursiveDpExecution.java",
+        "backend/src/main/resources/statements/edit-distance.json"
+      ],
+      "allPreserved": true,
+      "editDistanceAlternativeSourceHashes": {
+        "recursion": "c4fd244ac244c8935a137a7665e320826081270b1b43634686e44f1ac428ada8",
+        "memoization": "7e7419c62840099826a701d387ce388fcf44ca9929fd0206a06aa70cf4198946"
+      }
+    },
+    "startup": {
+      "ownedProcessStopped": true,
+      "pid": 11595,
+      "ephemeralPort": 45847,
+      "status": 200,
+      "stats": {
+        "catalogued": 431,
+        "traced": 431,
+        "untraced": 0,
+        "duplicateIds": {},
+        "orphanedTracerIds": []
+      },
+      "exitCode": 143
+    },
+    "sourceUnchangedThroughAcceptedGates": true
+  },
+  "frontend": {
+    "cases": 1056,
+    "files": 93,
+    "failures": 0,
+    "skips": 0,
+    "status": {
+      "started": "2026-11-30T19:10:27.830154+00:00",
+      "pid": 86860,
+      "testCommand": [
+        "npx",
+        "vitest",
+        "run"
+      ],
+      "buildCommand": [
+        "npx",
+        "vite",
+        "build"
+      ],
+      "sourceHashesBefore": {
+        "frontend/src/hooks/useProblemSession.js": "bc78da8e3b3129e9054b9a90f2725fac09d8095e656fe6bf870a1dcb38ad8ff7",
+        "frontend/src/hooks/useProblemSession.stringApproaches.test.jsx": "adc8eab6292ea85b6c6f71d7724eb48a1d7c09befa16c96c9cbb51a767b04abe",
+        "frontend/src/workspace/ApproachSelector.strings.test.jsx": "d795636956bfd8d8d3766f63ca683691c6429b0b822832c76d0f5856c7866f29"
+      },
+      "testExit": 0,
+      "buildExit": 0,
+      "sourceHashesAfter": {
+        "frontend/src/hooks/useProblemSession.js": "bc78da8e3b3129e9054b9a90f2725fac09d8095e656fe6bf870a1dcb38ad8ff7",
+        "frontend/src/hooks/useProblemSession.stringApproaches.test.jsx": "adc8eab6292ea85b6c6f71d7724eb48a1d7c09befa16c96c9cbb51a767b04abe",
+        "frontend/src/workspace/ApproachSelector.strings.test.jsx": "d795636956bfd8d8d3766f63ca683691c6429b0b822832c76d0f5856c7866f29"
+      },
+      "sourceUnchanged": true,
+      "finished": "2026-11-30T19:14:04.506362+00:00"
+    }
+  },
+  "evidenceContractTests": 219,
+  "standaloneApiRequests": 66,
+  "preservation": {
+    "allUnchanged": true,
+    "goldenFiles": 431,
+    "otherSourceControls": 3,
+    "changed": []
+  },
+  "limits": "Build/API checks for current package; browser/final audit/inventory/publication separate.",
+  "browserJourneys": 52,
+  "navigationExecutions": 64,
+  "inspectedScreenshots": 12,
+  "inventoryContract": {
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "finished": "2026-11-30T19:27:48Z"
+  },
+  "postInventoryPackagedIdentityUnchanged": true
+}

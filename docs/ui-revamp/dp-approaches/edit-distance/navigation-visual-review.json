@@ -1,0 +1,54 @@
+{
+  "generated": "2026-11-30T19:24:32.660405+00:00",
+  "reviewer": "root",
+  "screenshots": [
+    {
+      "file": "chromium-1366-light-navigation-editor.png",
+      "sha256": "dcf030d56c2ab79bc462e9f67df150b48069c4f5faa9da78aae3b701fa86a108",
+      "inspected": true
+    },
+    {
+      "file": "chromium-1366-light-navigation-source.png",
+      "sha256": "0a90ac88a316e9ef9c8211b653c74d004971f3d6b7c5cbc68c1462da7ff474f4",
+      "inspected": true
+    },
+    {
+      "file": "chromium-320-dark-navigation-editor.png",
+      "sha256": "0dcc79f8407fccdae9980e09cb1bf9c66b3c0cbacb4f8ab649371c8f01d400cf",
+      "inspected": true
+    },
+    {
+      "file": "chromium-320-dark-navigation-source.png",
+      "sha256": "d1542df66ac02fd0cf860f42baf2c33ad5b8ccccf35ef3275442e8aaad5926b2",
+      "inspected": true
+    },
+    {
+      "file": "firefox-1366-light-navigation-editor.png",
+      "sha256": "502441894e919f67d0bb32a6ba5b498cbf638120611c4598448b3b435ef92ac0",
+      "inspected": true
+    },
+    {
+      "file": "firefox-1366-light-navigation-source.png",
+      "sha256": "fc57178242aa36849f3e9c63b1c523346f2388d42e1170634a81f009773d311d",
+      "inspected": true
+    },
+    {
+      "file": "firefox-320-dark-navigation-editor.png",
+      "sha256": "fff6e11b6c137caa1cfd294167d3db6c9fde66171574a33d4eee53117a19bd7c",
+      "inspected": true
+    },
+    {
+      "file": "firefox-320-dark-navigation-source.png",
+      "sha256": "9dc9ffa04863a306e8909d41cbb12a3683ec1c4a3e5e78153a5b55008f3b7ec2",
+      "inspected": true
+    }
+  ],
+  "observations": [
+    "All8PNGs viewed directly: Chromium/Firefox,320dark phone and1366light desktop, editor/source.",
+    "Committed echo is word1mn/word2cut; dirty editor keeps word1mn/word2zz. Desktop shows both editable fields and the focused second field.",
+    "The phone form needs normal vertical scrolling; the second input extends below this viewport. These captures do not claim both fields are visible simultaneously.",
+    "Source has readable14px code, active line12 and step3/125 narration, with local horizontal scrolling for long lines.",
+    "Desktop source views can crop the graph root above viewport; they certify source/readability, with full-node/root checks and maximum screenshots separately recorded.",
+    "No whole-project real-device/virtual-keyboard or screen-reader acceptance is implied."
+  ]
+}

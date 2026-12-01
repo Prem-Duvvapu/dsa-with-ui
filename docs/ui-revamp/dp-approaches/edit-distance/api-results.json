@@ -1,0 +1,517 @@
+{
+  "generated": "2026-11-30T19:10:00.378Z",
+  "realBackend": true,
+  "stats": {
+    "catalogued": 431,
+    "traced": 431,
+    "untraced": 0,
+    "duplicateIds": {},
+    "orphanedTracerIds": []
+  },
+  "rows": [
+    {
+      "problemId": "edit-distance",
+      "approachId": "recursion",
+      "label": "default",
+      "input": {
+        "word1": "cat",
+        "word2": "cut"
+      },
+      "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "answer": "1",
+      "calls": "14",
+      "cacheHits": "0",
+      "states": "10",
+      "rootCount": 1,
+      "steps": 51,
+      "fullBytes": 26151,
+      "deltaBytes": 16066,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "recursion",
+      "label": "maximum",
+      "input": {
+        "word1": "aaa",
+        "word2": "bbb"
+      },
+      "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "answer": "3",
+      "calls": "94",
+      "cacheHits": "0",
+      "states": "16",
+      "rootCount": 1,
+      "steps": 315,
+      "fullBytes": 161027,
+      "deltaBytes": 96216,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "recursion",
+      "label": "match",
+      "input": {
+        "word1": "aba",
+        "word2": "aba"
+      },
+      "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "answer": "0",
+      "calls": "4",
+      "cacheHits": "0",
+      "states": "4",
+      "rootCount": 1,
+      "steps": 17,
+      "fullBytes": 9407,
+      "deltaBytes": 6214,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "recursion",
+      "label": "zero-cache",
+      "input": {
+        "word1": "aba",
+        "word2": "aca"
+      },
+      "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "answer": "1",
+      "calls": "14",
+      "cacheHits": "0",
+      "states": "10",
+      "rootCount": 1,
+      "steps": 51,
+      "fullBytes": 26151,
+      "deltaBytes": 16066,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "recursion",
+      "label": "insertions",
+      "input": {
+        "word1": "a",
+        "word2": "abc"
+      },
+      "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "answer": "2",
+      "calls": "8",
+      "cacheHits": "0",
+      "states": "7",
+      "rootCount": 1,
+      "steps": 29,
+      "fullBytes": 14891,
+      "deltaBytes": 9424,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "recursion",
+      "label": "deletions",
+      "input": {
+        "word1": "abc",
+        "word2": "a"
+      },
+      "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "answer": "2",
+      "calls": "8",
+      "cacheHits": "0",
+      "states": "7",
+      "rootCount": 1,
+      "steps": 29,
+      "fullBytes": 14891,
+      "deltaBytes": 9424,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "default",
+      "input": {
+        "word1": "horse",
+        "word2": "ros"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "3",
+      "calls": "28",
+      "cacheHits": "10",
+      "states": "18",
+      "rootCount": 1,
+      "steps": 97,
+      "fullBytes": 134686,
+      "deltaBytes": 81111,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "maximum",
+      "input": {
+        "word1": "aaaaaaa",
+        "word2": "bbbbbbb"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "7",
+      "calls": "148",
+      "cacheHits": "84",
+      "states": "64",
+      "rootCount": 1,
+      "steps": 495,
+      "fullBytes": 1318638,
+      "deltaBytes": 793700,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "one-by-seven",
+      "input": {
+        "word1": "a",
+        "word2": "bbbbbbb"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "7",
+      "calls": "22",
+      "cacheHits": "6",
+      "states": "16",
+      "rootCount": 1,
+      "steps": 75,
+      "fullBytes": 87362,
+      "deltaBytes": 53748,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "seven-by-one",
+      "input": {
+        "word1": "aaaaaaa",
+        "word2": "b"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "7",
+      "calls": "22",
+      "cacheHits": "6",
+      "states": "16",
+      "rootCount": 1,
+      "steps": 75,
+      "fullBytes": 88218,
+      "deltaBytes": 53621,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "six-by-seven",
+      "input": {
+        "word1": "aaaaaa",
+        "word2": "bbbbbbb"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "7",
+      "calls": "127",
+      "cacheHits": "71",
+      "states": "56",
+      "rootCount": 1,
+      "steps": 425,
+      "fullBytes": 1024031,
+      "deltaBytes": 618712,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "seven-by-six",
+      "input": {
+        "word1": "aaaaaaa",
+        "word2": "bbbbbb"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "7",
+      "calls": "127",
+      "cacheHits": "71",
+      "states": "56",
+      "rootCount": 1,
+      "steps": 425,
+      "fullBytes": 1024842,
+      "deltaBytes": 619084,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "equal-seven",
+      "input": {
+        "word1": "abababa",
+        "word2": "abababa"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "0",
+      "calls": "8",
+      "cacheHits": "0",
+      "states": "8",
+      "rootCount": 1,
+      "steps": 33,
+      "fullBytes": 88337,
+      "deltaBytes": 47544,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "fitting-alternate",
+      "input": {
+        "word1": "kitten",
+        "word2": "sitting"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "3",
+      "calls": "98",
+      "cacheHits": "48",
+      "states": "50",
+      "rootCount": 1,
+      "steps": 333,
+      "fullBytes": 802536,
+      "deltaBytes": 476718,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "match",
+      "input": {
+        "word1": "aba",
+        "word2": "aba"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "0",
+      "calls": "4",
+      "cacheHits": "0",
+      "states": "4",
+      "rootCount": 1,
+      "steps": 17,
+      "fullBytes": 20325,
+      "deltaBytes": 12164,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "zero-cache",
+      "input": {
+        "word1": "aba",
+        "word2": "aca"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "1",
+      "calls": "12",
+      "cacheHits": "2",
+      "states": "10",
+      "rootCount": 1,
+      "steps": 43,
+      "fullBytes": 49222,
+      "deltaBytes": 29630,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "insertions",
+      "input": {
+        "word1": "a",
+        "word2": "abc"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "2",
+      "calls": "8",
+      "cacheHits": "1",
+      "states": "7",
+      "rootCount": 1,
+      "steps": 29,
+      "fullBytes": 25913,
+      "deltaBytes": 16066,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "memoization",
+      "label": "deletions",
+      "input": {
+        "word1": "abc",
+        "word2": "a"
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "answer": "2",
+      "calls": "8",
+      "cacheHits": "1",
+      "states": "7",
+      "rootCount": 1,
+      "steps": 29,
+      "fullBytes": 26029,
+      "deltaBytes": 16134,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "canonical",
+      "label": "default",
+      "input": {
+        "word1": "horse",
+        "word2": "ros"
+      },
+      "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+      "answer": "3",
+      "calls": null,
+      "cacheHits": null,
+      "states": null,
+      "rootCount": null,
+      "steps": 17,
+      "fullBytes": 24901,
+      "deltaBytes": 21981,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "canonical",
+      "label": "maximum",
+      "input": {
+        "word1": "aaaaaaaaaaaaaa",
+        "word2": "bbbbbbbbbbbbbb"
+      },
+      "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+      "answer": "14",
+      "calls": null,
+      "cacheHits": null,
+      "states": null,
+      "rootCount": null,
+      "steps": 198,
+      "fullBytes": 1500511,
+      "deltaBytes": 1465622,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "canonical",
+      "label": "match",
+      "input": {
+        "word1": "aba",
+        "word2": "aba"
+      },
+      "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+      "answer": "0",
+      "calls": null,
+      "cacheHits": null,
+      "states": null,
+      "rootCount": null,
+      "steps": 11,
+      "fullBytes": 13752,
+      "deltaBytes": 11900,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "canonical",
+      "label": "zero-cache",
+      "input": {
+        "word1": "aba",
+        "word2": "aca"
+      },
+      "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+      "answer": "1",
+      "calls": null,
+      "cacheHits": null,
+      "states": null,
+      "rootCount": null,
+      "steps": 11,
+      "fullBytes": 13794,
+      "deltaBytes": 11942,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "canonical",
+      "label": "insertions",
+      "input": {
+        "word1": "a",
+        "word2": "abc"
+      },
+      "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+      "answer": "2",
+      "calls": null,
+      "cacheHits": null,
+      "states": null,
+      "rootCount": null,
+      "steps": 5,
+      "fullBytes": 5871,
+      "deltaBytes": 5087,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    },
+    {
+      "problemId": "edit-distance",
+      "approachId": "canonical",
+      "label": "deletions",
+      "input": {
+        "word1": "abc",
+        "word2": "a"
+      },
+      "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+      "answer": "2",
+      "calls": null,
+      "cacheHits": null,
+      "states": null,
+      "rootCount": null,
+      "steps": 5,
+      "fullBytes": 5891,
+      "deltaBytes": 5107,
+      "independentAnswerMatches": true,
+      "fullDeltaEqual": true,
+      "sourceAndIdentityMatch": true
+    }
+  ]
+}

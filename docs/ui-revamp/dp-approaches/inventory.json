@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-20T05:07:44.100Z",
+  "generated": "2026-11-30T19:26:43.434Z",
   "stats": {
     "catalogued": 431,
     "traced": 431,
@@ -1144,17 +1144,89 @@
         "maxBytes": 2000000
       },
       "canonicalComplexity": {
-        "timeComplexity": "O(N * K)",
-        "timeExplanation": "Time Complexity: Optimal DP table state transitions.",
-        "timeWhy": "Dynamic Programming",
-        "spaceComplexity": "O(N)",
-        "spaceExplanation": "Space Complexity: 1D / 2D DP array space.",
-        "spaceWhy": "Memory",
-        "auxiliarySpace": "Auxiliary Space: O(N)",
-        "dataStructureSpace": "Memory"
+        "timeComplexity": "O(M * N)",
+        "timeExplanation": "M and N are the source and target lengths. Within the nonempty visualizer domain, fills every prefix pair once with constant work per cell; the exact base-inclusive bound is O((M+1)*(N+1)).",
+        "timeWhy": "Prefix edit-distance tabulation",
+        "spaceComplexity": "O(M * N)",
+        "spaceExplanation": "Retains the full (M+1) by (N+1) prefix table. The scalar output uses O(1); animation snapshots and visualization bookkeeping are excluded.",
+        "spaceWhy": "Full prefix table",
+        "auxiliarySpace": "Auxiliary Space: O(M * N)",
+        "dataStructureSpace": "Full DP table; scalar output"
       },
-      "alternativeStatus": "planned",
-      "alternativeSafetyBounds": "Not measured yet; canonical caps do not authorize exponential recursion."
+      "alternativeStatus": "backend-and-UI-candidate-verified; family rollout pending",
+      "alternativeSafetyBounds": "Published alternative bounds below; consult this problem's measurement evidence in the DP plan. Evidence for another problem does not certify these bounds.",
+      "publishedAlternativeInputSpecs": [
+        {
+          "id": "recursion",
+          "inputSpec": {
+            "fields": [
+              {
+                "constraints": {
+                  "maxLength": 3,
+                  "minLength": 1,
+                  "pattern": "[a-z]+",
+                  "patternHint": "Lowercase letters a-z only."
+                },
+                "defaultValue": "cat",
+                "help": "Up to three lowercase letters per word keeps every actual recursive call visible. Select Memoization for longer words.",
+                "label": "Word 1 (source)",
+                "name": "word1",
+                "type": "STRING"
+              },
+              {
+                "constraints": {
+                  "maxLength": 3,
+                  "minLength": 1,
+                  "pattern": "[a-z]+",
+                  "patternHint": "Lowercase letters a-z only."
+                },
+                "defaultValue": "cut",
+                "help": "Up to three lowercase letters per word keeps every actual recursive call visible. Select Memoization for longer words.",
+                "label": "Word 2 (target)",
+                "name": "word2",
+                "type": "STRING"
+              }
+            ],
+            "maxBytes": 2000000,
+            "maxSteps": 5000
+          }
+        },
+        {
+          "id": "memoization",
+          "inputSpec": {
+            "fields": [
+              {
+                "constraints": {
+                  "maxLength": 7,
+                  "minLength": 1,
+                  "pattern": "[a-z]+",
+                  "patternHint": "Lowercase letters a-z only."
+                },
+                "defaultValue": "horse",
+                "help": "Up to seven lowercase letters per word keeps the prefix memo trace within its budget; unvisited cells stay unknown.",
+                "label": "Word 1 (source)",
+                "name": "word1",
+                "type": "STRING"
+              },
+              {
+                "constraints": {
+                  "maxLength": 7,
+                  "minLength": 1,
+                  "pattern": "[a-z]+",
+                  "patternHint": "Lowercase letters a-z only."
+                },
+                "defaultValue": "ros",
+                "help": "Up to seven lowercase letters per word keeps the prefix memo trace within its budget; unvisited cells stay unknown.",
+                "label": "Word 2 (target)",
+                "name": "word2",
+                "type": "STRING"
+              }
+            ],
+            "maxBytes": 2000000,
+            "maxSteps": 5000
+          }
+        }
+      ]
     },
     {
       "id": "evaluate-boolean-expression",

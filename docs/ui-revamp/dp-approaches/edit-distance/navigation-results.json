@@ -1,0 +1,1459 @@
+{
+  "generated": "2026-11-30T19:23:40.358Z",
+  "realBackend": true,
+  "buildMode": "production-preview",
+  "servedBuild": {
+    "assets": [
+      "/assets/index-BW7qIb8i.js",
+      "/assets/index-DL2roZqZ.css"
+    ]
+  },
+  "localPackage": {
+    "packagedAt": "2026-11-30T19:01:54.227Z",
+    "sha256": "9b622bcfdfdba9cae382fccdb2a95a9b98adf741bf9be87dd26ef2a0033650f0"
+  },
+  "rows": [
+    {
+      "engine": "chromium",
+      "width": 320,
+      "theme": "dark",
+      "passed": true,
+      "screenshots": [
+        "chromium-320-dark-navigation-editor.png",
+        "chromium-320-dark-navigation-source.png"
+      ],
+      "warmRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:22:22.212Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:23.312Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:24.413Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "cat",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 51
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:25.516Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:26.612Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:27.713Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:28.813Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "uv",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:29.912Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:31.012Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "uv",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:32.112Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "mn"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "mn",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:33.217Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "waytoolong"
+          },
+          "status": 400,
+          "resolvedInput": null,
+          "sourceHash": null,
+          "stepCount": null
+        }
+      ],
+      "coldPartialRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:22:34.316Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:35.413Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        }
+      ],
+      "coldNoInputRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:22:36.513Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:37.614Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:38.712Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "cat",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 51
+        }
+      ],
+      "problemId": "edit-distance",
+      "bareRequestedDefaults": true,
+      "partialDefaultsBothDirections": true,
+      "reverseCanonicalEmptyMapResetsDirtyDraft": true,
+      "backForward": true,
+      "realPostBodyDelayPreservesLaterSecondEdit": true,
+      "rejectedLinkKeepsCommittedIdentity": true,
+      "currentSourceAndStep": true,
+      "coldCanonicalSummaryCannotSupplyUnknownRecursiveEditor": true,
+      "coldDetailReleaseFillsOnlyRequestedDefaults": true,
+      "coldNoInputResetRetiresOldDraftBeforeLateEdits": true,
+      "noOverflowOrPageErrors": true
+    },
+    {
+      "engine": "chromium",
+      "width": 1366,
+      "theme": "light",
+      "passed": true,
+      "screenshots": [
+        "chromium-1366-light-navigation-editor.png",
+        "chromium-1366-light-navigation-source.png"
+      ],
+      "warmRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:22:39.816Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:40.913Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:42.013Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "cat",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 51
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:43.112Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:44.213Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:45.313Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:46.412Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "uv",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:47.513Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:47.521Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "uv",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:49.712Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "mn"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "mn",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:50.813Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "waytoolong"
+          },
+          "status": 400,
+          "resolvedInput": null,
+          "sourceHash": null,
+          "stepCount": null
+        }
+      ],
+      "coldPartialRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:22:51.912Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:53.014Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        }
+      ],
+      "coldNoInputRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:22:54.113Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:55.212Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:22:56.312Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "cat",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 51
+        }
+      ],
+      "problemId": "edit-distance",
+      "bareRequestedDefaults": true,
+      "partialDefaultsBothDirections": true,
+      "reverseCanonicalEmptyMapResetsDirtyDraft": true,
+      "backForward": true,
+      "realPostBodyDelayPreservesLaterSecondEdit": true,
+      "rejectedLinkKeepsCommittedIdentity": true,
+      "currentSourceAndStep": true,
+      "coldCanonicalSummaryCannotSupplyUnknownRecursiveEditor": true,
+      "coldDetailReleaseFillsOnlyRequestedDefaults": true,
+      "coldNoInputResetRetiresOldDraftBeforeLateEdits": true,
+      "noOverflowOrPageErrors": true
+    },
+    {
+      "engine": "firefox",
+      "width": 320,
+      "theme": "dark",
+      "passed": true,
+      "screenshots": [
+        "firefox-320-dark-navigation-editor.png",
+        "firefox-320-dark-navigation-source.png"
+      ],
+      "warmRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:23:01.080Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:02.855Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:03.959Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "cat",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 51
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:05.055Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:06.157Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:07.255Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:08.357Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "uv",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:09.456Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:10.556Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "uv",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:11.654Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "mn"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "mn",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:12.755Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "waytoolong"
+          },
+          "status": 400,
+          "resolvedInput": null,
+          "sourceHash": null,
+          "stepCount": null
+        }
+      ],
+      "coldPartialRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:23:14.325Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:15.426Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        }
+      ],
+      "coldNoInputRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:23:16.528Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:17.625Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:18.726Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "cat",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 51
+        }
+      ],
+      "problemId": "edit-distance",
+      "bareRequestedDefaults": true,
+      "partialDefaultsBothDirections": true,
+      "reverseCanonicalEmptyMapResetsDirtyDraft": true,
+      "backForward": true,
+      "realPostBodyDelayPreservesLaterSecondEdit": true,
+      "rejectedLinkKeepsCommittedIdentity": true,
+      "currentSourceAndStep": true,
+      "coldCanonicalSummaryCannotSupplyUnknownRecursiveEditor": true,
+      "coldDetailReleaseFillsOnlyRequestedDefaults": true,
+      "coldNoInputResetRetiresOldDraftBeforeLateEdits": true,
+      "noOverflowOrPageErrors": true
+    },
+    {
+      "engine": "firefox",
+      "width": 1366,
+      "theme": "light",
+      "passed": true,
+      "screenshots": [
+        "firefox-1366-light-navigation-editor.png",
+        "firefox-1366-light-navigation-source.png"
+      ],
+      "warmRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:23:19.826Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:20.926Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:22.026Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "cat",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 51
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:23.125Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:24.225Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:25.369Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:26.476Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "uv",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:27.570Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:28.670Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "uv",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:29.770Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "mn"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "mn",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:31.911Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "waytoolong"
+          },
+          "status": 400,
+          "resolvedInput": null,
+          "sourceHash": null,
+          "stepCount": null
+        }
+      ],
+      "coldPartialRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:23:34.308Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:35.409Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "word1": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "xy",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 125
+        }
+      ],
+      "coldNoInputRequests": [
+        {
+          "dispatchedAt": "2026-11-30T19:23:37.053Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "word1": "horse",
+            "word2": "ros"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 17
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:38.154Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "word1": "abc",
+            "word2": "ac"
+          },
+          "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-11-30T19:23:39.253Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "word1": "cat",
+            "word2": "cut"
+          },
+          "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+          "stepCount": 51
+        }
+      ],
+      "problemId": "edit-distance",
+      "bareRequestedDefaults": true,
+      "partialDefaultsBothDirections": true,
+      "reverseCanonicalEmptyMapResetsDirtyDraft": true,
+      "backForward": true,
+      "realPostBodyDelayPreservesLaterSecondEdit": true,
+      "rejectedLinkKeepsCommittedIdentity": true,
+      "currentSourceAndStep": true,
+      "coldCanonicalSummaryCannotSupplyUnknownRecursiveEditor": true,
+      "coldDetailReleaseFillsOnlyRequestedDefaults": true,
+      "coldNoInputResetRetiresOldDraftBeforeLateEdits": true,
+      "noOverflowOrPageErrors": true
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "chromium-320-dark-navigation-editor.png",
+      "engine": "chromium",
+      "width": 320,
+      "theme": "dark",
+      "phase": "editor-and-input-echo",
+      "scope": "viewport",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "scroll": {
+        "x": 0,
+        "y": 1355
+      },
+      "targetRect": {
+        "top": 61.390625,
+        "right": 304,
+        "bottom": 147.390625,
+        "left": 16,
+        "width": 288,
+        "height": 86
+      },
+      "railRect": {
+        "top": 0,
+        "right": 320,
+        "bottom": 49,
+        "left": 0,
+        "width": 320,
+        "height": 49
+      },
+      "inputRects": [
+        {
+          "id": ":r5:-word1-input",
+          "value": "mn",
+          "rect": {
+            "top": 399.5625,
+            "right": 285,
+            "bottom": 443.5625,
+            "left": 33,
+            "width": 252,
+            "height": 44
+          }
+        },
+        {
+          "id": ":r5:-word2-input",
+          "value": "zz",
+          "rect": {
+            "top": 559.953125,
+            "right": 285,
+            "bottom": 603.953125,
+            "left": 33,
+            "width": 252,
+            "height": 44
+          }
+        }
+      ],
+      "expectedDraft": {
+        "word1": "mn",
+        "word2": "zz"
+      },
+      "expectedCommittedInput": {
+        "word1": "mn",
+        "word2": "cut"
+      },
+      "inspected": true,
+      "sha256": "0dcc79f8407fccdae9980e09cb1bf9c66b3c0cbacb4f8ab649371c8f01d400cf"
+    },
+    {
+      "file": "chromium-320-dark-navigation-source.png",
+      "engine": "chromium",
+      "width": 320,
+      "theme": "dark",
+      "phase": "committed-code-source",
+      "scope": "viewport",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "scroll": {
+        "x": 0,
+        "y": 690
+      },
+      "targetRect": {
+        "top": 60.578125,
+        "right": 286,
+        "bottom": 357.1875,
+        "left": 34,
+        "width": 252,
+        "height": 296.609375
+      },
+      "railRect": {
+        "top": 0,
+        "right": 320,
+        "bottom": 49,
+        "left": 0,
+        "width": 320,
+        "height": 49
+      },
+      "inputRects": [],
+      "expectedSourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "inspected": true,
+      "sha256": "d1542df66ac02fd0cf860f42baf2c33ad5b8ccccf35ef3275442e8aaad5926b2"
+    },
+    {
+      "file": "chromium-1366-light-navigation-editor.png",
+      "engine": "chromium",
+      "width": 1366,
+      "theme": "light",
+      "phase": "editor-and-input-echo",
+      "scope": "viewport",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "scroll": {
+        "x": 0,
+        "y": 907
+      },
+      "targetRect": {
+        "top": 88.890625,
+        "right": 1334,
+        "bottom": 132.890625,
+        "left": 32,
+        "width": 1302,
+        "height": 44
+      },
+      "railRect": {
+        "top": 0,
+        "right": 1366,
+        "bottom": 45,
+        "left": 0,
+        "width": 1366,
+        "height": 45
+      },
+      "inputRects": [
+        {
+          "id": ":r5:-word1-input",
+          "value": "mn",
+          "rect": {
+            "top": 276.28125,
+            "right": 1307,
+            "bottom": 320.28125,
+            "left": 57,
+            "width": 1250,
+            "height": 44
+          }
+        },
+        {
+          "id": ":r5:-word2-input",
+          "value": "zz",
+          "rect": {
+            "top": 395.078125,
+            "right": 1307,
+            "bottom": 439.078125,
+            "left": 57,
+            "width": 1250,
+            "height": 44
+          }
+        }
+      ],
+      "expectedDraft": {
+        "word1": "mn",
+        "word2": "zz"
+      },
+      "expectedCommittedInput": {
+        "word1": "mn",
+        "word2": "cut"
+      },
+      "inspected": true,
+      "sha256": "dcf030d56c2ab79bc462e9f67df150b48069c4f5faa9da78aae3b701fa86a108"
+    },
+    {
+      "file": "chromium-1366-light-navigation-source.png",
+      "engine": "chromium",
+      "width": 1366,
+      "theme": "light",
+      "phase": "committed-code-source",
+      "scope": "viewport",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "scroll": {
+        "x": 0,
+        "y": 376
+      },
+      "targetRect": {
+        "top": 56.578125,
+        "right": 1307.984375,
+        "bottom": 549.984375,
+        "left": 818.796875,
+        "width": 489.1875,
+        "height": 493.40625
+      },
+      "railRect": {
+        "top": 0,
+        "right": 1366,
+        "bottom": 45,
+        "left": 0,
+        "width": 1366,
+        "height": 45
+      },
+      "inputRects": [],
+      "expectedSourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "inspected": true,
+      "sha256": "0a90ac88a316e9ef9c8211b653c74d004971f3d6b7c5cbc68c1462da7ff474f4"
+    },
+    {
+      "file": "firefox-320-dark-navigation-editor.png",
+      "engine": "firefox",
+      "width": 320,
+      "theme": "dark",
+      "phase": "editor-and-input-echo",
+      "scope": "viewport",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "scroll": {
+        "x": 0,
+        "y": 1371.5333251953125
+      },
+      "targetRect": {
+        "top": 60.866668701171875,
+        "right": 304,
+        "bottom": 146.86666870117188,
+        "left": 16,
+        "width": 288,
+        "height": 86
+      },
+      "railRect": {
+        "top": 0,
+        "right": 320,
+        "bottom": 49,
+        "left": 0,
+        "width": 320,
+        "height": 49
+      },
+      "inputRects": [
+        {
+          "id": ":r5:-word1-input",
+          "value": "mn",
+          "rect": {
+            "top": 399.066650390625,
+            "right": 285,
+            "bottom": 443.066650390625,
+            "left": 33,
+            "width": 252,
+            "height": 44
+          }
+        },
+        {
+          "id": ":r5:-word2-input",
+          "value": "zz",
+          "rect": {
+            "top": 559.4666748046875,
+            "right": 285,
+            "bottom": 603.4666748046875,
+            "left": 33,
+            "width": 252,
+            "height": 44
+          }
+        }
+      ],
+      "expectedDraft": {
+        "word1": "mn",
+        "word2": "zz"
+      },
+      "expectedCommittedInput": {
+        "word1": "mn",
+        "word2": "cut"
+      },
+      "inspected": true,
+      "sha256": "fff6e11b6c137caa1cfd294167d3db6c9fde66171574a33d4eee53117a19bd7c"
+    },
+    {
+      "file": "firefox-320-dark-navigation-source.png",
+      "engine": "firefox",
+      "width": 320,
+      "theme": "dark",
+      "phase": "committed-code-source",
+      "scope": "viewport",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "scroll": {
+        "x": 0,
+        "y": 690
+      },
+      "targetRect": {
+        "top": 60.600006103515625,
+        "right": 286,
+        "bottom": 357.1999816894531,
+        "left": 34,
+        "width": 252,
+        "height": 296.5999755859375
+      },
+      "railRect": {
+        "top": 0,
+        "right": 320,
+        "bottom": 49,
+        "left": 0,
+        "width": 320,
+        "height": 49
+      },
+      "inputRects": [],
+      "expectedSourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "inspected": true,
+      "sha256": "9dc9ffa04863a306e8909d41cbb12a3683ec1c4a3e5e78153a5b55008f3b7ec2"
+    },
+    {
+      "file": "firefox-1366-light-navigation-editor.png",
+      "engine": "firefox",
+      "width": 1366,
+      "theme": "light",
+      "phase": "editor-and-input-echo",
+      "scope": "viewport",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "scroll": {
+        "x": 0,
+        "y": 907
+      },
+      "targetRect": {
+        "top": 88.89999389648438,
+        "right": 1334,
+        "bottom": 132.89999389648438,
+        "left": 32,
+        "width": 1302,
+        "height": 44
+      },
+      "railRect": {
+        "top": 0,
+        "right": 1366,
+        "bottom": 45,
+        "left": 0,
+        "width": 1366,
+        "height": 45
+      },
+      "inputRects": [
+        {
+          "id": ":r5:-word1-input",
+          "value": "mn",
+          "rect": {
+            "top": 276.29998779296875,
+            "right": 1307,
+            "bottom": 320.29998779296875,
+            "left": 57,
+            "width": 1250,
+            "height": 44
+          }
+        },
+        {
+          "id": ":r5:-word2-input",
+          "value": "zz",
+          "rect": {
+            "top": 395.1000061035156,
+            "right": 1307,
+            "bottom": 439.1000061035156,
+            "left": 57,
+            "width": 1250,
+            "height": 44
+          }
+        }
+      ],
+      "expectedDraft": {
+        "word1": "mn",
+        "word2": "zz"
+      },
+      "expectedCommittedInput": {
+        "word1": "mn",
+        "word2": "cut"
+      },
+      "inspected": true,
+      "sha256": "502441894e919f67d0bb32a6ba5b498cbf638120611c4598448b3b435ef92ac0"
+    },
+    {
+      "file": "firefox-1366-light-navigation-source.png",
+      "engine": "firefox",
+      "width": 1366,
+      "theme": "light",
+      "phase": "committed-code-source",
+      "scope": "viewport",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "scroll": {
+        "x": 0,
+        "y": 376
+      },
+      "targetRect": {
+        "top": 56.600006103515625,
+        "right": 1308,
+        "bottom": 550,
+        "left": 818.7999877929688,
+        "width": 489.20001220703125,
+        "height": 493.3999938964844
+      },
+      "railRect": {
+        "top": 0,
+        "right": 1366,
+        "bottom": 45,
+        "left": 0,
+        "width": 1366,
+        "height": 45
+      },
+      "inputRects": [],
+      "expectedSourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "inspected": true,
+      "sha256": "fc57178242aa36849f3e9c63b1c523346f2388d42e1170634a81f009773d311d"
+    }
+  ],
+  "delayMechanism": "Only real upstream response bodies are delayed; exact actual responses are fulfilled unchanged. All executions paced1100ms globally within this script.",
+  "limits": "Four automated engine/viewport rows; not real-device, human-screen-reader, learner, performance or all-input acceptance.",
+  "rootReviewedAt": "2026-11-30T19:24:32.660405+00:00",
+  "rootReviewRecord": "navigation-visual-review.json"
+}

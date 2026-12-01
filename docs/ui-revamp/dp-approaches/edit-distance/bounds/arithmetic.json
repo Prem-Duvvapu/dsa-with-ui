@@ -1,0 +1,311 @@
+{
+  "basis": "Independent proposed-shape arithmetic and StepEmitter accounting model; no production tracer, HTTP or JVM execution",
+  "childOrder": "replace diagonal, delete from source, insert into source",
+  "function": "edit; state i=/j=; no extra variables or structures",
+  "boundsNarration": "Conservative upper bound permits256printableASCIIcharacters, charging512JSON-content bytes; model uses exact stated printableASCII sentences",
+  "rows": [
+    {
+      "m": 1,
+      "n": 1,
+      "allMismatchRecursion": {
+        "calls": 4,
+        "branchEvents": 1,
+        "events": 15
+      },
+      "allMismatchMemo": {
+        "answer": 1,
+        "calls": 4,
+        "hits": 0,
+        "evaluations": 4,
+        "events": 15,
+        "estimatedBytes": 10017,
+        "maxStepEstimate": 705,
+        "underEmitterBudget": true
+      },
+      "conservativeMemo": {
+        "memoCallsBound": 4,
+        "memoEventsBound": 15,
+        "cells": 4,
+        "upperPerStepEstimate": 1178,
+        "upperAllEventsEstimate": 17670,
+        "under2MB": true
+      },
+      "recursionEstimate": {
+        "answer": 1,
+        "calls": 4,
+        "hits": 0,
+        "evaluations": 4,
+        "events": 15,
+        "estimatedBytes": 6751,
+        "maxStepEstimate": 483,
+        "underEmitterBudget": true
+      }
+    },
+    {
+      "m": 2,
+      "n": 2,
+      "allMismatchRecursion": {
+        "calls": 19,
+        "branchEvents": 6,
+        "events": 65
+      },
+      "allMismatchMemo": {
+        "answer": 2,
+        "calls": 13,
+        "hits": 4,
+        "evaluations": 9,
+        "events": 45,
+        "estimatedBytes": 38861,
+        "maxStepEstimate": 911,
+        "underEmitterBudget": true
+      },
+      "conservativeMemo": {
+        "memoCallsBound": 13,
+        "memoEventsBound": 45,
+        "cells": 9,
+        "upperPerStepEstimate": 1411,
+        "upperAllEventsEstimate": 63495,
+        "under2MB": true
+      },
+      "recursionEstimate": {
+        "answer": 2,
+        "calls": 19,
+        "hits": 0,
+        "evaluations": 19,
+        "events": 65,
+        "estimatedBytes": 31252,
+        "maxStepEstimate": 528,
+        "underEmitterBudget": true
+      }
+    },
+    {
+      "m": 3,
+      "n": 3,
+      "allMismatchRecursion": {
+        "calls": 94,
+        "branchEvents": 31,
+        "events": 315
+      },
+      "allMismatchMemo": {
+        "answer": 3,
+        "calls": 28,
+        "hits": 12,
+        "evaluations": 16,
+        "events": 95,
+        "estimatedBytes": 106530,
+        "maxStepEstimate": 1185,
+        "underEmitterBudget": true
+      },
+      "conservativeMemo": {
+        "memoCallsBound": 28,
+        "memoEventsBound": 95,
+        "cells": 16,
+        "upperPerStepEstimate": 1709,
+        "upperAllEventsEstimate": 162355,
+        "under2MB": true
+      },
+      "recursionEstimate": {
+        "answer": 3,
+        "calls": 94,
+        "hits": 0,
+        "evaluations": 94,
+        "events": 315,
+        "estimatedBytes": 162658,
+        "maxStepEstimate": 571,
+        "underEmitterBudget": true
+      }
+    },
+    {
+      "m": 4,
+      "n": 4,
+      "allMismatchRecursion": {
+        "calls": 481,
+        "branchEvents": 160,
+        "events": 1605
+      },
+      "allMismatchMemo": {
+        "answer": 4,
+        "calls": 49,
+        "hits": 24,
+        "evaluations": 25,
+        "events": 165,
+        "estimatedBytes": 237779,
+        "maxStepEstimate": 1527,
+        "underEmitterBudget": true
+      },
+      "conservativeMemo": {
+        "memoCallsBound": 49,
+        "memoEventsBound": 165,
+        "cells": 25,
+        "upperPerStepEstimate": 2073,
+        "upperAllEventsEstimate": 342045,
+        "under2MB": true
+      },
+      "recursionEstimate": {
+        "answer": 4,
+        "calls": 481,
+        "hits": 0,
+        "evaluations": 481,
+        "events": 1605,
+        "estimatedBytes": 894921,
+        "maxStepEstimate": 622,
+        "underEmitterBudget": true
+      }
+    },
+    {
+      "m": 5,
+      "n": 3,
+      "allMismatchRecursion": {
+        "calls": 346,
+        "branchEvents": 115,
+        "events": 1155
+      },
+      "allMismatchMemo": {
+        "answer": 5,
+        "calls": 46,
+        "hits": 22,
+        "evaluations": 24,
+        "events": 155,
+        "estimatedBytes": 219104,
+        "maxStepEstimate": 1507,
+        "underEmitterBudget": true
+      },
+      "conservativeMemo": {
+        "memoCallsBound": 46,
+        "memoEventsBound": 155,
+        "cells": 24,
+        "upperPerStepEstimate": 2041,
+        "upperAllEventsEstimate": 316355,
+        "under2MB": true
+      },
+      "recursionEstimate": {
+        "answer": 5,
+        "calls": 346,
+        "hits": 0,
+        "evaluations": 346,
+        "events": 1155,
+        "estimatedBytes": 641346,
+        "maxStepEstimate": 622,
+        "underEmitterBudget": true
+      }
+    },
+    {
+      "m": 5,
+      "n": 5,
+      "allMismatchRecursion": {
+        "calls": 2524,
+        "branchEvents": 841,
+        "events": 8415
+      },
+      "allMismatchMemo": {
+        "answer": 5,
+        "calls": 76,
+        "hits": 40,
+        "evaluations": 36,
+        "events": 255,
+        "estimatedBytes": 465050,
+        "maxStepEstimate": 1937,
+        "underEmitterBudget": true
+      },
+      "conservativeMemo": {
+        "memoCallsBound": 76,
+        "memoEventsBound": 255,
+        "cells": 36,
+        "upperPerStepEstimate": 2505,
+        "upperAllEventsEstimate": 638775,
+        "under2MB": true
+      },
+      "recursionEstimate": {
+        "answer": 5,
+        "calls": 2524,
+        "hits": 0,
+        "evaluations": 2524,
+        "events": 8415,
+        "estimatedBytes": 5062663,
+        "maxStepEstimate": 677,
+        "underEmitterBudget": false
+      }
+    },
+    {
+      "m": 7,
+      "n": 7,
+      "allMismatchRecursion": {
+        "calls": 72958,
+        "branchEvents": 24319,
+        "events": 243195
+      },
+      "allMismatchMemo": {
+        "answer": 7,
+        "calls": 148,
+        "hits": 84,
+        "evaluations": 64,
+        "events": 495,
+        "estimatedBytes": 1377031,
+        "maxStepEstimate": 2961,
+        "underEmitterBudget": true
+      },
+      "conservativeMemo": {
+        "memoCallsBound": 148,
+        "memoEventsBound": 495,
+        "cells": 64,
+        "upperPerStepEstimate": 3590,
+        "upperAllEventsEstimate": 1777050,
+        "under2MB": true
+      }
+    },
+    {
+      "m": 8,
+      "n": 8,
+      "allMismatchRecursion": {
+        "calls": 398593,
+        "branchEvents": 132864,
+        "events": 1328645
+      },
+      "allMismatchMemo": {
+        "answer": 8,
+        "calls": 193,
+        "hits": 112,
+        "evaluations": 81,
+        "events": 645,
+        "estimatedBytes": 2165206,
+        "maxStepEstimate": 3575,
+        "underEmitterBudget": false
+      },
+      "conservativeMemo": {
+        "memoCallsBound": 193,
+        "memoEventsBound": 645,
+        "cells": 81,
+        "upperPerStepEstimate": 4228,
+        "upperAllEventsEstimate": 2727060,
+        "under2MB": false
+      }
+    },
+    {
+      "m": 9,
+      "n": 9,
+      "allMismatchRecursion": {
+        "calls": 2193844,
+        "branchEvents": 731281,
+        "events": 7312815
+      },
+      "allMismatchMemo": {
+        "answer": 9,
+        "calls": 244,
+        "hits": 144,
+        "evaluations": 100,
+        "events": 815,
+        "estimatedBytes": 3256523,
+        "maxStepEstimate": 4260,
+        "underEmitterBudget": false
+      },
+      "conservativeMemo": {
+        "memoCallsBound": 244,
+        "memoEventsBound": 815,
+        "cells": 100,
+        "upperPerStepEstimate": 4936,
+        "upperAllEventsEstimate": 4022840,
+        "under2MB": false
+      }
+    }
+  ]
+}

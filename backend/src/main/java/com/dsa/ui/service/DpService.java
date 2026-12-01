@@ -215,6 +215,17 @@ public class DpService implements ProblemProvider {
 
     private static ComplexityDetail bulkComplexity(String id) {
         return switch (id) {
+            case "edit-distance" -> new ComplexityDetail(
+                    "O(M * N)",
+                    "M and N are the source and target lengths. Within the nonempty visualizer domain, "
+                            + "fills every prefix pair once with constant work per cell; the exact base-inclusive bound is O((M+1)*(N+1)).",
+                    "Prefix edit-distance tabulation",
+                    "O(M * N)",
+                    "Retains the full (M+1) by (N+1) prefix table. The scalar output uses O(1); "
+                            + "animation snapshots and visualization bookkeeping are excluded.",
+                    "Full prefix table",
+                    "Auxiliary Space: O(M * N)",
+                    "Full DP table; scalar output");
             case "longest-palindromic-subsequence" -> new ComplexityDetail(
                     "O(N^2)",
                     "Compares all N by N prefix pairs of the text and its reversal, with constant work per cell.",

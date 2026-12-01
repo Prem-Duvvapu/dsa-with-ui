@@ -1,0 +1,62 @@
+{
+  "firstAttempt": {
+    "status": {
+      "started": "2026-11-30T19:02:29.134367+00:00",
+      "pid": 12157,
+      "testCommand": [
+        "npx",
+        "vitest",
+        "run"
+      ],
+      "buildCommand": [
+        "npx",
+        "vite",
+        "build"
+      ],
+      "sourceHashesBefore": {
+        "frontend/src/hooks/useProblemSession.js": "bc78da8e3b3129e9054b9a90f2725fac09d8095e656fe6bf870a1dcb38ad8ff7",
+        "frontend/src/hooks/useProblemSession.stringApproaches.test.jsx": "adc8eab6292ea85b6c6f71d7724eb48a1d7c09befa16c96c9cbb51a767b04abe",
+        "frontend/src/workspace/ApproachSelector.strings.test.jsx": "d795636956bfd8d8d3766f63ca683691c6429b0b822832c76d0f5856c7866f29"
+      },
+      "testExit": 1,
+      "buildExit": null,
+      "sourceHashesAfter": {
+        "frontend/src/hooks/useProblemSession.js": "bc78da8e3b3129e9054b9a90f2725fac09d8095e656fe6bf870a1dcb38ad8ff7",
+        "frontend/src/hooks/useProblemSession.stringApproaches.test.jsx": "adc8eab6292ea85b6c6f71d7724eb48a1d7c09befa16c96c9cbb51a767b04abe",
+        "frontend/src/workspace/ApproachSelector.strings.test.jsx": "d795636956bfd8d8d3766f63ca683691c6429b0b822832c76d0f5856c7866f29"
+      },
+      "sourceUnchanged": true,
+      "finished": "2026-11-30T19:08:37.141498+00:00"
+    },
+    "passed": 1054,
+    "failed": 2,
+    "classification": {
+      "passed": 1054,
+      "failed": 2,
+      "files": 93,
+      "failures": [
+        "Lifecycle.integration.test.jsx: initial custom-input step3 restoration did not appear before findByText deadline",
+        "Sharing.integration.test.jsx: initial restored seek remained0 instead of2 before waitFor deadline"
+      ],
+      "observedHostLoad1m": "peak22.49 on4CPUs",
+      "sourceChanges": "No frontend source or test changes relative to merged baseline.",
+      "classification": "Investigating with isolated unchanged tests; no production fix or timeout/worker change justified yet.",
+      "excludedFromFinalProof": true
+    }
+  },
+  "isolated": {
+    "command": "npx vitest run src/workspace/Lifecycle.integration.test.jsx src/workspace/Sharing.integration.test.jsx",
+    "passed": 15,
+    "failed": 0,
+    "exit": 0
+  },
+  "accepted": {
+    "passed": 1056,
+    "failed": 0,
+    "files": 93,
+    "testExit": 0,
+    "buildExit": 0,
+    "sourceUnchanged": true
+  },
+  "settingsUnchanged": true
+}

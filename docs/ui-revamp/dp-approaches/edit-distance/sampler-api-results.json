@@ -1,0 +1,268 @@
+{
+  "generated": "2026-11-30T19:10:20.335Z",
+  "realBackend": true,
+  "complete": true,
+  "localPackage": {
+    "packagedAt": "2026-11-30T19:01:54.227Z",
+    "sha256": "9b622bcfdfdba9cae382fccdb2a95a9b98adf741bf9be87dd26ef2a0033650f0"
+  },
+  "samplerHash": "c1868e298c53e5d42b7b69e24497110d3c42811d0ab0b1aa6cc852af0c466ef0",
+  "requests": 18,
+  "specifications": [
+    {
+      "form": "recursion",
+      "inputSpec": {
+        "fields": [
+          {
+            "name": "word1",
+            "label": "Word 1 (source)",
+            "type": "STRING",
+            "defaultValue": "cat",
+            "help": "Up to three lowercase letters per word keeps every actual recursive call visible. Select Memoization for longer words.",
+            "constraints": {
+              "pattern": "[a-z]+",
+              "maxLength": 3,
+              "patternHint": "Lowercase letters a-z only.",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "word2",
+            "label": "Word 2 (target)",
+            "type": "STRING",
+            "defaultValue": "cut",
+            "help": "Up to three lowercase letters per word keeps every actual recursive call visible. Select Memoization for longer words.",
+            "constraints": {
+              "pattern": "[a-z]+",
+              "maxLength": 3,
+              "patternHint": "Lowercase letters a-z only.",
+              "minLength": 1
+            }
+          }
+        ],
+        "maxSteps": 5000,
+        "maxBytes": 2000000
+      },
+      "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8"
+    },
+    {
+      "form": "memoization",
+      "inputSpec": {
+        "fields": [
+          {
+            "name": "word1",
+            "label": "Word 1 (source)",
+            "type": "STRING",
+            "defaultValue": "horse",
+            "help": "Up to seven lowercase letters per word keeps the prefix memo trace within its budget; unvisited cells stay unknown.",
+            "constraints": {
+              "pattern": "[a-z]+",
+              "maxLength": 7,
+              "patternHint": "Lowercase letters a-z only.",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "word2",
+            "label": "Word 2 (target)",
+            "type": "STRING",
+            "defaultValue": "ros",
+            "help": "Up to seven lowercase letters per word keeps the prefix memo trace within its budget; unvisited cells stay unknown.",
+            "constraints": {
+              "pattern": "[a-z]+",
+              "maxLength": 7,
+              "patternHint": "Lowercase letters a-z only.",
+              "minLength": 1
+            }
+          }
+        ],
+        "maxSteps": 5000,
+        "maxBytes": 2000000
+      },
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a"
+    },
+    {
+      "form": "canonical",
+      "inputSpec": {
+        "fields": [
+          {
+            "name": "word1",
+            "label": "Word 1 (source)",
+            "type": "STRING",
+            "defaultValue": "horse",
+            "help": "Lowercase letters only.",
+            "constraints": {
+              "pattern": "[a-z]+",
+              "maxLength": 14,
+              "patternHint": "Lowercase letters a-z only.",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "word2",
+            "label": "Word 2 (target)",
+            "type": "STRING",
+            "defaultValue": "ros",
+            "help": "Lowercase letters only.",
+            "constraints": {
+              "pattern": "[a-z]+",
+              "maxLength": 14,
+              "patternHint": "Lowercase letters a-z only.",
+              "minLength": 1
+            }
+          }
+        ],
+        "maxSteps": 5000,
+        "maxBytes": 2000000
+      },
+      "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd"
+    }
+  ],
+  "rows": [
+    {
+      "form": "recursion",
+      "profile": "high",
+      "input": {
+        "word1": "zzz",
+        "word2": "zzz"
+      },
+      "expected": 0,
+      "steps": 17,
+      "fullBytes": 9407,
+      "deltaBytes": 6214,
+      "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "recursion",
+      "profile": "low",
+      "input": {
+        "word1": "a",
+        "word2": "a"
+      },
+      "expected": 0,
+      "steps": 9,
+      "fullBytes": 5542,
+      "deltaBytes": 3985,
+      "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "recursion",
+      "profile": "seeded",
+      "input": {
+        "word1": "z",
+        "word2": "b"
+      },
+      "expected": 1,
+      "steps": 15,
+      "fullBytes": 8229,
+      "deltaBytes": 5554,
+      "sourceHash": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "memoization",
+      "profile": "high",
+      "input": {
+        "word1": "zzzzzzz",
+        "word2": "zzzzzzz"
+      },
+      "expected": 0,
+      "steps": 33,
+      "fullBytes": 88337,
+      "deltaBytes": 47544,
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "memoization",
+      "profile": "low",
+      "input": {
+        "word1": "a",
+        "word2": "a"
+      },
+      "expected": 0,
+      "steps": 9,
+      "fullBytes": 7966,
+      "deltaBytes": 5477,
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "memoization",
+      "profile": "seeded",
+      "input": {
+        "word1": "zhb",
+        "word2": "zxdnn"
+      },
+      "expected": 4,
+      "steps": 149,
+      "fullBytes": 206514,
+      "deltaBytes": 124745,
+      "sourceHash": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "canonical",
+      "profile": "high",
+      "input": {
+        "word1": "zzzzzzzzzz",
+        "word2": "zzzzzzzzzz"
+      },
+      "expected": 0,
+      "steps": 102,
+      "fullBytes": 441467,
+      "deltaBytes": 423583,
+      "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "canonical",
+      "profile": "low",
+      "input": {
+        "word1": "a",
+        "word2": "a"
+      },
+      "expected": 0,
+      "steps": 3,
+      "fullBytes": 3725,
+      "deltaBytes": 3297,
+      "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "canonical",
+      "profile": "seeded",
+      "input": {
+        "word1": "zhbr",
+        "word2": "xdnnhfpond"
+      },
+      "expected": 9,
+      "steps": 42,
+      "fullBytes": 99619,
+      "deltaBytes": 92249,
+      "sourceHash": "450ba30a80ad4513363e2cd647cc0689881555d65cba8c6f8f6b3fd3c13e28cd",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    }
+  ],
+  "limits": "Three actual sampler profiles per Edit Distance form; source compilation and exhaustive semantics are separate backend gates. Not all inputs, human/devices/performance/public rollout or project acceptance."
+}

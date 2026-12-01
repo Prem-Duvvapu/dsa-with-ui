@@ -69,7 +69,7 @@ function requestedCandidateUiVerified(problemId) {
   });
 }
 function linearGridCandidateUiVerified(problemId, folder = 'linear-grid') {
-  const profile = ['circular-activity-obstacles','falling-triangle','subset-family','capacity-family','coin-family','lcs','lps'].includes(folder) ? require(`./${folder}-cases.cjs`) : null;
+  const profile = ['circular-activity-obstacles','falling-triangle','subset-family','capacity-family','coin-family','lcs','lps','edit-distance'].includes(folder) ? require(`./${folder}-cases.cjs`) : null;
   const candidate = profile?.cases.find(c=>c.id===problemId);
   if (profile && !candidate) return false;
   const rootsFor = form => typeof candidate?.roots === 'function'
@@ -92,7 +92,7 @@ function linearGridCandidateUiVerified(problemId, folder = 'linear-grid') {
     ['firefox-maximum-zoom1', 'firefox', 1, ['320x568','1366x768']]
   ];
   const identity = JSON.stringify(comparison.servedBuild?.assets);
-  if(folder==='lcs'||folder==='lps'){
+  if(folder==='lcs'||folder==='lps'||folder==='edit-distance'){
     const names=['input-recovery-results.json','sampler-api-results.json','api-results.json','navigation-results.json'];
     const documents=names.map(name=>{
       const file=path.join(__dirname,folder,name);
@@ -100,7 +100,8 @@ function linearGridCandidateUiVerified(problemId, folder = 'linear-grid') {
     });
     if(documents.some(document=>!document))return false;
     const validate=folder==='lcs'?require('./lcs-evidence-contract.cjs').validateLcsEvidenceManifest
-      :require('./lps-evidence-contract.cjs').validateLpsEvidenceManifest;
+      :folder==='lps'?require('./lps-evidence-contract.cjs').validateLpsEvidenceManifest
+        :require('./edit-distance-evidence-contract.cjs').validateEditDistanceEvidenceManifest;
     if(!validate({recovery:documents[0],sampler:documents[1],transport:documents[2],navigation:documents[3],assets:comparison.servedBuild?.assets}))return false;
   }
   return expected.every(([name, engine, zoom, sizes]) => {
@@ -123,6 +124,17 @@ function linearGridCandidateUiVerified(problemId, folder = 'linear-grid') {
         : r.initial==='recursion' && r.allThreeExecuted && r.inputAndStepRestored
           && r.viewsDoNotExecute && r.refusalPreservesRunAndDraft));
   });
+}
+// These profiles declare stronger, mandatory proofs. An older generic manifest
+// must not short-circuit them; derive the owners from their authored profiles.
+function rolloutCandidateUiVerified(problemId) {
+  const required = ['lcs','lps','edit-distance'].find(folder =>
+    require(`./${folder}-cases.cjs`).cases.some(candidate => candidate.id === problemId));
+  if (required) return linearGridCandidateUiVerified(problemId, required);
+  return candidateUiVerified(problemId) || requestedCandidateUiVerified(problemId)
+    || linearGridCandidateUiVerified(problemId)
+    || ['circular-activity-obstacles','falling-triangle','subset-family','capacity-family','coin-family']
+      .some(folder => linearGridCandidateUiVerified(problemId, folder));
 }
 (async () => {
   const inventoryPath = path.join(__dirname, 'inventory.json');
@@ -157,7 +169,7 @@ function linearGridCandidateUiVerified(problemId, folder = 'linear-grid') {
       canonicalInputSpec: detail.inputSpec, canonicalComplexity: detail.complexity,
       alternativeStatus: detail.approaches?.length > 1 ? (problem.id === 'climbing-stairs' && verifiedPilot
         ? verifiedTeachingComparison ? 'backend-and-UI-teaching-comparison-pilot-verified; family rollout pending'
-          : 'backend-and-UI-pilot-verified; family rollout pending' : candidateUiVerified(problem.id) || requestedCandidateUiVerified(problem.id) || linearGridCandidateUiVerified(problem.id) || linearGridCandidateUiVerified(problem.id, 'circular-activity-obstacles') || linearGridCandidateUiVerified(problem.id, 'falling-triangle') || linearGridCandidateUiVerified(problem.id, 'subset-family') || linearGridCandidateUiVerified(problem.id, 'capacity-family') || linearGridCandidateUiVerified(problem.id, 'coin-family') || linearGridCandidateUiVerified(problem.id, 'lcs') || linearGridCandidateUiVerified(problem.id, 'lps')
+          : 'backend-and-UI-pilot-verified; family rollout pending' : rolloutCandidateUiVerified(problem.id)
             ? 'backend-and-UI-candidate-verified; family rollout pending' : 'backend-pilot; UI pending')
         : reviewed.get(problem.id).plannedForms.length ? 'planned' : 'requires-different-formulation',
       alternativeSafetyBounds: detail.approaches?.length > 1

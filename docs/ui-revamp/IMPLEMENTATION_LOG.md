@@ -3617,3 +3617,64 @@ complexity, preserving its canonical digest/spec and every other row:25 locally 
 The owner now requests committing, pushing and merging these existing changes, then
 stopping new work. Exact-head CI gates publication; GitHub records its final outcome.
 No next feature package is started. The broader completion goal remains unfinished.
+
+
+### Goal resumed; Edit Distance package started — 2026-11-30
+
+The previous LPS publication/stop completed in #242 / `1e4636f` at05:13:18Z Nov20.
+Exact-head push/PR CI44679325189/44679342269 and post-merge CI44679571531 passed.
+The owner now reactivates the completion goal. A fresh Edit Distance branch starts from
+that merged main; no open PR or uncommitted baseline work exists in the native worktree.
+
+The next owner retains its actual prefix edit-distance tabulation/source/spec/examples.
+New forms must evaluate one match dependency or three ordered mismatch dependencies,
+with insertion/deletion costs on empty prefixes and nullable memo cells. Recursion3 and
+memo7 examples fit their declared caps; canonical14 and its9-character alternate remain
+unchanged. The existing generic canonical complexity also needs an owner-specific
+full-table correction. Backend, browser-profile and session-proof work have separate
+agent ownership; only the backend agent runs Maven. The candidate remains planned
+until all gates pass. This is progress toward the full objective, not project completion.
+
+
+### Edit Distance local gates complete; next long prerequisite identified — 2026-11-30
+
+Real prefix recursion and nullable memoization add nonzero empty-prefix costs and three
+ordered replace/delete/insert children on mismatches, one diagonal on matches. Caps3/7
+have their own fitting examples; canonical14, source method, execution, spec/examples,
+all431 goldens and helper bytes stay exact. Only canonical complexity intentionally changes
+to O(M*N) time/full-table space, with base-inclusive and nonempty-domain scope explicit.
+
+Registration/metadata are RED2/2. A preliminary metadata-switch placement compile error
+is preserved/excluded; accepted10 focused tests and full8,417 cases/500 unchanged skips
+pass on stable source. All432 golden checks, package/startup and1,114 class/resource
+identity checks pass. Independent Java-source proofs cover1,080/1,086/1,186 cases; the
+canonical complete method receives only an enclosing class, not hidden helpers.
+
+The initial normal frontend full run passes1,054/fails2 initial-restoration waits under
+host load22 on4CPUs. No frontend/test source changes; isolated15 pass after load falls,
+then complete1,056/93 and build pass with unchanged settings. No app bug is declared fixed
+from timing observations. Backend API proof runs independently while this gate resolves,
+using frozen decoder/sampler source; browser starts only after accepted build/preview.
+
+Independent review also catches a real admission weakness: generic legacy proof can
+short-circuit mandatory own evidence. Six actual-writer tests fail/25 controls before
+exclusive profile-derived LCS/LPS/Edit Distance routing; all219 Node tests then pass.
+No current false row promotion is claimed, and active probe/artifact bytes stay fixed.
+RCA-075 records the finding. A separate generated-sharing assertion gap is fixed before
+runtime and the actual explicit address assertion runs successfully.
+
+All66 API requests and52 browser journeys pass; max full/delta1,500,511/1,465,622bytes.
+All12 selected PNGs are directly inspected; phones use local tree/source scrolling and
+vertical input scrolling. Recovery8rows/40requests and navigation4rows/12contexts/64execs
+cover retained drafts, real held responses, partial defaults, reset, Back/Forward and
+rejection recovery. All40 prior LPS evidence files stay byte-identical. Final audit/12
+phase exits pass current-source/asset/timestamp/mandatory-proof checks. Owned services
+stop before the passing final ledger test; JAR9b622bcf and all1,114 files remain exact.
+Inventory changes only Edit Distance's intended four fields:26 locally verified,
+29 planned,1 different formulation. Exact-head CI governs publication.
+
+Parallel read-only preflight identifies Distinct Subsequences' authored long contract.
+A separately reviewed long-evaluator prerequisite must preserve existing int traces;
+no narrowing, BigInteger or modulus semantics are invented. The official linked problem's
+answer-fit condition is verified for later statement reconciliation. The full objective
+remains open; no next implementation begins before this package's verified merge.
