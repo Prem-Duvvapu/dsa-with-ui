@@ -1,0 +1,87 @@
+{
+  "finished": "2026-12-01T05:19:05.912228+00:00",
+  "readyForIndependentReviewAndCompatibility": true,
+  "mavenOwnershipReleased": true,
+  "noPersistentBackendService": true,
+  "focused": {
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "red": {
+    "tests": 10,
+    "failures": 9,
+    "errors": 0,
+    "skipped": 0,
+    "existingIntControlPassed": true
+  },
+  "full": {
+    "suites": 84,
+    "tests": 8428,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 500
+  },
+  "preservation": {
+    "passed": true,
+    "beforeApproaches": 485,
+    "afterApproaches": 485,
+    "payloads": 1940,
+    "missing": [],
+    "extra": [],
+    "changed": []
+  },
+  "goldens": {
+    "passed": true,
+    "goldenFiles": 431,
+    "changed": [],
+    "checks": 432
+  },
+  "package": {
+    "jarSha256": "1f33231836a25d2266855b3ca261b848b316f74338e04084a47c333aecd7b3b5",
+    "jarSize": 22042459,
+    "classes": 623,
+    "resources": 491,
+    "allTargetFilesMatchJar": true,
+    "sourceAndGoldenIdentityUnchanged": true
+  },
+  "targetDelta": {
+    "passed": true,
+    "changed": [
+      "com/dsa/ui/approach/RecursiveDpExecution$State.class",
+      "com/dsa/ui/approach/RecursiveDpExecution.class"
+    ],
+    "missing": [],
+    "extra": [],
+    "scope": "Both changed class outputs belong to the one edited helper source, including its nested State record. No other runtime class/resource bytes changed."
+  },
+  "startup": {
+    "ownedProcessStopped": true,
+    "pid": 123739,
+    "ephemeralPort": 45505,
+    "status": 200,
+    "stats": {
+      "catalogued": 431,
+      "traced": 431,
+      "untraced": 0,
+      "duplicateIds": {},
+      "orphanedTracerIds": []
+    },
+    "exitCode": 143
+  },
+  "ownedFiles": [
+    "backend/src/main/java/com/dsa/ui/approach/RecursiveDpExecution.java",
+    "backend/src/test/java/com/dsa/ui/approach/RecursiveDpExecutionTest.java"
+  ],
+  "limits": [
+    "Java signed long arithmetic, not arbitrary precision",
+    "Preserves old IntSupplier arithmetic; checked narrowing applies at the adapter return boundary",
+    "Synthetic fixture is not a registered public problem or owner proof",
+    "No performance neutrality or complete browser compatibility claim from backend tests alone"
+  ],
+  "syntheticFixtureHashes": {
+    "synthetic-long-delta.json": "d92e4637d50de4ced5e7598de3949db45f7fb2193cabe49426f7b758ac8941a5",
+    "synthetic-long-full.json": "ad0caf0fcd65ef77b3e0789a987ec697cc93e60af845d6e31f39686dc90a02ed"
+  }
+}

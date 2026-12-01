@@ -1,0 +1,30 @@
+{
+  "started": "2026-12-01T05:20:23.930657+00:00",
+  "pid": 124756,
+  "testCommand": [
+    "npx",
+    "vitest",
+    "run"
+  ],
+  "buildCommand": [
+    "npx",
+    "vite",
+    "build"
+  ],
+  "sourceHashesBefore": {
+    "frontend/src/hooks/useProblemSession.js": "bc78da8e3b3129e9054b9a90f2725fac09d8095e656fe6bf870a1dcb38ad8ff7",
+    "frontend/src/hooks/useProblemSession.stringApproaches.test.jsx": "adc8eab6292ea85b6c6f71d7724eb48a1d7c09befa16c96c9cbb51a767b04abe",
+    "frontend/src/workspace/ApproachSelector.strings.test.jsx": "d795636956bfd8d8d3766f63ca683691c6429b0b822832c76d0f5856c7866f29",
+    "frontend/src/trace/longValues.contract.test.jsx": "cbefc26c994c73b29c7b03931727c8cfc60c38f97e4f330732e80d61c7151ac9"
+  },
+  "testExit": 0,
+  "buildExit": 0,
+  "sourceHashesAfter": {
+    "frontend/src/hooks/useProblemSession.js": "bc78da8e3b3129e9054b9a90f2725fac09d8095e656fe6bf870a1dcb38ad8ff7",
+    "frontend/src/hooks/useProblemSession.stringApproaches.test.jsx": "adc8eab6292ea85b6c6f71d7724eb48a1d7c09befa16c96c9cbb51a767b04abe",
+    "frontend/src/workspace/ApproachSelector.strings.test.jsx": "d795636956bfd8d8d3766f63ca683691c6429b0b822832c76d0f5856c7866f29",
+    "frontend/src/trace/longValues.contract.test.jsx": "cbefc26c994c73b29c7b03931727c8cfc60c38f97e4f330732e80d61c7151ac9"
+  },
+  "sourceUnchanged": true,
+  "finished": "2026-12-01T05:24:34.401811+00:00"
+}

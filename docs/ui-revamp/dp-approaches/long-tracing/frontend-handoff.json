@@ -1,0 +1,1526 @@
+{
+  "scope": "Long precision contract guards and existing-int compatibility; no production frontend change or public long owner",
+  "focusedFrontendTests": 22,
+  "profileNodeTests": 4,
+  "precisionMutation": {
+    "exit": 1,
+    "log": "frontend-precision-mutation-accepted.log",
+    "description": "External-only decoder alias coerces answer/value strings through Number; exact2^53+1 assertion fails with rounded2^53. Current frontend already passes; not a fixed frontend bug."
+  },
+  "browser": {
+    "generated": "2026-12-01T05:25:42.512Z",
+    "status": "passed",
+    "scope": "Existing int owners; not a new long-valued public owner",
+    "coverage": "Six registry-derived presentation shapes. Each approach default runs in Chromium, alternate in Firefox; balanced phone/desktop and themes, not every input in every engine.",
+    "budget": 40,
+    "scriptsBefore": {
+      "docs/ui-revamp/dp-approaches/long-tracing-compatibility.cjs": "e49108a65e799531fcdceb38bac4d557a55efc96090d95c482d4c13a4d4bb1ca",
+      "docs/ui-revamp/dp-approaches/long-tracing-profile.cjs": "6d7f78788c331cacb24c4089a92b28bd4f27a722ad90552e92d28afc7c955a0c",
+      "docs/ui-revamp/evidence/pace-executions.cjs": "1b1989254602bb8a62569ffb9e1fade5e72b33776250e2913890d5d593a13d7b",
+      "docs/ui-revamp/evidence/served-build-identity.cjs": "9774351736081b6445d42cac8b86d1f52b6e33bcf88be1202765de40c349f0f9",
+      "frontend/src/trace/decodeTrace.js": "7e6189dd314c302b03c3bcb01776575b8362045acbebb47e6b9d4937498aea8c",
+      "frontend/src/trace/recursionTree.js": "ec54da693e157f485154fd3669104b6dffca0e89842dfad1b0584c68541f78df"
+    },
+    "jarBefore": "1f33231836a25d2266855b3ca261b848b316f74338e04084a47c333aecd7b3b5",
+    "servedAssets": {
+      "/assets/index-BW7qIb8i.js": "ca5b4215f7b9b9a9786098c8cfa73123d0d83e433520af0815f8f743c81c910d",
+      "/assets/index-DL2roZqZ.css": "eb4f6bec44a27d20c1b4344ebae01871fcd0d3575962dc49cc3d2ee9324b1fe7"
+    },
+    "registryClassesSha256": "6ff26e5ef56540e9b0a39e27f684fdd37189d963ed34932ca5584ce9c79cfb20",
+    "baselineManifestSha256": "4c2a2a930626445c899dbdf079cd58e25d8dbed9eedecb6df188a46a582e60ac",
+    "selected": [
+      {
+        "problemId": "ninja-and-his-friends",
+        "feature": "3D labelled memo slice",
+        "snapshots": [
+          "ninja-and-his-friends__memoization__alternate__full.json.gz",
+          "ninja-and-his-friends__memoization__default__full.json.gz",
+          "ninja-and-his-friends__recursion__alternate__full.json.gz",
+          "ninja-and-his-friends__recursion__default__full.json.gz"
+        ]
+      },
+      {
+        "problemId": "triangle-min-path-sum",
+        "feature": "Excluded padding and signed cached values",
+        "snapshots": [
+          "triangle-min-path-sum__memoization__alternate__full.json.gz",
+          "triangle-min-path-sum__memoization__default__full.json.gz",
+          "triangle-min-path-sum__recursion__alternate__full.json.gz",
+          "triangle-min-path-sum__recursion__default__full.json.gz"
+        ]
+      },
+      {
+        "problemId": "edit-distance",
+        "feature": "Two-string prefix state",
+        "snapshots": [
+          "edit-distance__memoization__alternate__full.json.gz",
+          "edit-distance__memoization__default__full.json.gz",
+          "edit-distance__recursion__alternate__full.json.gz",
+          "edit-distance__recursion__default__full.json.gz"
+        ]
+      },
+      {
+        "problemId": "house-robber-2",
+        "feature": "Multiple genuine recursive roots",
+        "snapshots": [
+          "house-robber-2__memoization__alternate__full.json.gz",
+          "house-robber-2__memoization__default__full.json.gz",
+          "house-robber-2__recursion__alternate__full.json.gz",
+          "house-robber-2__recursion__default__full.json.gz"
+        ]
+      },
+      {
+        "problemId": "frog-jump-k-distance",
+        "feature": "One-row memo table",
+        "snapshots": [
+          "frog-jump-k-distance__memoization__alternate__full.json.gz",
+          "frog-jump-k-distance__memoization__default__full.json.gz",
+          "frog-jump-k-distance__recursion__alternate__full.json.gz",
+          "frog-jump-k-distance__recursion__default__full.json.gz"
+        ]
+      },
+      {
+        "problemId": "count-partitions-given-diff",
+        "feature": "Known zero reused from cache",
+        "snapshots": [
+          "count-partitions-given-diff__memoization__alternate__full.json.gz",
+          "count-partitions-given-diff__memoization__default__full.json.gz",
+          "count-partitions-given-diff__recursion__alternate__full.json.gz",
+          "count-partitions-given-diff__recursion__default__full.json.gz"
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "ninja-and-his-friends",
+        "feature": "3D labelled memo slice",
+        "approachId": "recursion",
+        "inputKind": "default",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "grid": [
+            [
+              3,
+              1,
+              1
+            ],
+            [
+              2,
+              5,
+              1
+            ],
+            [
+              1,
+              5,
+              5
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ]
+        },
+        "answer": "24",
+        "steps": 554,
+        "calls": 174,
+        "responseSha256": "2eec45811731959650e047ad99fc97f556d963f1c39063f39d4c36f88fcafdaa",
+        "sourceSha256": "238f84cf4906210faef13c1f4cb060588b020aa600b4ac1f21c098b11af4b0d6",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "ninja-and-his-friends",
+        "feature": "3D labelled memo slice",
+        "approachId": "memoization",
+        "inputKind": "default",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "grid": [
+            [
+              3,
+              1,
+              1
+            ],
+            [
+              2,
+              5,
+              1
+            ],
+            [
+              1,
+              5,
+              5
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ]
+        },
+        "answer": "24",
+        "steps": 253,
+        "calls": 79,
+        "responseSha256": "44cf794f2d2edd63b201d754bdec87592e88f8e6e66d3cbae3d4f81f9e2111b2",
+        "sourceSha256": "b6ae52eeb42da015e288492027c151910517edf48d331d5f075156aaff246fc4",
+        "memoValues": [
+          "\u00b7",
+          "\u00b7",
+          "24",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7"
+        ],
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "triangle-min-path-sum",
+        "feature": "Excluded padding and signed cached values",
+        "approachId": "recursion",
+        "inputKind": "default",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "triangle": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              4,
+              0,
+              0
+            ],
+            [
+              6,
+              5,
+              7,
+              0
+            ],
+            [
+              4,
+              1,
+              8,
+              3
+            ]
+          ]
+        },
+        "answer": "11",
+        "steps": 54,
+        "calls": 15,
+        "responseSha256": "99a085f259a7015db882b2808efbed0443953b806a0e73d34d96f4d2c6c25967",
+        "sourceSha256": "c7cc1e3d2e66010341fb01c79d0e814ec4b2158a0c383e46728362f14f3707b8",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "triangle-min-path-sum",
+        "feature": "Excluded padding and signed cached values",
+        "approachId": "memoization",
+        "inputKind": "default",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "triangle": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              4,
+              0,
+              0
+            ],
+            [
+              6,
+              5,
+              7,
+              0
+            ],
+            [
+              4,
+              1,
+              8,
+              3
+            ]
+          ]
+        },
+        "answer": "11",
+        "steps": 47,
+        "calls": 13,
+        "responseSha256": "ff44714c689986cb5545bf382a2872c261bc54534a0d4c8819dc56a711609f7d",
+        "sourceSha256": "30726fa60c6c88b5d96574103d12ea80c8538b7088d7510a78321329ba3a2560",
+        "memoValues": [
+          "11",
+          "#",
+          "#",
+          "#",
+          "9",
+          "10",
+          "#",
+          "#",
+          "7",
+          "6",
+          "10",
+          "#",
+          "4",
+          "1",
+          "8",
+          "3"
+        ],
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "edit-distance",
+        "feature": "Two-string prefix state",
+        "approachId": "recursion",
+        "inputKind": "default",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "word1": "cat",
+          "word2": "cut"
+        },
+        "answer": "1",
+        "steps": 51,
+        "calls": 14,
+        "responseSha256": "514a49ebf33c4f879ed987dc57bba51ea3c831b01a3bac3a9ed0f75cff18e97e",
+        "sourceSha256": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "edit-distance",
+        "feature": "Two-string prefix state",
+        "approachId": "memoization",
+        "inputKind": "default",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "word1": "horse",
+          "word2": "ros"
+        },
+        "answer": "3",
+        "steps": 97,
+        "calls": 28,
+        "responseSha256": "bf1aeb21e4682f6ad2df4240040642d29f594caa6df493895baf136070bbcf03",
+        "sourceSha256": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+        "memoValues": [
+          "0",
+          "1",
+          "\u00b7",
+          "\u00b7",
+          "1",
+          "1",
+          "\u00b7",
+          "\u00b7",
+          "2",
+          "2",
+          "1",
+          "\u00b7",
+          "3",
+          "2",
+          "2",
+          "\u00b7",
+          "4",
+          "3",
+          "3",
+          "2",
+          "5",
+          "4",
+          "4",
+          "3"
+        ],
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "house-robber-2",
+        "feature": "Multiple genuine recursive roots",
+        "approachId": "recursion",
+        "inputKind": "default",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "nums": [
+            2,
+            7,
+            9,
+            3,
+            1
+          ]
+        },
+        "answer": "11",
+        "steps": 66,
+        "calls": 18,
+        "responseSha256": "b588369d5dd4aed9feec02e72aa4687863e58afc78575bd2ea9a31fb2401108d",
+        "sourceSha256": "e367d96def169de44f8fed04de45d7e729b82778f6dc4e48834583aebe0c7e28",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "house-robber-2",
+        "feature": "Multiple genuine recursive roots",
+        "approachId": "memoization",
+        "inputKind": "default",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "nums": [
+            2,
+            7,
+            9,
+            3,
+            1
+          ]
+        },
+        "answer": "11",
+        "steps": 52,
+        "calls": 14,
+        "responseSha256": "c52dfcbeac317fde5ae48e80719ec10f41ff9881c36e12066e65847b2d47513e",
+        "sourceSha256": "443002026fff01422f37076993022ac049586bbb1da83bc4b4bda42b757f5b7d",
+        "memoValues": [
+          "0",
+          "2",
+          "7",
+          "11",
+          "11",
+          "0",
+          "7",
+          "9",
+          "10",
+          "10"
+        ],
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "frog-jump-k-distance",
+        "feature": "One-row memo table",
+        "approachId": "recursion",
+        "inputKind": "default",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "heights": [
+            10,
+            30,
+            40,
+            20,
+            50
+          ],
+          "k": 3
+        },
+        "answer": "40",
+        "steps": 55,
+        "calls": 15,
+        "responseSha256": "2cc34364d8ff4cdf41b2116c9b099ca22aa4982fd8ec212571bdc3694dde3e85",
+        "sourceSha256": "025d2eb1cb6cf6285705ca5a1373b5919db3367c38f87b366680f4182e86144d",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "frog-jump-k-distance",
+        "feature": "One-row memo table",
+        "approachId": "memoization",
+        "inputKind": "default",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "heights": [
+            10,
+            30,
+            40,
+            20,
+            50
+          ],
+          "k": 3
+        },
+        "answer": "40",
+        "steps": 36,
+        "calls": 10,
+        "responseSha256": "ace4aba6e8bb6abf98b1513725d92ca04dd047bf60b437f23973487af48b452b",
+        "sourceSha256": "553c55f26123e5251ccb492bb53165c156e9e261dc72b5e6ef4b31320780526c",
+        "memoValues": [
+          "0",
+          "20",
+          "30",
+          "10",
+          "40"
+        ],
+        "zeroHitVerified": true,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "count-partitions-given-diff",
+        "feature": "Known zero reused from cache",
+        "approachId": "recursion",
+        "inputKind": "default",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "d": 1,
+          "nums": [
+            1,
+            1,
+            2,
+            3
+          ]
+        },
+        "answer": "3",
+        "steps": 83,
+        "calls": 23,
+        "responseSha256": "e05cfba4f61ca35e25c443f2788d0445eb2a0f17981e25df05db6c6fd337bacf",
+        "sourceSha256": "9a214708774f2dbbcaa01c2edc76419632c0c125dbc28e58d8656b2dfa0e5c5d",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "chromium",
+        "browserVersion": "153.0.8010.12",
+        "problemId": "count-partitions-given-diff",
+        "feature": "Known zero reused from cache",
+        "approachId": "memoization",
+        "inputKind": "default",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "d": 1,
+          "nums": [
+            1,
+            1,
+            2,
+            3
+          ]
+        },
+        "answer": "3",
+        "steps": 76,
+        "calls": 21,
+        "responseSha256": "b14dc36cef7664a77859ff9faccc658a5191aa38acef657c300d7ccd3a8727ce",
+        "sourceSha256": "403fed0021622e16a70a71596cacad79e14ec57d71877e43a60e38e909082ff1",
+        "memoValues": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "\u00b7",
+          "2",
+          "1",
+          "\u00b7",
+          "0",
+          "\u00b7",
+          "2",
+          "\u00b7",
+          "\u00b7",
+          "1",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "3"
+        ],
+        "zeroHitVerified": true,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "ninja-and-his-friends",
+        "feature": "3D labelled memo slice",
+        "approachId": "recursion",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "grid": [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              9,
+              10,
+              11,
+              12
+            ]
+          ]
+        },
+        "answer": "42",
+        "steps": 97,
+        "calls": 30,
+        "responseSha256": "09586963ac3dae8e6a0fb09005cb57aa5f756081f603b5cb86eaf74f01c708c7",
+        "sourceSha256": "238f84cf4906210faef13c1f4cb060588b020aa600b4ac1f21c098b11af4b0d6",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "ninja-and-his-friends",
+        "feature": "3D labelled memo slice",
+        "approachId": "memoization",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "grid": [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              9,
+              10,
+              11,
+              12
+            ]
+          ]
+        },
+        "answer": "42",
+        "steps": 97,
+        "calls": 30,
+        "responseSha256": "d463fbcb8eef2928ee17604120f5b049fa4cb50db0227a7109fb361fdc020589",
+        "sourceSha256": "b6ae52eeb42da015e288492027c151910517edf48d331d5f075156aaff246fc4",
+        "memoValues": [
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "42",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7"
+        ],
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "triangle-min-path-sum",
+        "feature": "Excluded padding and signed cached values",
+        "approachId": "recursion",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "triangle": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              2,
+              3,
+              0
+            ],
+            [
+              1,
+              -1,
+              -3
+            ]
+          ]
+        },
+        "answer": "-1",
+        "steps": 26,
+        "calls": 7,
+        "responseSha256": "01d9d76486134b0cf1a6b6f61b70295ec6d1c7b81652fef0005a703fa164ec2b",
+        "sourceSha256": "c7cc1e3d2e66010341fb01c79d0e814ec4b2158a0c383e46728362f14f3707b8",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "triangle-min-path-sum",
+        "feature": "Excluded padding and signed cached values",
+        "approachId": "memoization",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "triangle": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              2,
+              3,
+              0
+            ],
+            [
+              1,
+              -1,
+              -3
+            ]
+          ]
+        },
+        "answer": "-1",
+        "steps": 26,
+        "calls": 7,
+        "responseSha256": "f4d45fa456bc1c26218ebb1091a3b20be9bd33894e8b8b6593cfd5c6b472afaf",
+        "sourceSha256": "30726fa60c6c88b5d96574103d12ea80c8538b7088d7510a78321329ba3a2560",
+        "memoValues": [
+          "-1",
+          "#",
+          "#",
+          "1",
+          "0",
+          "#",
+          "1",
+          "-1",
+          "-3"
+        ],
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "edit-distance",
+        "feature": "Two-string prefix state",
+        "approachId": "recursion",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "word1": "abc",
+          "word2": "xyz"
+        },
+        "answer": "3",
+        "steps": 315,
+        "calls": 94,
+        "responseSha256": "b8867096b33c06db219132684665919f1151a636fbdf889cf47b76d32088bd2a",
+        "sourceSha256": "64fba0a2eba92f5978705a4bcfe205f634642effece5eee7450c8f10a20935e8",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "edit-distance",
+        "feature": "Two-string prefix state",
+        "approachId": "memoization",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "word1": "kitten",
+          "word2": "sitting"
+        },
+        "answer": "3",
+        "steps": 333,
+        "calls": 98,
+        "responseSha256": "baa94a6e1a0717099e328e97a1072d100251656704ecc5ef24bed9cb4ec8bd0f",
+        "sourceSha256": "c5b30b9f49877a4bb0326f79daa991affcc5ef358ce3c828eeaf21a575e1923a",
+        "memoValues": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "1",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "2",
+          "2",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "3",
+          "3",
+          "2",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "4",
+          "4",
+          "3",
+          "2",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "5",
+          "4",
+          "3",
+          "2",
+          "2",
+          "3",
+          "4",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "\u00b7",
+          "2",
+          "3"
+        ],
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "house-robber-2",
+        "feature": "Multiple genuine recursive roots",
+        "approachId": "recursion",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "nums": [
+            1,
+            2,
+            1,
+            1
+          ]
+        },
+        "answer": "3",
+        "steps": 38,
+        "calls": 10,
+        "responseSha256": "c969b045016e4e3a9e8babd7e5d9dfe95c5d0a8cc70c071247b30ddf018daac3",
+        "sourceSha256": "e367d96def169de44f8fed04de45d7e729b82778f6dc4e48834583aebe0c7e28",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "house-robber-2",
+        "feature": "Multiple genuine recursive roots",
+        "approachId": "memoization",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "nums": [
+            1,
+            2,
+            1,
+            1
+          ]
+        },
+        "answer": "3",
+        "steps": 38,
+        "calls": 10,
+        "responseSha256": "a995e83db31a1a6dc1cce382323eeedb6c2a8fc96bad4249a42a6998223b4d25",
+        "sourceSha256": "443002026fff01422f37076993022ac049586bbb1da83bc4b4bda42b757f5b7d",
+        "memoValues": [
+          "0",
+          "1",
+          "2",
+          "2",
+          "0",
+          "2",
+          "2",
+          "3"
+        ],
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "frog-jump-k-distance",
+        "feature": "One-row memo table",
+        "approachId": "recursion",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "heights": [
+            50,
+            20,
+            60,
+            30,
+            10,
+            40,
+            20
+          ],
+          "k": 2
+        },
+        "answer": "70",
+        "steps": 121,
+        "calls": 33,
+        "responseSha256": "9487867f0aa54f3328b8123ecc8496ba5575fec0973ea39e11b5bbee11c47f4c",
+        "sourceSha256": "025d2eb1cb6cf6285705ca5a1373b5919db3367c38f87b366680f4182e86144d",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "frog-jump-k-distance",
+        "feature": "One-row memo table",
+        "approachId": "memoization",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "theme": "light",
+        "input": {
+          "heights": [
+            50,
+            20,
+            60,
+            30,
+            10,
+            40,
+            20
+          ],
+          "k": 2
+        },
+        "answer": "70",
+        "steps": 44,
+        "calls": 12,
+        "responseSha256": "90b3be30ce3d72c8c874a92f6078755b427f81780714b3d5730b48ade075f075",
+        "sourceSha256": "553c55f26123e5251ccb492bb53165c156e9e261dc72b5e6ef4b31320780526c",
+        "memoValues": [
+          "0",
+          "30",
+          "10",
+          "40",
+          "60",
+          "50",
+          "70"
+        ],
+        "zeroHitVerified": true,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "count-partitions-given-diff",
+        "feature": "Known zero reused from cache",
+        "approachId": "recursion",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "d": 1,
+          "nums": [
+            1,
+            2,
+            3
+          ]
+        },
+        "answer": "0",
+        "steps": 1,
+        "calls": 0,
+        "responseSha256": "f0870ec0fbe6c4ba4ade68ba68615b241bc308f6bcb58f253bb6822927519c12",
+        "sourceSha256": "9a214708774f2dbbcaa01c2edc76419632c0c125dbc28e58d8656b2dfa0e5c5d",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      },
+      {
+        "engine": "firefox",
+        "browserVersion": "155.0",
+        "problemId": "count-partitions-given-diff",
+        "feature": "Known zero reused from cache",
+        "approachId": "memoization",
+        "inputKind": "alternate",
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "theme": "dark",
+        "input": {
+          "d": 1,
+          "nums": [
+            1,
+            2,
+            3
+          ]
+        },
+        "answer": "0",
+        "steps": 1,
+        "calls": 0,
+        "responseSha256": "392f36484cef1243571fadc65e1a6e7c29ac99477c067aed99677eaa91d23095",
+        "sourceSha256": "403fed0021622e16a70a71596cacad79e14ec57d71877e43a60e38e909082ff1",
+        "memoValues": null,
+        "zeroHitVerified": false,
+        "exactBaseline": true,
+        "viewsDoNotExecute": true
+      }
+    ],
+    "screenshots": [
+      {
+        "filename": "ninja-and-his-friends-chromium-320-dark.png",
+        "sha256": "da96c9edc4f40956e1dd47d69615eb46e61f64d0738c61183a55968662475871",
+        "geometry": {
+          "target": {
+            "top": 60.9375,
+            "bottom": 232.9375,
+            "left": 50,
+            "right": 303.625
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 49,
+            "left": 0,
+            "right": 320
+          },
+          "width": 320,
+          "height": 568
+        }
+      },
+      {
+        "filename": "triangle-min-path-sum-chromium-1366-light.png",
+        "sha256": "874aacded6466a2c275022b0c61dfeabff12e3c7da1896f306969361a0b33c11",
+        "geometry": {
+          "target": {
+            "top": 56.984375,
+            "bottom": 276.984375,
+            "left": 74,
+            "right": 1324
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 45,
+            "left": 0,
+            "right": 1366
+          },
+          "width": 1366,
+          "height": 768
+        }
+      },
+      {
+        "filename": "edit-distance-chromium-320-dark.png",
+        "sha256": "a53a6a0de2c9bb7c09687b94c90d6dfa45dc63a2b02a147088a5ae21669dc615",
+        "geometry": {
+          "target": {
+            "top": 61.453125,
+            "bottom": 377.453125,
+            "left": 50,
+            "right": 328.203125
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 49,
+            "left": 0,
+            "right": 320
+          },
+          "width": 320,
+          "height": 568
+        }
+      },
+      {
+        "filename": "house-robber-2-chromium-1366-light.png",
+        "sha256": "e1e3875bafeb73bfa79e5ac3c7d39b847629d5bc3741680056a5564996f212e2",
+        "geometry": {
+          "target": {
+            "top": 57.1875,
+            "bottom": 181.1875,
+            "left": 74,
+            "right": 1324
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 45,
+            "left": 0,
+            "right": 1366
+          },
+          "width": 1366,
+          "height": 768
+        }
+      },
+      {
+        "filename": "frog-jump-k-distance-chromium-320-dark.png",
+        "sha256": "010dae42b4d959219d9cae86f5e32d5aa1d54c4e46076a8c7f5435949fd0609f",
+        "geometry": {
+          "target": {
+            "top": 61.234375,
+            "bottom": 137.234375,
+            "left": 50,
+            "right": 469.609375
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 49,
+            "left": 0,
+            "right": 320
+          },
+          "width": 320,
+          "height": 568
+        }
+      },
+      {
+        "filename": "count-partitions-given-diff-chromium-1366-light.png",
+        "sha256": "f5ca61a47554f91f68666781b15d96e2c9a7a2f23b1c8d299225e5ad5ceb49c1",
+        "geometry": {
+          "target": {
+            "top": 57.375,
+            "bottom": 325.375,
+            "left": 74,
+            "right": 1324
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 45,
+            "left": 0,
+            "right": 1366
+          },
+          "width": 1366,
+          "height": 768
+        }
+      }
+    ],
+    "requests": [
+      {
+        "engine": "chromium",
+        "problemId": "ninja-and-his-friends",
+        "method": "GET",
+        "url": "/api/problems/ninja-and-his-friends/execute"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "ninja-and-his-friends",
+        "method": "POST",
+        "url": "/api/problems/ninja-and-his-friends/execute?approach=recursion"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "ninja-and-his-friends",
+        "method": "POST",
+        "url": "/api/problems/ninja-and-his-friends/execute?approach=memoization"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "triangle-min-path-sum",
+        "method": "GET",
+        "url": "/api/problems/triangle-min-path-sum/execute"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "triangle-min-path-sum",
+        "method": "POST",
+        "url": "/api/problems/triangle-min-path-sum/execute?approach=recursion"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "triangle-min-path-sum",
+        "method": "POST",
+        "url": "/api/problems/triangle-min-path-sum/execute?approach=memoization"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "edit-distance",
+        "method": "GET",
+        "url": "/api/problems/edit-distance/execute"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "edit-distance",
+        "method": "POST",
+        "url": "/api/problems/edit-distance/execute?approach=recursion"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "edit-distance",
+        "method": "POST",
+        "url": "/api/problems/edit-distance/execute?approach=memoization"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "house-robber-2",
+        "method": "GET",
+        "url": "/api/problems/house-robber-2/execute"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "house-robber-2",
+        "method": "POST",
+        "url": "/api/problems/house-robber-2/execute?approach=recursion"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "house-robber-2",
+        "method": "POST",
+        "url": "/api/problems/house-robber-2/execute?approach=memoization"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "frog-jump-k-distance",
+        "method": "GET",
+        "url": "/api/problems/frog-jump-k-distance/execute"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "frog-jump-k-distance",
+        "method": "POST",
+        "url": "/api/problems/frog-jump-k-distance/execute?approach=recursion"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "frog-jump-k-distance",
+        "method": "POST",
+        "url": "/api/problems/frog-jump-k-distance/execute?approach=memoization"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "count-partitions-given-diff",
+        "method": "GET",
+        "url": "/api/problems/count-partitions-given-diff/execute"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "count-partitions-given-diff",
+        "method": "POST",
+        "url": "/api/problems/count-partitions-given-diff/execute?approach=recursion"
+      },
+      {
+        "engine": "chromium",
+        "problemId": "count-partitions-given-diff",
+        "method": "POST",
+        "url": "/api/problems/count-partitions-given-diff/execute?approach=memoization"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "ninja-and-his-friends",
+        "method": "GET",
+        "url": "/api/problems/ninja-and-his-friends/execute"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "ninja-and-his-friends",
+        "method": "POST",
+        "url": "/api/problems/ninja-and-his-friends/execute?approach=recursion"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "ninja-and-his-friends",
+        "method": "POST",
+        "url": "/api/problems/ninja-and-his-friends/execute?approach=memoization"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "triangle-min-path-sum",
+        "method": "GET",
+        "url": "/api/problems/triangle-min-path-sum/execute"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "triangle-min-path-sum",
+        "method": "POST",
+        "url": "/api/problems/triangle-min-path-sum/execute?approach=recursion"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "triangle-min-path-sum",
+        "method": "POST",
+        "url": "/api/problems/triangle-min-path-sum/execute?approach=memoization"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "edit-distance",
+        "method": "GET",
+        "url": "/api/problems/edit-distance/execute"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "edit-distance",
+        "method": "POST",
+        "url": "/api/problems/edit-distance/execute?approach=recursion"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "edit-distance",
+        "method": "POST",
+        "url": "/api/problems/edit-distance/execute?approach=memoization"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "house-robber-2",
+        "method": "GET",
+        "url": "/api/problems/house-robber-2/execute"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "house-robber-2",
+        "method": "POST",
+        "url": "/api/problems/house-robber-2/execute?approach=recursion"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "house-robber-2",
+        "method": "POST",
+        "url": "/api/problems/house-robber-2/execute?approach=memoization"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "frog-jump-k-distance",
+        "method": "GET",
+        "url": "/api/problems/frog-jump-k-distance/execute"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "frog-jump-k-distance",
+        "method": "POST",
+        "url": "/api/problems/frog-jump-k-distance/execute?approach=recursion"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "frog-jump-k-distance",
+        "method": "POST",
+        "url": "/api/problems/frog-jump-k-distance/execute?approach=memoization"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "count-partitions-given-diff",
+        "method": "GET",
+        "url": "/api/problems/count-partitions-given-diff/execute"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "count-partitions-given-diff",
+        "method": "POST",
+        "url": "/api/problems/count-partitions-given-diff/execute?approach=recursion"
+      },
+      {
+        "engine": "firefox",
+        "problemId": "count-partitions-given-diff",
+        "method": "POST",
+        "url": "/api/problems/count-partitions-given-diff/execute?approach=memoization"
+      }
+    ],
+    "exitCode": 0,
+    "executions": 36,
+    "admittedExecutions": 36,
+    "scriptsAfter": {
+      "docs/ui-revamp/dp-approaches/long-tracing-compatibility.cjs": "e49108a65e799531fcdceb38bac4d557a55efc96090d95c482d4c13a4d4bb1ca",
+      "docs/ui-revamp/dp-approaches/long-tracing-profile.cjs": "6d7f78788c331cacb24c4089a92b28bd4f27a722ad90552e92d28afc7c955a0c",
+      "docs/ui-revamp/evidence/pace-executions.cjs": "1b1989254602bb8a62569ffb9e1fade5e72b33776250e2913890d5d593a13d7b",
+      "docs/ui-revamp/evidence/served-build-identity.cjs": "9774351736081b6445d42cac8b86d1f52b6e33bcf88be1202765de40c349f0f9",
+      "frontend/src/trace/decodeTrace.js": "7e6189dd314c302b03c3bcb01776575b8362045acbebb47e6b9d4937498aea8c",
+      "frontend/src/trace/recursionTree.js": "ec54da693e157f485154fd3669104b6dffca0e89842dfad1b0584c68541f78df"
+    },
+    "jarAfter": "1f33231836a25d2266855b3ca261b848b316f74338e04084a47c333aecd7b3b5"
+  },
+  "files": {
+    "frontend/src/trace/longValues.contract.test.jsx": {
+      "sha256": "cbefc26c994c73b29c7b03931727c8cfc60c38f97e4f330732e80d61c7151ac9",
+      "bytes": 6812,
+      "utf8NoBomLfOneTerminalLf": true
+    },
+    "frontend/src/trace/fixtures/synthetic-long-full.json": {
+      "sha256": "05efb7d53638e3e27c94a8c70aca937a1d87fa0ea557e4339fea0083423d1785",
+      "bytes": 61637,
+      "utf8NoBomLfOneTerminalLf": true
+    },
+    "frontend/src/trace/fixtures/synthetic-long-delta.json": {
+      "sha256": "e9fb72d9002b34e2671bddd1e3c19a90352c527b51425860dbdc646fb1d2d00a",
+      "bytes": 38976,
+      "utf8NoBomLfOneTerminalLf": true
+    },
+    "docs/ui-revamp/dp-approaches/long-tracing-profile.cjs": {
+      "sha256": "6d7f78788c331cacb24c4089a92b28bd4f27a722ad90552e92d28afc7c955a0c",
+      "bytes": 4002,
+      "utf8NoBomLfOneTerminalLf": true
+    },
+    "docs/ui-revamp/dp-approaches/long-tracing-profile.test.cjs": {
+      "sha256": "23931d85332d2cc5fc2bf2e95cea5a01a5816ea1a8b34b9c479d41c1e0ba92f4",
+      "bytes": 3007,
+      "utf8NoBomLfOneTerminalLf": true
+    },
+    "docs/ui-revamp/dp-approaches/long-tracing-compatibility.cjs": {
+      "sha256": "e49108a65e799531fcdceb38bac4d557a55efc96090d95c482d4c13a4d4bb1ca",
+      "bytes": 16168,
+      "utf8NoBomLfOneTerminalLf": true
+    }
+  },
+  "exclusions": [
+    "Balanced representative browser matrix, not every input in every engine/theme/viewport",
+    "No new owner or expanded public input domain",
+    "Synthetic actual helper fixtures do not certify a public DP algorithm",
+    "No performance neutrality claim from output equality",
+    "No real-device, physical keyboard, human learner or actual screen-reader acceptance",
+    "Existing legacy evidence folders unchanged; external browser outputs only"
+  ]
+}

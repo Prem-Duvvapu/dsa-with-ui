@@ -3678,3 +3678,37 @@ A separately reviewed long-evaluator prerequisite must preserve existing int tra
 no narrowing, BigInteger or modulus semantics are invented. The official linked problem's
 answer-fit condition is verified for later statement reconciliation. The full objective
 remains open; no next implementation begins before this package's verified merge.
+
+### Edit Distance published; long helper locally verified — 2026-12-01
+
+Edit Distance #243 merged as `b18eed616a84463b4f97cf5bf9a171c8d8964a29` after exact-head
+push/PR CI46579878948/46579964701; post-merge CI46580206014 passes. The next medium
+branch `feat/long-dp-instrumentation` changes one production helper source only. Named
+long APIs and nullable Long memo values retain old int signatures with checked narrowing;
+existing Rod Cutting long instrumentation stays untouched. No new catalogue registration,
+source listing, input bound, dependency, budget change or candidate promotion is included.
+
+Reflective API RED9/10 (old int control passes) precedes11 focused GREEN. Full clean
+backend8,428/84suites/500 unchanged skips and432 unchanged golden checks pass. Actual
+431-owner/485-approach registry captures execute both examples:970 runs /1,940 full-delta
+normalized payloads, all byte-identical before/after. All1,114 target/JAR files match;
+only the helper and nested State class outputs change. Frozen JAR `1f33231836a25d2266855b3ca261b848b316f74338e04084a47c333aecd7b3b5`.
+
+No production frontend change.22 new synthetic contract tests use real helper full/delta
+exports to prove decimal-string preservation including beyond2^53 and signed-long extrema.
+External Number-coercion mutation fails as expected without touching production source.
+Normal full frontend1,078/94files plus build and223 Node guards pass.36 actual browser
+executions (12 canonical controls/24 restored rec-memo cases) cover six registry-derived
+helper shapes in Chromium/Firefox, declared examples, balanced themes/phone-desktop.
+No execution on view changes; sources, anchors, inputs, results and trace steps match the
+baseline. Six selected PNGs are directly viewed; phone tables use local panning. This is
+bounded compatibility, not every input×engine×theme or real-device acceptance.
+
+The early external AFTER capture overlapping Maven compilation is excluded/retained;
+a class-delta script expectation is corrected for the nested State output. Neither is an
+application defect/fix. Long arithmetic is bounded Java long, int suppliers retain int
+arithmetic, and output equality does not establish memory/performance neutrality.
+[Verification](dp-approaches/long-tracing/VERIFICATION.md) records reproducible evidence.
+Inventory remains26 verified/merged,29 planned,1 different formulation. Distinct preflight
+continues read-only; no owner implementation begins before the helper's verified merge.
+Full project completion remains open.
