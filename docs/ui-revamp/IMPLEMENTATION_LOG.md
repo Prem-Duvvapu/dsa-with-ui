@@ -3814,3 +3814,38 @@ panning/cropping limits. Both actual phases exit0; all21 frozen files, JAR and a
 stay exact. Only verified owned dev/preview/backend groups are stopped; ports free.
 No new app source/input/budget/candidate changes. Independent final review and exact-head
 CI govern this package's publication; seven npm findings and broader release work remain.
+
+### Committed URL ownership publication package — 2026-12-07
+
+#246 merged `b2b27e2` after push/PR CI47880995139/47881178068; post-main
+CI47881875712 passes. Its prior local-only tracker status is reconciled here.
+
+During Router migration preparation, two real React18 Suspense/startTransition cases
+expose a separate defect on the currently installed Router6.30.6: a destination renders
+and suspends, publishing its setter/state refs during render; typing on the still-visible
+library then copies speculative state or navigates to the speculative pathname.
+The existing layout effect now publishes both refs only after commit, before its
+identity early-return. Token identity, pending bounds, one-writer ownership, query
+semantics, replace navigation and unmount guards are unchanged. See RCA-054 follow-up.
+
+The owner requests merging the changes already made and stopping new changes. This
+package therefore contains the existing hook repair and its two regression cases,
+with verification notes. The isolated Router7 candidate and browser harness preparation
+remain external and uninstalled. No manifests, lockfile, transition flags, backend,
+styles or UI structures change; Router's two production audit entries remain pending.
+
+Final exact tests: fixed7/7 exit0; HEAD's old hook2failed/5passed exit1 on the state/path
+assertions; byte-exact restoration7/7 exit0. They also cover t→ty→typed, unrelated query
+parameters, release retention and external push/Back/Forward through retired own tokens.
+All5 earlier tests remain unchanged. Independent six-gate review finds no code blockers.
+
+A sequential, signal-observing local run records actual exits0 for mvn -B test
+(8,439 cases/85 suites,0 failures/errors,500 unchanged skips), launcher cleanup, npm ci,
+npx vitest run (1,080/94 files),313 Node evidence tests and npx vite build. Hook/test,
+manifest, lock and POM hashes stay unchanged across the run; Router/core are6.30.6.
+New JS is index-Bsts8iNQ.js (396.00kB/126.25kB gzip), CSS index-DL2roZqZ.css
+(99.09kB/17.96kB gzip). No new real-backend browser or public-deployment certification
+is claimed for this logic-only package. External raw receipts are in
+/home/prem/validation/dsa-router-security-dec07/url-final-router6-* and merge-*.
+Exact-head push/PR and post-merge CI remain publication gates. Full completion is open;
+no next implementation package starts in this publication-only turn.
