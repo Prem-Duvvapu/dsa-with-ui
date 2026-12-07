@@ -5,8 +5,8 @@ import { useLocation, useSearchParams } from 'react-router-dom';
  * Search parameters that are always the latest thing this component wrote, plus a counter
  * of the navigations it did NOT write.
  *
- * The router runs navigation inside a React transition (the `v7_startTransition` future
- * flag), so after `setSearchParams` the router's own `params` keep describing the OLD URL
+ * The router runs navigation inside a React transition, so after `setSearchParams` the
+ * router's own `params` keep describing the OLD URL
  * for a render or more. A text input bound to `?q` lost keystrokes that way, and two writes
  * in one tick raced. So this keeps its own `latest` copy, advanced synchronously on every
  * write and re-rendered at once.
@@ -53,9 +53,7 @@ export default function useLatestSearchParams() {
   const [, rerender] = useReducer((n) => n + 1, 0);
   const mounted = useRef(true);
   const setRef = useRef(setRouterParams);
-  setRef.current = setRouterParams;
   const stateRef = useRef(location.state);
-  stateRef.current = location.state;
 
   useEffect(() => {
     mounted.current = true;
@@ -63,6 +61,11 @@ export default function useLatestSearchParams() {
   }, []);
 
   useLayoutEffect(() => {
+    // Event handlers still belong to the visible committed UI while a destination is
+    // suspended. Publishing during render leaked that destination's state and pathname
+    // into urgent writes from the old page, even though latest itself stayed committed.
+    setRef.current = setRouterParams;
+    stateRef.current = location.state;
     if (identity === committedKey.current) return;
     committedKey.current = identity;
     const token = location.state?.[WRITE_KEY];
@@ -75,7 +78,7 @@ export default function useLatestSearchParams() {
     pending.current = [];
     latest.current = routerParams;
     setNavigation((n) => n + 1);
-  }, [identity, location.state, routerParams]);
+  }, [identity, location.state, routerParams, setRouterParams]);
 
   const update = useCallback((mutate) => {
     if (!mounted.current) return;

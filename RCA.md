@@ -1578,6 +1578,28 @@ not CSS scaling; captures use the actual zoomed surface because CSS-sized clips 
 - **Lesson:** a native control owns its activation and navigation keys even when it
   is not represented by an ARIA composite-widget role.
 
+### RCA-054 follow-up — 2026-12-07 suspended navigation leaked URL ownership
+
+A pending React transition could render `useLatestSearchParams` for another pathname or
+location state and then suspend. The visible page's retained search handler still used
+refs updated during that uncommitted render: typing on `/library` could navigate to
+`/other`, or copy the destination's state into its own search update. Committed-only
+parameter adoption did not protect the separately published setter and state refs.
+
+Publish both refs in the existing layout effect, before the location-identity early
+return; include the router setter in its dependencies. Synchronous local query updates,
+write tokens, bounded pending entries, external-navigation counting and unmount guards
+remain unchanged. This repair retains Router 6.30.6 and its transition future flags;
+the prepared Router 7 dependency migration is not part of this package.
+
+Two controlled Suspense/startTransition regressions exercise same-path and cross-path
+navigation, urgent successive typing, unrelated parameters, state/path ownership,
+suspension release and actual external push/Back/Forward through retired write tokens.
+The final tests fail against HEAD's old hook (2 failed, 5 passed: speculative state and
+pathname assertions), then pass 7/7 after byte-exact restoration of the fix. All five
+existing tests and their assertions remain. This is React/router regression proof,
+not a new real-backend browser or public deployment certification.
+
 ## RCA-055 — Correct-looking traces with wrong answers, found by writing the problem statements
 
 - **Discovered:** 2026-10-02, while writing own-words statements for every problem (#163, #164
