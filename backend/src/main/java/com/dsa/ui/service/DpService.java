@@ -215,6 +215,17 @@ public class DpService implements ProblemProvider {
 
     private static ComplexityDetail bulkComplexity(String id) {
         return switch (id) {
+            case "distinct-subsequences" -> new ComplexityDetail(
+                    "O(M * N)",
+                    "M and N are source and target lengths. Within the nonempty visualizer domain, "
+                            + "fills every prefix pair once with constant work per cell; the exact base-inclusive bound is O((M+1)*(N+1)).",
+                    "Prefix position-selection tabulation",
+                    "O(M * N)",
+                    "Retains the full (M+1) by (N+1) long-count table. The scalar output uses O(1); "
+                            + "animation snapshots and visualization bookkeeping are excluded.",
+                    "Full prefix-count table",
+                    "Auxiliary Space: O(M * N)",
+                    "Full DP table; scalar output");
             case "edit-distance" -> new ComplexityDetail(
                     "O(M * N)",
                     "M and N are the source and target lengths. Within the nonempty visualizer domain, "

@@ -1,6 +1,49 @@
 # DP solution approaches: implementation and UX plan
 
-## Current verification checkpoint — 2026-12-01
+## Current verification checkpoint — 2026-12-07
+
+Distinct Subsequences now passes its own local source/runtime/API/browser gates on
+`feat/distinct-subsequences-approaches`, based on merged #244 / `0788ab9`. Real long
+skip-first recursion and nullable memoization preserve canonical full-table execution,
+source, spec, examples and all431 golden files. Caps are source6/target10 recursion,
+source10/target9 memoization and unchanged source12/target10 canonical; no clipping.
+The owner-specific full-table complexity and omitted official answer-fit condition are
+corrected RED-first. Inventory now27 locally verified,28 planned,1 different formulation;
+previous26 are merged. Exact-head CI governs this package's publication.
+
+Evidence: registration/metadata RED2/2 plus actual detail-constraint RED1/1;11 focused
+GREEN;8,439 backend cases/500 unchanged skips;432 golden checks;1,078 frontend tests/
+build;313 Node guards. All1,936 unrelated full/delta baseline payloads match exactly;
+canonical steps/code/input/spec/examples stay exact with expected metadata/teaching
+changes.66 standalone API requests,60 browser rows and14 planned PNG inspections pass,
+plus a clean supplemental geometry image explains the cropped Code-view root. The
+largest measured full/delta responses are1,576,703/910,314 bytes. All13 phase exits and
+source/JAR/asset identities pass. [Verification](dp-approaches/distinct-subsequences/VERIFICATION.md)
+records limits, exclusions, service observation and publication gates. Broader source,
+dependency, D6/D7, device/human, performance and release/rollback gates stay open.
+
+## Distinct implementation continuation — 2026-12-07
+
+The owner resumed the full completion goal after the requested stop. The long-helper
+prerequisite merged #244 / `0788ab9` with exact-head push/PR CI46583640123/46583657739
+and post-merge CI46583915208 passing. Distinct Subsequences now starts on a fresh
+`feat/distinct-subsequences-approaches` branch from that main. Backend implementation,
+browser/evidence work and independent read-only review have separate agent ownership;
+only the backend agent runs Maven. No runtime proof is accepted while source/JAR/probes
+are changing.
+
+Preserve the existing canonical full-table long solution, source, examples and input
+caps. Add the actual skip-first prefix recurrence as recursion and nullable memoization,
+with complete long Java sources and explicit fitting examples. Proposed recursion6×10
+and memo10×9 caps require actual trace, envelope and both-wire measurements. Correct
+only the demonstrated full-table complexity metadata and the omitted official
+final-answer-fit constraint; keep authored constraints distinct from visualizer caps.
+Own API/sampler/recovery/navigation/identity/visual gates must pass before inventory
+promotion. Inventory remains26 verified/merged,29 planned,1 different formulation until
+then. All broader source/dependency, D6/D7, device/human, performance and release gates
+remain open.
+
+## Long-helper verification checkpoint — 2026-12-01
 
 Edit Distance merged #243 / `b18eed6`. Exact-head push/PR CI46579878948/46579964701
 and post-merge CI46580206014 pass. Inventory26/56 verified/merged,29 planned,1 different

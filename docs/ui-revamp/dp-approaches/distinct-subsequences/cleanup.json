@@ -1,0 +1,28 @@
+{
+  "finished": "2026-12-07T16:43:02.775488+00:00",
+  "ownedServicesStopped": [
+    {
+      "name": "backend",
+      "pid": 4040,
+      "verifiedCommand": "java -jar backend/target/dsa-backend-1.0.0.jar",
+      "verifiedCwd": "/home/prem/dsa-p8",
+      "signal": "SIGTERM"
+    },
+    {
+      "name": "frontend",
+      "pid": 4088,
+      "verifiedCommand": "node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 5180 --strictPort",
+      "verifiedCwd": "/home/prem/dsa-p8/frontend",
+      "signal": "SIGTERM"
+    }
+  ],
+  "portsFree": [
+    8923,
+    5180
+  ],
+  "jarSha256": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+  "targetEntriesMatchingJar": 1118,
+  "all23FrozenHashesMatch": true,
+  "prior137EvidenceFilesUnchanged": true,
+  "firstServices": "See services-ended-observation.json: verified absent before restarting same frozen build; no shutdown cause inferred."
+}

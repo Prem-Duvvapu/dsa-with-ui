@@ -4,7 +4,7 @@ const path=require('node:path');
 const assert=require('node:assert/strict');
 const {createHash}=require('node:crypto');
 const {family,cases,maximum,oracle}=require('./dp-audit-profile.cjs');
-const out=path.join(__dirname,family);
+const out=process.env.AUDIT_OUTPUT_DIR?path.resolve(process.env.AUDIT_OUTPUT_DIR):path.join(__dirname,family);
 const api=process.env.BACKEND_URL||'http://127.0.0.1:8923';
 const read=name=>JSON.parse(fs.readFileSync(path.join(out,name),'utf8'));
 (async()=>{
@@ -63,6 +63,13 @@ const read=name=>JSON.parse(fs.readFileSync(path.join(out,name),'utf8'));
     assert(Date.parse(editRecovery.generated)>=packaged);
     assert(require('./edit-distance-evidence-contract.cjs').validateEditDistanceEvidenceManifest({recovery:editRecovery,
       sampler:read('sampler-api-results.json'),transport,navigation:editNavigation,assets:comparison.servedBuild.assets}));
+  }
+  const distinctRecovery=family==='distinct-subsequences'?read('input-recovery-results.json'):null;
+  const distinctNavigation=family==='distinct-subsequences'?read('navigation-results.json'):null;
+  if(distinctRecovery){
+    assert(Date.parse(distinctRecovery.generated)>=packaged);
+    assert(require('./distinct-subsequences-evidence-contract.cjs').validateDistinctSubsequencesEvidenceManifest({recovery:distinctRecovery,
+      sampler:read('sampler-api-results.json'),transport,navigation:distinctNavigation,boundaries:read('boundary-results.json'),assets:comparison.servedBuild.assets}));
   }
   const edges=['subset-family','capacity-family','coin-family'].includes(family)?read('edge-results.json'):null;
   if(edges){
@@ -123,7 +130,7 @@ const read=name=>JSON.parse(fs.readFileSync(path.join(out,name),'utf8'));
       if(row.approachId!=='recursion')assert(row.tableSummaryMatchesActualCells&&row.tableCellLabelsMatchActualCells);
     }
   }
-  const compatibilityFamily=family==='circular-activity-obstacles'?'linear-grid':family==='falling-triangle'?'circular-activity-obstacles':family==='subset-family'?'falling-triangle':family==='capacity-family'?'subset-family':family==='coin-family'?'capacity-family':family==='lcs'?'coin-family':family==='lps'?'lcs':family==='edit-distance'?'lps':null;
+  const compatibilityFamily=family==='circular-activity-obstacles'?'linear-grid':family==='falling-triangle'?'circular-activity-obstacles':family==='subset-family'?'falling-triangle':family==='capacity-family'?'subset-family':family==='coin-family'?'capacity-family':family==='lcs'?'coin-family':family==='lps'?'lcs':family==='edit-distance'?'lps':family==='distinct-subsequences'?'edit-distance':null;
   const compatibility=compatibilityFamily?read(`${compatibilityFamily==='circular-activity-obstacles'?'circular':compatibilityFamily}-compatibility/chromium-standard-zoom1.json`):null;
   if(compatibility){
     assert(compatibility.realBackend&&compatibility.buildMode==='production-preview'&&compatibility.engine==='chromium');
@@ -138,7 +145,7 @@ const read=name=>JSON.parse(fs.readFileSync(path.join(out,name),'utf8'));
     }
   }
   const assets=documents[0].servedBuild.assets;
-  for(const doc of [...documents,comparison,...(recovery?[recovery]:[]),...(lcsRecovery?[lcsRecovery]:[]),...(lcsNavigation?[lcsNavigation]:[]),...(lpsRecovery?[lpsRecovery]:[]),...(lpsNavigation?[lpsNavigation]:[]),...(editRecovery?[editRecovery]:[]),...(editNavigation?[editNavigation]:[]),...(compatibility?[compatibility]:[]),...(shapes?[shapes]:[]),...(edges?[edges]:[])])assert.deepEqual(doc.servedBuild.assets,assets);
+  for(const doc of [...documents,comparison,...(recovery?[recovery]:[]),...(lcsRecovery?[lcsRecovery]:[]),...(lcsNavigation?[lcsNavigation]:[]),...(lpsRecovery?[lpsRecovery]:[]),...(lpsNavigation?[lpsNavigation]:[]),...(editRecovery?[editRecovery]:[]),...(editNavigation?[editNavigation]:[]),...(distinctRecovery?[distinctRecovery]:[]),...(distinctNavigation?[distinctNavigation]:[]),...(compatibility?[compatibility]:[]),...(shapes?[shapes]:[]),...(edges?[edges]:[])])assert.deepEqual(doc.servedBuild.assets,assets);
   const html=fs.readFileSync(path.resolve(__dirname,'../../../frontend/dist/index.html'),'utf8');
   for(const asset of assets)assert(html.includes(asset));
   for(const doc of documents)for(const row of doc.rows) {
@@ -153,13 +160,14 @@ const read=name=>JSON.parse(fs.readFileSync(path.join(out,name),'utf8'));
   const rows=documents.flatMap(doc=>doc.rows);
   const result={generated:new Date().toISOString(),passed:true,sourceHashes:Object.fromEntries(hashes),
     packagedBackendAt:new Date(packaged).toISOString(),assets,apiScenarios:scenarios,apiRequests:scenarios*2,
-    browserJourneys:rows.length,comparisonJourneys:comparison.rows.length,inputRecoveryJourneys:recovery?.rows.length??lcsRecovery?.rows.length??lpsRecovery?.rows.length??editRecovery?.rows.length??0,
-    navigationJourneys:lcsNavigation?.rows.length??lpsNavigation?.rows.length??editNavigation?.rows.length??0,navigationScreenshots:lcsNavigation?.screenshots.length??lpsNavigation?.screenshots.length??editNavigation?.screenshots.length??0,
-    navigationRequests:(lcsNavigation??lpsNavigation??editNavigation)?.rows.reduce((sum,row)=>sum+row.warmRequests.length+row.coldPartialRequests.length+row.coldNoInputRequests.length,0)??0,
+    browserJourneys:rows.length,comparisonJourneys:comparison.rows.length,inputRecoveryJourneys:recovery?.rows.length??lcsRecovery?.rows.length??lpsRecovery?.rows.length??editRecovery?.rows.length??distinctRecovery?.rows.length??0,
+    navigationJourneys:lcsNavigation?.rows.length??lpsNavigation?.rows.length??editNavigation?.rows.length??distinctNavigation?.rows.length??0,navigationScreenshots:lcsNavigation?.screenshots.length??lpsNavigation?.screenshots.length??editNavigation?.screenshots.length??distinctNavigation?.screenshots.length??0,
+    navigationRequests:(lcsNavigation??lpsNavigation??editNavigation??distinctNavigation)?.rows.reduce((sum,row)=>sum+row.warmRequests.length+row.coldPartialRequests.length+row.coldNoInputRequests.length,0)??0,
     shapeJourneys:shapes?.rows.length??0,
     edgeJourneys:edges?.rows.length??0,
+    boundaryJourneys:family==='distinct-subsequences'?read('boundary-results.json').rows.length:0,
     legacyCompatibilityJourneys:compatibility?.rows.length??0,
-    totalJourneys:rows.length+comparison.rows.length+(recovery?.rows.length??0)+(lcsRecovery?.rows.length??0)+(lcsNavigation?.rows.length??0)+(lpsRecovery?.rows.length??0)+(lpsNavigation?.rows.length??0)+(editRecovery?.rows.length??0)+(editNavigation?.rows.length??0)+(compatibility?.rows.length??0)+(shapes?.rows.length??0)+(edges?.rows.length??0),
+    totalJourneys:(family==='distinct-subsequences'?read('boundary-results.json').rows.length:0)+rows.length+comparison.rows.length+(recovery?.rows.length??0)+(lcsRecovery?.rows.length??0)+(lcsNavigation?.rows.length??0)+(lpsRecovery?.rows.length??0)+(lpsNavigation?.rows.length??0)+(editRecovery?.rows.length??0)+(editNavigation?.rows.length??0)+(distinctRecovery?.rows.length??0)+(distinctNavigation?.rows.length??0)+(compatibility?.rows.length??0)+(shapes?.rows.length??0)+(edges?.rows.length??0),
     perProblem:cases.map(c=>({problemId:c.id,browserRows:rows.filter(r=>r.problemId===c.id).length,
       comparisonRows:comparison.rows.filter(r=>r.problemId===c.id).length})),
     maxFullResponseBytes:Math.max(...transport.rows.map(r=>r.fullBytes)),

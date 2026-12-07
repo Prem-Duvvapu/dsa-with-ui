@@ -5,6 +5,7 @@ const types=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const {family,cases,oracle}=require('./dp-audit-profile.cjs');
 const base=process.env.FRONTEND_URL||'http://127.0.0.1:5180';
 const pace=require('../evidence/pace-executions.cjs')();
+const out=process.env.AUDIT_OUTPUT_DIR?path.resolve(process.env.AUDIT_OUTPUT_DIR):path.join(__dirname,family);
 (async()=>{
   const rows=[];
   const servedBuild=await require('../evidence/served-build-identity.cjs')(base);
@@ -78,6 +79,6 @@ const pace=require('../evidence/pace-executions.cjs')();
       }
     } finally {await browser.close();}
   }
-  fs.mkdirSync(path.join(__dirname,family),{recursive:true});
-  fs.writeFileSync(path.join(__dirname,family,'comparison-results.json'),JSON.stringify({generated:new Date().toISOString(),realBackend:true,servedBuild,rows},null,2));
+  fs.mkdirSync(out,{recursive:true});
+  fs.writeFileSync(path.join(out,'comparison-results.json'),JSON.stringify({generated:new Date().toISOString(),realBackend:true,servedBuild,rows},null,2));
 })().catch(e=>{console.error(e);process.exitCode=1;});

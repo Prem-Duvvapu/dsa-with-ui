@@ -2397,6 +2397,25 @@ stable corrected source hashes. Full/local live/publication gates are separate a
 recorded in docs/ui-revamp/dp-approaches/edit-distance/VERIFICATION.md. Other generic
 catalogue complexity declarations remain outside this owner's repair.
 
+### RCA-073 metadata follow-up — 2026-12-07 Distinct Subsequences full-table storage
+
+The same fallback describes Distinct Subsequences as O(N*K) time/O(N) space although
+its unchanged implementation retains a full long-valued source/target prefix table.
+Missing alternative registration and wrong canonical metadata fail2/2 before adding the
+owner-specific declaration. The corrected O(M*N) time/auxiliary-space description names
+both lengths, explains the base-inclusive table, scalar output and excluded animation
+snapshots, and is checked at catalogue/detail/nested/full/delta seams. Canonical source,
+runtime, examples and visualizer caps stay unchanged; new long recursion/memoization
+forms have separate fitting examples and measured response-budget gates.
+
+A separate detail-HTTP assertion fails before restoring the linked official statement's
+omitted final-answer-fit constraint. The final result's signed32-bit guarantee does not
+narrow the project's public long return type or certify arbitrary1000-character inputs
+or every intermediate table cell. The source-problem condition remains separate from
+smaller visualizer caps. This repairs one owner's metadata/statement, not all generic
+catalogue declarations. Full local, live and publication evidence is recorded separately
+in `docs/ui-revamp/dp-approaches/distinct-subsequences/VERIFICATION.md`.
+
 ## RCA-074 — A phone input echo had labels but no readable values
 
 - **Status:** fixed and merged in #238 / `6548b87`; exact-head and post-merge CI pass.

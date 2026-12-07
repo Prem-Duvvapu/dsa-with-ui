@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T19:26:43.434Z",
+  "generated": "2026-12-07T16:40:27.189Z",
   "stats": {
     "catalogued": 431,
     "traced": 431,
@@ -1084,17 +1084,89 @@
         "maxBytes": 2000000
       },
       "canonicalComplexity": {
-        "timeComplexity": "O(N * K)",
-        "timeExplanation": "Time Complexity: Optimal DP table state transitions.",
-        "timeWhy": "Dynamic Programming",
-        "spaceComplexity": "O(N)",
-        "spaceExplanation": "Space Complexity: 1D / 2D DP array space.",
-        "spaceWhy": "Memory",
-        "auxiliarySpace": "Auxiliary Space: O(N)",
-        "dataStructureSpace": "Memory"
+        "timeComplexity": "O(M * N)",
+        "timeExplanation": "M and N are source and target lengths. Within the nonempty visualizer domain, fills every prefix pair once with constant work per cell; the exact base-inclusive bound is O((M+1)*(N+1)).",
+        "timeWhy": "Prefix position-selection tabulation",
+        "spaceComplexity": "O(M * N)",
+        "spaceExplanation": "Retains the full (M+1) by (N+1) long-count table. The scalar output uses O(1); animation snapshots and visualization bookkeeping are excluded.",
+        "spaceWhy": "Full prefix-count table",
+        "auxiliarySpace": "Auxiliary Space: O(M * N)",
+        "dataStructureSpace": "Full DP table; scalar output"
       },
-      "alternativeStatus": "planned",
-      "alternativeSafetyBounds": "Not measured yet; canonical caps do not authorize exponential recursion."
+      "alternativeStatus": "backend-and-UI-candidate-verified; family rollout pending",
+      "alternativeSafetyBounds": "Published alternative bounds below; consult this problem's measurement evidence in the DP plan. Evidence for another problem does not certify these bounds.",
+      "publishedAlternativeInputSpecs": [
+        {
+          "id": "recursion",
+          "inputSpec": {
+            "fields": [
+              {
+                "constraints": {
+                  "maxLength": 6,
+                  "minLength": 1,
+                  "pattern": "[a-z]+",
+                  "patternHint": "Lowercase letters a-z only."
+                },
+                "defaultValue": "ababa",
+                "help": "Up to six source and ten target letters keeps every actual recursive call visible. A target longer than the source honestly has zero ways.",
+                "label": "Source",
+                "name": "source",
+                "type": "STRING"
+              },
+              {
+                "constraints": {
+                  "maxLength": 10,
+                  "minLength": 1,
+                  "pattern": "[a-z]+",
+                  "patternHint": "Lowercase letters a-z only."
+                },
+                "defaultValue": "aba",
+                "help": "Up to six source and ten target letters keeps every actual recursive call visible. A target longer than the source honestly has zero ways.",
+                "label": "Target",
+                "name": "target",
+                "type": "STRING"
+              }
+            ],
+            "maxBytes": 2000000,
+            "maxSteps": 5000
+          }
+        },
+        {
+          "id": "memoization",
+          "inputSpec": {
+            "fields": [
+              {
+                "constraints": {
+                  "maxLength": 10,
+                  "minLength": 1,
+                  "pattern": "[a-z]+",
+                  "patternHint": "Lowercase letters a-z only."
+                },
+                "defaultValue": "rabbbit",
+                "help": "Up to ten source and nine target letters keeps the prefix memo trace within its budget. Null cells are unvisited; zero is a known count.",
+                "label": "Source",
+                "name": "source",
+                "type": "STRING"
+              },
+              {
+                "constraints": {
+                  "maxLength": 9,
+                  "minLength": 1,
+                  "pattern": "[a-z]+",
+                  "patternHint": "Lowercase letters a-z only."
+                },
+                "defaultValue": "rabbit",
+                "help": "Up to ten source and nine target letters keeps the prefix memo trace within its budget. Null cells are unvisited; zero is a known count.",
+                "label": "Target",
+                "name": "target",
+                "type": "STRING"
+              }
+            ],
+            "maxBytes": 2000000,
+            "maxSteps": 5000
+          }
+        }
+      ]
     },
     {
       "id": "edit-distance",

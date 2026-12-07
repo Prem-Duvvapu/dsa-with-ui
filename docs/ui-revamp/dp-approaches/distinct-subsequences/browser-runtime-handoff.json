@@ -1,0 +1,294 @@
+{
+  "finished": "2026-12-07T16:23:57.153902+00:00",
+  "phaseExits": [
+    {
+      "phase": "api",
+      "started": "2026-12-07T16:12:39.959088+00:00",
+      "finished": "2026-12-07T16:13:35.017726+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/linear-grid-api.cjs"
+      ],
+      "options": {},
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "sampler-api",
+      "started": "2026-12-07T16:13:35.073759+00:00",
+      "finished": "2026-12-07T16:13:56.393519+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/distinct-subsequences-api.cjs"
+      ],
+      "options": {},
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "chromium-standard",
+      "started": "2026-12-07T16:13:56.448557+00:00",
+      "finished": "2026-12-07T16:15:27.962989+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+      ],
+      "options": {
+        "AUDIT_ENGINE": "chromium"
+      },
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "firefox-standard",
+      "started": "2026-12-07T16:15:28.406279+00:00",
+      "finished": "2026-12-07T16:16:48.412429+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+      ],
+      "options": {
+        "AUDIT_ENGINE": "firefox",
+        "AUDIT_SIZES": "390x844,1366x768"
+      },
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "chromium-zoom",
+      "started": "2026-12-07T16:16:48.995998+00:00",
+      "finished": "2026-12-07T16:17:40.562425+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+      ],
+      "options": {
+        "AUDIT_ENGINE": "chromium",
+        "AUDIT_NATIVE_ZOOM": "2",
+        "AUDIT_SIZES": "640x1136,1366x768"
+      },
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "chromium-maximum",
+      "started": "2026-12-07T16:17:40.744516+00:00",
+      "finished": "2026-12-07T16:18:44.776527+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+      ],
+      "options": {
+        "AUDIT_ENGINE": "chromium",
+        "AUDIT_MODE": "maximum",
+        "AUDIT_SIZES": "320x568,1366x768"
+      },
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "firefox-maximum",
+      "started": "2026-12-07T16:18:45.055850+00:00",
+      "finished": "2026-12-07T16:20:34.749660+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+      ],
+      "options": {
+        "AUDIT_ENGINE": "firefox",
+        "AUDIT_MODE": "maximum",
+        "AUDIT_SIZES": "320x568,1366x768"
+      },
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "comparison",
+      "started": "2026-12-07T16:20:34.832201+00:00",
+      "finished": "2026-12-07T16:20:56.686826+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/linear-grid-comparison.cjs"
+      ],
+      "options": {},
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "recovery",
+      "started": "2026-12-07T16:20:56.746694+00:00",
+      "finished": "2026-12-07T16:21:44.772392+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/distinct-subsequences-recovery.cjs"
+      ],
+      "options": {},
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "navigation",
+      "started": "2026-12-07T16:21:44.901717+00:00",
+      "finished": "2026-12-07T16:22:59.081181+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/distinct-subsequences-navigation.cjs"
+      ],
+      "options": {},
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "boundaries",
+      "started": "2026-12-07T16:22:59.179106+00:00",
+      "finished": "2026-12-07T16:23:23.058495+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/distinct-subsequences-boundaries.cjs"
+      ],
+      "options": {},
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    },
+    {
+      "phase": "compatibility",
+      "started": "2026-12-07T16:23:23.117687+00:00",
+      "finished": "2026-12-07T16:23:40.975249+00:00",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+      ],
+      "options": {
+        "DP_AUDIT_FAMILY": "edit-distance",
+        "AUDIT_ENGINE": "chromium",
+        "AUDIT_SIZES": "320x568",
+        "AUDIT_OUTPUT_DIR": "/home/prem/validation/dsa-distinct-subsequences-dec07/evidence/edit-distance-compatibility"
+      },
+      "exit": 0,
+      "sourcesUnchanged": true,
+      "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+      "jarUnchanged": true
+    }
+  ],
+  "rows": {
+    "chromium-standard-zoom1.json": 10,
+    "firefox-standard-zoom1.json": 4,
+    "chromium-standard-zoom2.json": 4,
+    "chromium-maximum-zoom1.json": 8,
+    "firefox-maximum-zoom1.json": 8,
+    "comparison-results.json": 4,
+    "input-recovery-results.json": 8,
+    "navigation-results.json": 4,
+    "boundary-results.json": 8,
+    "edit-distance-compatibility/chromium-standard-zoom1.json": 2
+  },
+  "totalBrowserRows": 60,
+  "browserRequestsWhereRecorded": {
+    "chromium-standard-zoom1.json": 80,
+    "firefox-standard-zoom1.json": 32,
+    "chromium-standard-zoom2.json": 32,
+    "chromium-maximum-zoom1.json": 16,
+    "firefox-maximum-zoom1.json": 16,
+    "comparison-results.json": null,
+    "input-recovery-results.json": 40,
+    "navigation-results.json": 64,
+    "boundary-results.json": 16,
+    "edit-distance-compatibility/chromium-standard-zoom1.json": 16
+  },
+  "selectedScreenshots": [
+    {
+      "file": "canonical-maximum-1366-light.png",
+      "sha256": "b504d1b3bb00ff4b225077c403e0eb8dc1e859876d0012a8ee41a331ed455f3c"
+    },
+    {
+      "file": "canonical-maximum-320-dark.png",
+      "sha256": "a0a97eba95cd24281fd8d766e8aa8fc870f2f74ad912615a0875b5ef2ec0f298"
+    },
+    {
+      "file": "chromium-1366-light-navigation-editor.png",
+      "sha256": "f80aa36e52657140649e43ef6ce0c8d52707c02205163f03f277194448c2e87d"
+    },
+    {
+      "file": "chromium-1366-light-navigation-source.png",
+      "sha256": "5137252df7c29bc364c6d985b173f51a358e481ca8d739bbbeeef8c6e2578eff"
+    },
+    {
+      "file": "chromium-320-dark-navigation-editor.png",
+      "sha256": "1f24ad9079d7810c35ef5bb0e8d555f077c7a8e6e5cd004909c11d2bc7a8d43f"
+    },
+    {
+      "file": "chromium-320-dark-navigation-source.png",
+      "sha256": "ced394b15667f36e25a00e30473c7310bdd35c6e34c187273519212581f8c620"
+    },
+    {
+      "file": "distinct-subsequences-memoization-1366-light.png",
+      "sha256": "d087cdb0897c7a9378018c4096d0e0f84aadb13f031b3f4cd20fa99c7119c8bd"
+    },
+    {
+      "file": "distinct-subsequences-memoization-320-dark.png",
+      "sha256": "1ef539db6539c634adbed334d199e7d02d97717e2eade953e1913003dd2676df"
+    },
+    {
+      "file": "distinct-subsequences-recursion-1366-light.png",
+      "sha256": "3771f40ba52c12680e87c09d650e6d6ea506389689c3a7d2c5ca7ae4e2f99ad5"
+    },
+    {
+      "file": "distinct-subsequences-recursion-320-dark.png",
+      "sha256": "0316bf152688c975f80fb53afda693d6137ef8c51226a14869ed4b85eb7e5511"
+    },
+    {
+      "file": "firefox-1366-light-navigation-editor.png",
+      "sha256": "a234eed6057edadadc37e2060abe3b8a478defe831a9f80082ba60dfe46db2e7"
+    },
+    {
+      "file": "firefox-1366-light-navigation-source.png",
+      "sha256": "33b971f73b4fc063afbf88289be70ccd1606658c26fcbc24ffbbe3daa8c78b2f"
+    },
+    {
+      "file": "firefox-320-dark-navigation-editor.png",
+      "sha256": "f97415eed3be6b0129be94b9b84bfaa38a8a8dc7eabfe4b4fe0a27de8f89a8c5"
+    },
+    {
+      "file": "firefox-320-dark-navigation-source.png",
+      "sha256": "fdf41d58a89bedef73f4a5762945567803af8ba5d3a9c66422e14fff56ec32ee"
+    }
+  ],
+  "status": "12 runtime phases passed; waiting for root screenshot review before final audit/admission",
+  "unrecordedRequestCounts": [
+    "comparison-results.json"
+  ]
+}
