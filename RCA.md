@@ -2460,3 +2460,28 @@ in `docs/ui-revamp/dp-approaches/distinct-subsequences/VERIFICATION.md`.
   calls the exclusive route. This is stronger admission logic, not proof by itself that
   a browser ran; captured real exits, artifact identity and actual image review remain
   required. Package verification is in dp-approaches/edit-distance/VERIFICATION.md.
+
+
+## RCA-076 — Locked development transitives remained in vulnerable version ranges
+
+- **Discovered:**2026-12-07, fresh locked dependency assessment during release work.
+- **Symptom:** the existing graph reports11 affected entries even while unit/build gates
+  pass. Four development transitives have Windows command/argument injection, custom
+  zero-size generator loops, indexed source-map offset DoS and automatic-pong memory
+  exhaustion advisories. These are version matches, not reproduced production exploits.
+- **Cause:** parent ranges already permit fixes, but lock resolution retains earlier
+  versions. Ordinary behavior tests do not establish advisory cleanliness, and a dated
+  audit snapshot is not a current release result.
+- **Scoped fix:** update only cross-spawn,nanoid,source-map-js,ws within existing ranges;
+  preserve root dependencies, production Router, Vite/Vitest, backend BOM and app source.
+  Current allowed versions are7.1.2/3.3.20/1.3.0/8.23.1. Source-map-js raises its Node
+  floor to6, below the current app/toolchain requirement. No force update/override.
+- **Actual guard:** original locked report causes the targeted audit predicate to fail
+  with4 names; resolved report removes those4 and passes the scoped predicate. Overall
+  npm audit still reports7 entries and exits1; production Router findings remain2.
+  Installation integrity/installed versions, normal full tests/build, byte identity,
+  dev/preview/browser and exact-head CI are separate compatibility gates.
+- **Limits:** no Windows runtime or exploit certification. Router, coupled toolchain,
+  supported backend BOM and broader release assessment remain open. Do not describe a
+  green scoped predicate or behavior suite as a clean full dependency graph.
+  `docs/ui-revamp/evidence/transitive-lock/VERIFICATION.md` records evidence/exclusions.

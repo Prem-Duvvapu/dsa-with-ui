@@ -1,0 +1,68 @@
+{
+  "started": "2026-12-07T16:56:36.608684+00:00",
+  "pid": 86684,
+  "phases": [
+    {
+      "name": "backend-full",
+      "command": [
+        "mvn",
+        "-B",
+        "test"
+      ],
+      "cwd": "/home/prem/dsa-p8/backend",
+      "started": "2026-12-07T16:56:36.608990+00:00",
+      "pid": 86685,
+      "exit": 0,
+      "finished": "2026-12-07T17:00:41.030304+00:00"
+    },
+    {
+      "name": "backend-golden",
+      "command": [
+        "mvn",
+        "-B",
+        "-Dtest=GoldenTraceTest",
+        "-Dgolden.regenerate=true",
+        "test"
+      ],
+      "cwd": "/home/prem/dsa-p8/backend",
+      "started": "2026-12-07T17:00:41.113733+00:00",
+      "pid": 89411,
+      "exit": 0,
+      "finished": "2026-12-07T17:01:54.048798+00:00"
+    },
+    {
+      "name": "launcher-smoke",
+      "command": [
+        "bash",
+        "start-smoke-test.sh"
+      ],
+      "cwd": "/home/prem/dsa-p8",
+      "started": "2026-12-07T17:01:54.050555+00:00",
+      "pid": 90321,
+      "exit": 0,
+      "finished": "2026-12-07T17:01:54.508265+00:00"
+    }
+  ],
+  "mavenOwnershipReleased": true,
+  "current": null,
+  "full": {
+    "suites": 85,
+    "tests": 8439,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 500
+  },
+  "goldenChecks": 432,
+  "identity": {
+    "all1509SourceTestPomLauncherFilesUnchanged": true,
+    "goldenFilesUnchanged": 431,
+    "allTargetEntriesUnchangedAndMatchJar": 1118,
+    "jarSha256": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "portsFree": [
+      8923,
+      5180
+    ]
+  },
+  "passed": true,
+  "finished": "2026-12-07T17:01:54.969640+00:00"
+}

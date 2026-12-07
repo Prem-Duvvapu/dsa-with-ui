@@ -1,6 +1,23 @@
 # DP solution approaches: implementation and UX plan
 
-## Current verification checkpoint — 2026-12-07
+## Current publication checkpoint — 2026-12-07
+
+Distinct Subsequences merged #245 / `2f59601`, with exact-head push/PR CI47870599264/
+47870748796 and post-main CI47871452451 passing. Inventory27 verified/merged,28 planned,
+1 requiring a different formulation. After an initial timeout and then old metadata,
+the public API advertises all3 forms with correct caps and source hashes; three default
+executions return4/3/3 without truncation. This is bounded public metadata/default proof,
+not binary, browser, all-input or full project certification.
+
+Fresh dependency assessment identifies release work before further feature rollout.
+The first separate package updates4 development transitives within existing ranges;
+it adds no DP candidate. Router/toolchain/backend upgrades remain separately scoped.
+Wildcard read-only preflight requires a general Boolean instrumentation prerequisite;
+the subset-specific helper must not fabricate wildcard state/base/branch semantics.
+No Wildcard owner is implemented yet. DP D6/D7 and broader source, dependency, human/
+device, performance and acceptance/release/rollback gates remain open.
+
+## Distinct local verification checkpoint — 2026-12-07
 
 Distinct Subsequences now passes its own local source/runtime/API/browser gates on
 `feat/distinct-subsequences-approaches`, based on merged #244 / `0788ab9`. Real long

@@ -1,0 +1,282 @@
+{
+  "checked": "2026-12-07T16:58:43.040030+00:00",
+  "onlyFourEntriesChanged": true,
+  "changes": {
+    "node_modules/cross-spawn": {
+      "before": {
+        "version": "7.0.6",
+        "dev": true,
+        "license": "MIT",
+        "dependencies": {
+          "path-key": "^3.1.0",
+          "shebang-command": "^2.0.0",
+          "which": "^2.0.1"
+        },
+        "engines": {
+          "node": ">= 8"
+        }
+      },
+      "after": {
+        "version": "7.1.2",
+        "resolved": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz",
+        "integrity": "sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==",
+        "dev": true,
+        "license": "MIT",
+        "dependencies": {
+          "path-key": "^3.1.0",
+          "shebang-command": "^2.0.0",
+          "which": "^2.0.1"
+        },
+        "engines": {
+          "node": ">= 8"
+        }
+      }
+    },
+    "node_modules/nanoid": {
+      "before": {
+        "version": "3.3.16",
+        "dev": true,
+        "funding": [
+          {
+            "type": "github",
+            "url": "https://github.com/sponsors/ai"
+          }
+        ],
+        "license": "MIT",
+        "bin": {
+          "nanoid": "bin/nanoid.cjs"
+        },
+        "engines": {
+          "node": "^10 || ^12 || ^13.7 || ^14 || >=15.0.1"
+        }
+      },
+      "after": {
+        "version": "3.3.20",
+        "resolved": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
+        "integrity": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==",
+        "dev": true,
+        "funding": [
+          {
+            "type": "github",
+            "url": "https://github.com/sponsors/ai"
+          }
+        ],
+        "license": "MIT",
+        "bin": {
+          "nanoid": "bin/nanoid.cjs"
+        },
+        "engines": {
+          "node": "^10 || ^12 || ^13.7 || ^14 || >=15.0.1"
+        }
+      }
+    },
+    "node_modules/source-map-js": {
+      "before": {
+        "version": "1.2.1",
+        "dev": true,
+        "license": "BSD-3-Clause",
+        "engines": {
+          "node": ">=0.10.0"
+        }
+      },
+      "after": {
+        "version": "1.3.0",
+        "resolved": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz",
+        "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==",
+        "dev": true,
+        "license": "BSD-3-Clause",
+        "engines": {
+          "node": ">=6.0.0"
+        }
+      }
+    },
+    "node_modules/ws": {
+      "before": {
+        "version": "8.21.1",
+        "dev": true,
+        "license": "MIT",
+        "engines": {
+          "node": ">=10.0.0"
+        },
+        "peerDependencies": {
+          "bufferutil": "^4.0.1",
+          "utf-8-validate": ">=5.0.2"
+        },
+        "peerDependenciesMeta": {
+          "bufferutil": {
+            "optional": true
+          },
+          "utf-8-validate": {
+            "optional": true
+          }
+        }
+      },
+      "after": {
+        "version": "8.23.1",
+        "resolved": "https://registry.npmjs.org/ws/-/ws-8.23.1.tgz",
+        "integrity": "sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==",
+        "dev": true,
+        "license": "MIT",
+        "engines": {
+          "node": ">=10.0.0"
+        },
+        "peerDependencies": {
+          "bufferutil": "^4.0.1",
+          "utf-8-validate": ">=5.0.2"
+        },
+        "peerDependenciesMeta": {
+          "bufferutil": {
+            "optional": true
+          },
+          "utf-8-validate": {
+            "optional": true
+          }
+        }
+      }
+    }
+  },
+  "noAddedRemovedNodes": true,
+  "rootPackageJsonPreserved": true,
+  "metadata": [
+    {
+      "name": "cross-spawn",
+      "version": "7.1.2",
+      "url": "https://registry.npmjs.org/cross-spawn/7.1.2",
+      "status": 200,
+      "sha256": "3610e65283f0ebc5945337e9e04f0044ecec79195fa49f4faa69e5e8d3286b93",
+      "engines": {
+        "node": ">= 8"
+      },
+      "repository": {
+        "url": "git+ssh://git@github.com/moxystudio/node-cross-spawn.git",
+        "type": "git"
+      },
+      "gitHead": "9bfd202a902078177b7e80d5eed4514ee6efc2d0",
+      "scripts": {
+        "lint": "eslint .",
+        "test": "jest --env node --coverage",
+        "prepare": "husky",
+        "release": "standard-version",
+        "prerelease": "npm t && npm run lint",
+        "postrelease": "git push --follow-tags origin HEAD && npm publish"
+      }
+    },
+    {
+      "name": "nanoid",
+      "version": "3.3.20",
+      "url": "https://registry.npmjs.org/nanoid/3.3.20",
+      "status": 200,
+      "sha256": "f21b4d3855702d4b4054748e5e3cc3a2bccdfdd98936946be0110d2198edae96",
+      "engines": {
+        "node": "^10 || ^12 || ^13.7 || ^14 || >=15.0.1"
+      },
+      "repository": {
+        "url": "git+https://github.com/ai/nanoid.git",
+        "type": "git"
+      },
+      "gitHead": "d76f633e0201c1299d735a6544c4c4a05c882f0b",
+      "scripts": null
+    },
+    {
+      "name": "source-map-js",
+      "version": "1.3.0",
+      "url": "https://registry.npmjs.org/source-map-js/1.3.0",
+      "status": 200,
+      "sha256": "155dfe61bd547dc0bdc8755c285a47aa8601c2690ebfbb4456e77a2fa54cdb5e",
+      "engines": {
+        "node": ">=6.0.0"
+      },
+      "repository": {
+        "url": "git+https://github.com/7rulnik/source-map-js.git",
+        "type": "git"
+      },
+      "gitHead": "5fef0c21dba03277e97d5bf22fc9e18d77342c5b",
+      "scripts": {
+        "toc": "doctoc --title '## Table of Contents' README.md && prettier --write README.md",
+        "test": "node --test --test-reporter=spec 'test/test-*.js'",
+        "bench": "node benchmarks/before-after.js",
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "bench:compare": "node benchmarks/compare.js",
+        "test:coverage": "node --experimental-config-file=node.config.json --test --test-reporter=spec --experimental-test-coverage 'test/test-*.js'",
+        "bench:fixtures": "node benchmarks/fixtures.js",
+        "changeset:version": "GITHUB_TOKEN=${GITHUB_TOKEN:-$(gh auth token)} changeset version"
+      }
+    },
+    {
+      "name": "ws",
+      "version": "8.23.1",
+      "url": "https://registry.npmjs.org/ws/8.23.1",
+      "status": 200,
+      "sha256": "c436621b81b4bcfc1c8a2f652e7ff5e52c74b07c91ca49c84b4a636e9e067fd5",
+      "engines": {
+        "node": ">=10.0.0"
+      },
+      "repository": {
+        "url": "git+https://github.com/websockets/ws.git",
+        "type": "git"
+      },
+      "gitHead": "321d47c8ff234a400b55ec606b8aed589328e24b",
+      "scripts": {
+        "lint": "eslint . && prettier --check --ignore-path .gitignore \"**/*.{json,md,yaml,yml}\"",
+        "test": "nyc --reporter=lcov --reporter=text mocha --throw-deprecation test/*.test.js",
+        "integration": "mocha --throw-deprecation test/*.integration.js"
+      }
+    }
+  ],
+  "audit": [
+    {
+      "scope": "all",
+      "command": [
+        "npm",
+        "audit",
+        "--package-lock-only",
+        "--ignore-scripts",
+        "--json"
+      ],
+      "exit": 1,
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 3,
+        "high": 2,
+        "critical": 2,
+        "total": 7
+      },
+      "remainingNames": [
+        "esbuild",
+        "react-router",
+        "react-router-dom",
+        "tinypool",
+        "vite",
+        "vite-node",
+        "vitest"
+      ]
+    },
+    {
+      "scope": "production",
+      "command": [
+        "npm",
+        "audit",
+        "--package-lock-only",
+        "--ignore-scripts",
+        "--json",
+        "--omit=dev"
+      ],
+      "exit": 1,
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 1,
+        "high": 1,
+        "critical": 0,
+        "total": 2
+      },
+      "remainingNames": [
+        "react-router",
+        "react-router-dom"
+      ]
+    }
+  ],
+  "scope": "Actual current versions within existing ranges; fresh scoped green for four targeted entries. Remaining findings are open."
+}
