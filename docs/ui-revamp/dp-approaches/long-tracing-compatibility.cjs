@@ -91,7 +91,7 @@ async function main() {
   })));
   let executions = 0, admittedExecutions = 0;
   const rows = [], screenshots = [], requests = [];
-  const receipt = { generated: new Date().toISOString(), status: 'running', scope: 'Existing int owners; not a new long-valued public owner',
+  const receipt = { generated: new Date().toISOString(), status: 'running', scope: 'Existing published owners; no new owner or input domain',
     coverage: 'Six registry-derived presentation shapes. Each approach default runs in Chromium, alternate in Firefox; balanced phone/desktop and themes, not every input in every engine.',
     budget: MAX_EXECUTIONS, scriptsBefore, jarBefore, servedAssets: assets,
     registryClassesSha256: hash(fs.readFileSync(classesFile)), baselineManifestSha256: hash(fs.readFileSync(path.join(baseline, 'manifest.json'))),

@@ -13,7 +13,7 @@ test counts remain measurements of their named packages, not today's complete su
 
 | Area | Current state | Evidence / remaining gate |
 | --- | --- | --- |
-| DP D5 rollout |27/56 locally verified;26 merged before this package | Inventory:27 verified,28 planned,1 requiring a different formulation. Distinct Subsequences local gates pass; exact-head CI governs publication. Edit Distance #243 and long-helper #244 are merged with passing push/PR/main CI. Helper enablement adds no candidate |
+| DP D5 rollout |27/56 verified and merged | Inventory:27 verified,28 planned,1 requiring a different formulation. Distinct Subsequences #245 / `2f59601` push/PR CI47870599264/47870748796 and post-main CI47871452451 pass. Public metadata/default executions expose all3 forms with matching caps/source/inputs/answers4/3/3; this is bounded API proof |
 | Analytics | Merged/deployed #234 / `3399213` | Production script returns JavaScript and navigation works. Automated browsers are deliberately excluded; normal visitor collection and authenticated dashboard totals remain unconfirmed |
 | Gas Stations correctness | Verified and merged #235 / `00ffc24` |8,311 backend cases/500 unchanged skips,891 frontend tests/build,20 API requests and40 browser scenarios. Exact-head push/PR and post-merge CI40735187978 pass. Bounded public source/default/custom checks pass. [Verification](evidence/gas-precision/VERIFICATION.md) |
 | Phone Combinations correctness | Verified and merged #236 / `eae15a4` |8,324 backend cases/500 unchanged skips,915 frontend tests/build,18 API requests,26 final journeys,4 visual rows and4 contrast rows. Exact-head push/PR CI40745695300/40745711138 and post-merge CI40746203161 pass. Bounded public default/unsafe-input checks pass. [Verification](evidence/phone-contract/VERIFICATION.md). Paired-array Randomize remains separate |
@@ -25,19 +25,20 @@ test counts remain measurements of their named packages, not today's complete su
 | LPS three-form rollout | Verified and merged #242 / `1e4636f` |8,407 backend cases/500 unchanged skips,1,056 frontend tests/build,432 unchanged golden checks,143 Node tests,66 API requests,52 browser journeys,12 inspected screenshots. Canonical source/runtime/spec preserved; full-table complexity corrected. [Verification](dp-approaches/lps/VERIFICATION.md); exact-head and post-merge CI passed |
 | Edit Distance three-form rollout | Verified and merged #243 / `b18eed6` |8,417 backend cases/500 unchanged skips,1,056 frontend tests/build,432 unchanged golden checks,219 Node guards,66 API requests,52 browser journeys and12 inspected screenshots. Canonical source/runtime/spec/examples preserved; full-table complexity corrected. Mandatory evidence routing strengthened. [Verification](dp-approaches/edit-distance/VERIFICATION.md); exact-head/post-merge CI pass |
 | Long-valued DP helper | Verified and merged #244 / `0788ab9` |11 focused/8,428 full backend tests with500 unchanged skips;432 unchanged golden checks;1,078 frontend tests/build;223 Node guards;1,940 unchanged normalized payloads;36 live executions and6 inspected screenshots. No new owner or inventory promotion. [Verification](dp-approaches/long-tracing/VERIFICATION.md) |
-| Distinct Subsequences three-form rollout | Local verification complete; publication gated by CI |11 focused/8,439 backend tests with500 unchanged skips;432 unchanged golden checks;1,078 frontend tests/build;313 Node guards;1,936 unrelated payloads unchanged;66 API requests;60 browser rows;14 directly viewed planned PNGs plus supplemental geometry diagnosis. Canonical source/runtime/spec/examples preserved; full-table metadata and authored answer-fit constraint corrected. [Verification](dp-approaches/distinct-subsequences/VERIFICATION.md) |
+| Distinct Subsequences three-form rollout | Verified and merged #245 / `2f59601` |11 focused/8,439 backend tests with500 unchanged skips;432 unchanged golden checks;1,078 frontend tests/build;313 Node guards;1,936 unrelated payloads unchanged;66 API requests;60 browser rows;14 directly viewed planned PNGs plus supplemental geometry diagnosis. Canonical source/runtime/spec/examples preserved; full-table metadata and authored answer-fit constraint corrected. [Verification](dp-approaches/distinct-subsequences/VERIFICATION.md) |
+| Targeted development transitives | Local verification complete; publication gated by CI | Exactly4 existing lock entries updated within parent ranges. Fresh audit11→7 affected entries;4 targets absent, Router production2 and remaining toolchain/backend work open. npm ci,8,439 unchanged backend tests/500 skips,432 goldens,1,078 frontend tests/build and313 Node guards pass. Production assets/JAR byte-identical; dev typing/HMR/ws ping and36 preview executions pass,6 PNGs inspected, owned services stopped. [Verification](evidence/transitive-lock/VERIFICATION.md) |
 | Remaining correctness work | Resumed at the owner's request |Other DP table/derived-target budgets and joint contracts, remaining source/metadata and dependency repairs |
 | Displayed-source refresh | Read-only audit complete; repairs remain open |479 served listings:365 compile with documented JDK context,36 other Java failures,77 unresolved node contexts,1 C++ listing with Java presentation. [Audit](evidence/source-code/compile-refresh-nov19.json). Compilation is not semantic or standalone certification |
 | DP D6/D7 and P7/P8/P9 | Open | Human/device/screen-reader/learner, broad performance, acceptance and release/rollback gates are not closed by the above packages |
 
-GitHub main at the start of the Distinct package is merged #244 / `0788ab9fa637f83bad3785cd977bb8962a057272`, with no open PR.
+GitHub main at the start of the targeted dependency package is merged #245 / `2f59601d088e8b76ed8e6995a4c4bffdf4dd6e3e`, with no open PR.
 The owner's subsequent "then continue", after the explicit publication gate was explained,
 authorizes publishing the verified packages and continuing the pending work. Exact-head CI
 must pass before merge; GitHub records the final publication outcome.
 
 The prior publication/stop completed with #242. The owner resumed the active completion
-goal on2026-11-30. Continue the remaining work in verified medium packages, with Edit Distance and long-valued tracing merged; Distinct Subsequences now passes
-its own local gates. Existing
+goal on2026-11-30. Continue the remaining work in verified medium packages, with Edit Distance and long-valued tracing merged; Distinct Subsequences is merged and has bounded public API proof.
+Release dependency repairs now proceed in separate medium packages. Existing
 publication authorization and exact-head CI still apply; the
 broader project remains unfinished and its remaining gates stay open.
 

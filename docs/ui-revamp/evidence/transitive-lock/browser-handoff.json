@@ -1,0 +1,278 @@
+{
+  "finished": "2026-12-07T17:28:46.364247+00:00",
+  "status": "passed",
+  "dev": {
+    "exit": 0,
+    "libraryExecutions": 0,
+    "workspaceRequestAttempts": 3,
+    "finishedRequests": 2,
+    "failedRequests": [
+      {
+        "method": "GET",
+        "path": "/api/problems/distinct-subsequences/execute",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "strictModeAccounting": {
+      "canonicalGetAttempts": 2,
+      "completedCanonicalGets": 1,
+      "restorationPosts": 1,
+      "extraGetFailed": true
+    },
+    "hmr": {
+      "browserConnected": true,
+      "endpoint": {
+        "protocol": "ws:",
+        "host": "127.0.0.1:5180",
+        "path": "/",
+        "queryRedacted": true
+      },
+      "installedWsPingPong": true,
+      "scope": "Browser connection/connected message and installed client control ping/pong only; no source-file update or hot replacement cycle was performed."
+    },
+    "viewsDoNotExecute": true,
+    "noLateExecutionAfterClose": true,
+    "sourceFont": "14px",
+    "browserVersion": "153.0.8010.12"
+  },
+  "preview": {
+    "exit": 0,
+    "executions": 36,
+    "helperRuns": 24,
+    "canonicalControls": 12,
+    "selected": [
+      {
+        "problemId": "ninja-and-his-friends",
+        "feature": "3D labelled memo slice",
+        "snapshots": [
+          "ninja-and-his-friends__memoization__alternate__full.json.gz",
+          "ninja-and-his-friends__memoization__default__full.json.gz",
+          "ninja-and-his-friends__recursion__alternate__full.json.gz",
+          "ninja-and-his-friends__recursion__default__full.json.gz"
+        ]
+      },
+      {
+        "problemId": "triangle-min-path-sum",
+        "feature": "Excluded padding and signed cached values",
+        "snapshots": [
+          "triangle-min-path-sum__memoization__alternate__full.json.gz",
+          "triangle-min-path-sum__memoization__default__full.json.gz",
+          "triangle-min-path-sum__recursion__alternate__full.json.gz",
+          "triangle-min-path-sum__recursion__default__full.json.gz"
+        ]
+      },
+      {
+        "problemId": "distinct-subsequences",
+        "feature": "Two-string prefix state",
+        "snapshots": [
+          "distinct-subsequences__memoization__alternate__full.json.gz",
+          "distinct-subsequences__memoization__default__full.json.gz",
+          "distinct-subsequences__recursion__alternate__full.json.gz",
+          "distinct-subsequences__recursion__default__full.json.gz"
+        ]
+      },
+      {
+        "problemId": "house-robber-2",
+        "feature": "Multiple genuine recursive roots",
+        "snapshots": [
+          "house-robber-2__memoization__alternate__full.json.gz",
+          "house-robber-2__memoization__default__full.json.gz",
+          "house-robber-2__recursion__alternate__full.json.gz",
+          "house-robber-2__recursion__default__full.json.gz"
+        ]
+      },
+      {
+        "problemId": "frog-jump-k-distance",
+        "feature": "One-row memo table",
+        "snapshots": [
+          "frog-jump-k-distance__memoization__alternate__full.json.gz",
+          "frog-jump-k-distance__memoization__default__full.json.gz",
+          "frog-jump-k-distance__recursion__alternate__full.json.gz",
+          "frog-jump-k-distance__recursion__default__full.json.gz"
+        ]
+      },
+      {
+        "problemId": "count-partitions-given-diff",
+        "feature": "Known zero reused from cache",
+        "snapshots": [
+          "count-partitions-given-diff__memoization__alternate__full.json.gz",
+          "count-partitions-given-diff__memoization__default__full.json.gz",
+          "count-partitions-given-diff__recursion__alternate__full.json.gz",
+          "count-partitions-given-diff__recursion__default__full.json.gz"
+        ]
+      }
+    ],
+    "zeroHitVerifiedRows": 4,
+    "rows": 24,
+    "screenshots": [
+      {
+        "filename": "ninja-and-his-friends-chromium-320-dark.png",
+        "sha256": "da96c9edc4f40956e1dd47d69615eb46e61f64d0738c61183a55968662475871",
+        "geometry": {
+          "target": {
+            "top": 60.9375,
+            "bottom": 232.9375,
+            "left": 50,
+            "right": 303.625
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 49,
+            "left": 0,
+            "right": 320
+          },
+          "width": 320,
+          "height": 568
+        }
+      },
+      {
+        "filename": "triangle-min-path-sum-chromium-1366-light.png",
+        "sha256": "874aacded6466a2c275022b0c61dfeabff12e3c7da1896f306969361a0b33c11",
+        "geometry": {
+          "target": {
+            "top": 56.984375,
+            "bottom": 276.984375,
+            "left": 74,
+            "right": 1324
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 45,
+            "left": 0,
+            "right": 1366
+          },
+          "width": 1366,
+          "height": 768
+        }
+      },
+      {
+        "filename": "distinct-subsequences-chromium-320-dark.png",
+        "sha256": "c1e682ee172f1c887f5aeff67222997d76bb722301512cf94bb61e810d58af97",
+        "geometry": {
+          "target": {
+            "top": 61.453125,
+            "bottom": 473.453125,
+            "left": 50,
+            "right": 508.203125
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 49,
+            "left": 0,
+            "right": 320
+          },
+          "width": 320,
+          "height": 568
+        }
+      },
+      {
+        "filename": "house-robber-2-chromium-1366-light.png",
+        "sha256": "e1e3875bafeb73bfa79e5ac3c7d39b847629d5bc3741680056a5564996f212e2",
+        "geometry": {
+          "target": {
+            "top": 57.1875,
+            "bottom": 181.1875,
+            "left": 74,
+            "right": 1324
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 45,
+            "left": 0,
+            "right": 1366
+          },
+          "width": 1366,
+          "height": 768
+        }
+      },
+      {
+        "filename": "frog-jump-k-distance-chromium-320-dark.png",
+        "sha256": "c93027b4ca9915c20331a25a470b4c97605988e5ac374317d9368a803cd57731",
+        "geometry": {
+          "target": {
+            "top": 61.234375,
+            "bottom": 137.234375,
+            "left": 50,
+            "right": 469.609375
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 49,
+            "left": 0,
+            "right": 320
+          },
+          "width": 320,
+          "height": 568
+        }
+      },
+      {
+        "filename": "count-partitions-given-diff-chromium-1366-light.png",
+        "sha256": "a72a41d2533138868e04297f1585f9c477d8ba23e0ffcc3412835db0aa2902eb",
+        "geometry": {
+          "target": {
+            "top": 57.375,
+            "bottom": 325.375,
+            "left": 74,
+            "right": 1324
+          },
+          "rail": {
+            "top": 0,
+            "bottom": 45,
+            "left": 0,
+            "right": 1366
+          },
+          "width": 1366,
+          "height": 768
+        }
+      }
+    ],
+    "servedAssets": {
+      "/assets/index-BW7qIb8i.js": "ca5b4215f7b9b9a9786098c8cfa73123d0d83e433520af0815f8f743c81c910d",
+      "/assets/index-DL2roZqZ.css": "eb4f6bec44a27d20c1b4344ebae01871fcd0d3575962dc49cc3d2ee9324b1fe7"
+    },
+    "scope": "Existing published owners; no new owner or input domain"
+  },
+  "freezeFiles": 21,
+  "allFrozenFilesMatchAfterCleanup": true,
+  "jarSha256": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+  "allOwnedServicesStopped": [
+    {
+      "name": "dev",
+      "pid": 101450,
+      "commandVerified": "node node_modules/vite/bin/vite.js --host 127.0.0.1 --port 5180 --strictPort",
+      "cwdVerified": "/home/prem/dsa-p8/frontend",
+      "exit": 0,
+      "stopped": "2026-12-07T17:26:12.376801+00:00"
+    },
+    {
+      "name": "preview",
+      "pid": 101564,
+      "commandVerified": "node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 5180 --strictPort",
+      "cwdVerified": "/home/prem/dsa-p8/frontend",
+      "exit": 0,
+      "stopped": "2026-12-07T17:26:55.681046+00:00"
+    },
+    {
+      "name": "backend",
+      "pid": 101407,
+      "commandVerified": "java -jar backend/target/dsa-backend-1.0.0.jar",
+      "cwdVerified": "/home/prem/dsa-p8",
+      "exit": 143,
+      "stopped": "2026-12-07T17:26:55.714981+00:00"
+    }
+  ],
+  "portsFree": [
+    8923,
+    5180
+  ],
+  "firstAttempt": "browser-attempt1/: dev expected2total requests but observed2canonicalGETattempts+1POST. Terminalexit1 preserved, allownedgroupsstopped. Rootapproved strengthened completion/abort/body/path guards; independent pre-freeze review approved; no app/installed graph/test settings changes. Compatibility did not run in first attempt.",
+  "limits": [
+    "Existing published owners including long-valued Distinct, no new owner/input domain",
+    "Representative balanced default-Chromium/alternate-Firefox cases, not full input\u00d7theme\u00d7engine product",
+    "HMR connection and control ping/pong only, no source-file change/hot update cycle",
+    "Dev first request abort does not prove the server performed no computation",
+    "Six selected PNGs await root direct visual review",
+    "No all-input, real-device, screen-reader, performance or public binary certification"
+  ],
+  "repositoryFilesEditedByThisAgent": false
+}

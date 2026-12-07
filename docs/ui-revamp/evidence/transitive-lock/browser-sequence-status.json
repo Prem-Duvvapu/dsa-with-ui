@@ -1,0 +1,144 @@
+{
+  "started": "2026-12-07T17:26:03.613277+00:00",
+  "pid": 101405,
+  "current": null,
+  "phases": [
+    {
+      "name": "dev-smoke",
+      "command": [
+        "node",
+        "/home/prem/validation/dsa-transitive-lock-dec07/dev-smoke.cjs"
+      ],
+      "started": "2026-12-07T17:26:07.072350+00:00",
+      "pid": 101467,
+      "finished": "2026-12-07T17:26:12.341839+00:00",
+      "exit": 0,
+      "jarUnchanged": true,
+      "sourcesUnchanged": true
+    },
+    {
+      "name": "preview-compatibility",
+      "command": [
+        "node",
+        "docs/ui-revamp/dp-approaches/long-tracing-compatibility.cjs"
+      ],
+      "started": "2026-12-07T17:26:12.657466+00:00",
+      "pid": 101581,
+      "finished": "2026-12-07T17:26:55.656726+00:00",
+      "exit": 0,
+      "jarUnchanged": true,
+      "sourcesUnchanged": true
+    }
+  ],
+  "services": {
+    "backend": {
+      "pid": 101407,
+      "command": [
+        "java",
+        "-jar",
+        "backend/target/dsa-backend-1.0.0.jar"
+      ],
+      "cwd": "/home/prem/dsa-p8",
+      "port": 8923,
+      "started": "2026-12-07T17:26:03.637337+00:00",
+      "ready": "2026-12-07T17:26:06.777886+00:00"
+    },
+    "dev": {
+      "pid": 101450,
+      "command": [
+        "node",
+        "node_modules/vite/bin/vite.js",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "5180",
+        "--strictPort"
+      ],
+      "cwd": "/home/prem/dsa-p8/frontend",
+      "port": 5180,
+      "started": "2026-12-07T17:26:06.779109+00:00",
+      "ready": "2026-12-07T17:26:07.050712+00:00"
+    },
+    "preview": {
+      "pid": 101564,
+      "command": [
+        "node",
+        "node_modules/vite/bin/vite.js",
+        "preview",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "5180",
+        "--strictPort"
+      ],
+      "cwd": "/home/prem/dsa-p8/frontend",
+      "port": 5180,
+      "started": "2026-12-07T17:26:12.377745+00:00",
+      "ready": "2026-12-07T17:26:12.637550+00:00"
+    }
+  },
+  "cleanup": [
+    {
+      "name": "dev",
+      "pid": 101450,
+      "commandVerified": "node node_modules/vite/bin/vite.js --host 127.0.0.1 --port 5180 --strictPort",
+      "cwdVerified": "/home/prem/dsa-p8/frontend",
+      "exit": 0,
+      "stopped": "2026-12-07T17:26:12.376801+00:00"
+    },
+    {
+      "name": "preview",
+      "pid": 101564,
+      "commandVerified": "node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 5180 --strictPort",
+      "cwdVerified": "/home/prem/dsa-p8/frontend",
+      "exit": 0,
+      "stopped": "2026-12-07T17:26:55.681046+00:00"
+    },
+    {
+      "name": "backend",
+      "pid": 101407,
+      "commandVerified": "java -jar backend/target/dsa-backend-1.0.0.jar",
+      "cwdVerified": "/home/prem/dsa-p8",
+      "exit": 143,
+      "stopped": "2026-12-07T17:26:55.714981+00:00"
+    }
+  ],
+  "stats": {
+    "catalogued": 431,
+    "traced": 431,
+    "untraced": 0,
+    "duplicateIds": {},
+    "orphanedTracerIds": []
+  },
+  "status": "passed",
+  "finished": "2026-12-07T17:26:55.715295+00:00",
+  "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+  "sourcesAfter": {
+    "/home/prem/validation/dsa-transitive-lock-dec07/dev-smoke.cjs": "3954508b680e7ab112ffbcbed00e7b68c59b4ef60ffbf91300c7c21158cb9f19",
+    "/home/prem/validation/dsa-transitive-lock-dec07/browser-sequence.py": "f05ce4f0d3c3ad67979186062d023d0ad679a5daf65496a8b987c642656a3214",
+    "/home/prem/validation/dsa-transitive-lock-dec07/registry-classes.json": "3c492c40b3800bcde8ff337ddaf6219e74d972ae4a015ffcccca403947f528a0",
+    "/home/prem/dsa-p8/docs/ui-revamp/dp-approaches/long-tracing-compatibility.cjs": "e87f7728649d7c809d0d307325fa5bee16f7a87599ae8fdf0b804c81ff7ba8ff",
+    "/home/prem/dsa-p8/docs/ui-revamp/dp-approaches/long-tracing-profile.cjs": "6d7f78788c331cacb24c4089a92b28bd4f27a722ad90552e92d28afc7c955a0c",
+    "/home/prem/dsa-p8/docs/ui-revamp/evidence/pace-executions.cjs": "1b1989254602bb8a62569ffb9e1fade5e72b33776250e2913890d5d593a13d7b",
+    "/home/prem/dsa-p8/docs/ui-revamp/evidence/served-build-identity.cjs": "9774351736081b6445d42cac8b86d1f52b6e33bcf88be1202765de40c349f0f9",
+    "/home/prem/dsa-p8/frontend/src/trace/decodeTrace.js": "7e6189dd314c302b03c3bcb01776575b8362045acbebb47e6b9d4937498aea8c",
+    "/home/prem/dsa-p8/frontend/src/trace/recursionTree.js": "ec54da693e157f485154fd3669104b6dffca0e89842dfad1b0584c68541f78df",
+    "/home/prem/dsa-p8/frontend/src/hooks/useLatestSearchParams.js": "b33bd98ab7db8071224c779da6c9a8eb2892dc80a1c34962be9e3d58bafeb1a4",
+    "/home/prem/dsa-p8/frontend/src/hooks/useProblemSession.js": "bc78da8e3b3129e9054b9a90f2725fac09d8095e656fe6bf870a1dcb38ad8ff7",
+    "/home/prem/dsa-p8/frontend/src/hooks/useTrace.js": "75f213efcf84ef0e66612f15645a278d61976fdc1401149bd09211384338c96c",
+    "/home/prem/dsa-p8/frontend/vite.config.js": "81cea532075dc08e137096941b63e9e89a7e103435b8b3639cb38bb5d306df10",
+    "/home/prem/dsa-p8/frontend/package.json": "2a15d6227879434a2d896946266d548c90a02e6fdae3e196f95df5b9bc257765",
+    "/home/prem/dsa-p8/frontend/package-lock.json": "74e0c22a13856397779be56e840a83d5a30c80f553521bb9c6200824e43aa544",
+    "/home/prem/dsa-p8/frontend/node_modules/cross-spawn/package.json": "850ebd56954d0f17e10835c7c733e2a2d49bfa6db5ae53853994ede1cd70e7f5",
+    "/home/prem/dsa-p8/frontend/node_modules/nanoid/package.json": "e2a77185ded1c006171e4e2f8b316d0e3b4c51a135a190851cfc888ea428f6bf",
+    "/home/prem/dsa-p8/frontend/node_modules/source-map-js/package.json": "6335387d0fc7ee9c6ff33e1e10e9fff8d9add3b6f48fc4fdbe9d20ea3d368c87",
+    "/home/prem/dsa-p8/frontend/node_modules/ws/package.json": "7e86832df7a87ed86b4359211597b5fc517eba99ea5a4105f87e6fac4b2ac335",
+    "/home/prem/dsa-p8/frontend/dist/assets/index-BW7qIb8i.js": "ca5b4215f7b9b9a9786098c8cfa73123d0d83e433520af0815f8f743c81c910d",
+    "/home/prem/dsa-p8/frontend/dist/assets/index-DL2roZqZ.css": "eb4f6bec44a27d20c1b4344ebae01871fcd0d3575962dc49cc3d2ee9324b1fe7"
+  },
+  "portsFree": {
+    "8923": true,
+    "5180": true
+  },
+  "passed": true
+}

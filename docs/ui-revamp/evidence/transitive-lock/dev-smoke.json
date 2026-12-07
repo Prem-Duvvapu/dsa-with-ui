@@ -1,0 +1,108 @@
+{
+  "started": "2026-12-07T17:26:07.416Z",
+  "status": "passed",
+  "scope": "Chromium dev smoke only; preview compatibility is separate",
+  "websocketLibraryVersion": "8.23.1",
+  "libraryExecutions": [],
+  "workspaceExecutions": [
+    {
+      "id": 1,
+      "method": "GET",
+      "path": "/api/problems/distinct-subsequences/execute",
+      "body": null,
+      "started": "2026-12-07T17:26:09.656Z",
+      "failed": "net::ERR_ABORTED",
+      "failedAt": "2026-12-07T17:26:09.662Z"
+    },
+    {
+      "id": 2,
+      "method": "GET",
+      "path": "/api/problems/distinct-subsequences/execute",
+      "body": null,
+      "started": "2026-12-07T17:26:09.657Z",
+      "status": 200,
+      "finished": true,
+      "finishedAt": "2026-12-07T17:26:10.773Z",
+      "bodyProblemId": "distinct-subsequences",
+      "bodyApproachId": "canonical",
+      "resolvedInput": {
+        "source": "rabbbit",
+        "target": "rabbit"
+      },
+      "stepCount": 44,
+      "truncated": false,
+      "answer": "3",
+      "sourceSha256": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+      "bodyRead": true
+    },
+    {
+      "id": 3,
+      "method": "POST",
+      "path": "/api/problems/distinct-subsequences/execute?approach=recursion",
+      "body": "{\"source\":\"ababa\",\"target\":\"aba\"}",
+      "started": "2026-12-07T17:26:10.802Z",
+      "status": 200,
+      "finished": true,
+      "finishedAt": "2026-12-07T17:26:11.894Z",
+      "bodyProblemId": "distinct-subsequences",
+      "bodyApproachId": "recursion",
+      "resolvedInput": {
+        "source": "ababa",
+        "target": "aba"
+      },
+      "stepCount": 99,
+      "truncated": false,
+      "answer": "4",
+      "sourceSha256": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+      "bodyRead": true
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "browserVersion": "153.0.8010.12",
+  "devHmr": {
+    "browserConnected": true,
+    "endpoint": {
+      "protocol": "ws:",
+      "host": "127.0.0.1:5180",
+      "path": "/",
+      "queryRedacted": true
+    },
+    "installedWsPingPong": true,
+    "scope": "Browser connection/connected message and installed client control ping/pong only; no source-file update or hot replacement cycle was performed."
+  },
+  "library": {
+    "query": "longest substring",
+    "inputRetained": true,
+    "urlRetained": true,
+    "matchingResultVisible": true,
+    "noExecution": true,
+    "noPageOverflow": true
+  },
+  "devReplayAccounting": {
+    "canonicalGetAttempts": 2,
+    "completedCanonicalGets": 1,
+    "restorationPosts": 1,
+    "extraGetFailed": true
+  },
+  "workspace": {
+    "problemId": "distinct-subsequences",
+    "approachId": "recursion",
+    "input": {
+      "source": "ababa",
+      "target": "aba"
+    },
+    "answer": "4",
+    "stepCount": 99,
+    "restoredRequestedStep3": true,
+    "sourceMatches": true,
+    "sourceFont": "14px",
+    "codeAnalysisPlaygroundKeepStep": true,
+    "viewsDoNotExecute": true,
+    "onePrimaryCanvas": true,
+    "noPageOverflow": true,
+    "noLateExecutionAfterClose": true
+  },
+  "exitCode": 0,
+  "finished": "2026-12-07T17:26:12.331Z"
+}

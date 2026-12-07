@@ -3766,3 +3766,51 @@ Only Distinct's canonicalComplexity, alternativeStatus and alternativeSafetyBoun
 inventory fields change;27 locally verified,28 planned,1 different formulation. All137
 prior LCS/LPS/Edit/long-helper evidence files stay byte-identical. Final independent
 review and exact-head CI govern publication; full project acceptance remains open.
+
+### Distinct published; targeted dependency repair starts — 2026-12-07
+
+#245 merged `2f59601` after exact-head push/PR CI47870599264/47870748796; post-main
+CI47871452451 passes. Public metadata initially times out and later serves oldcanonical
+only, then exposes all3 forms/caps/newcondition. Three default executions at16:56UTC
+match source/input/answers4/3/3 and complete without truncation. This bounded public API
+check does not certify a deployed binary or full public browser/custom-input matrix.
+Inventory27verified/merged,28planned,1different; full project remains unfinished.
+
+The next branch starts from that merged main. Isolated npm resolution updates exactly
+cross-spawn7.0.6→7.1.2,nanoid3.3.16→3.3.20,source-map-js1.2.1→1.3.0,ws8.21.1→8.23.1.
+All parent ranges remain valid, no root dependency/node/BOM/application source changes.
+A strict expectation of older preflight minimum versions rejects the first candidate
+before copying; current primary metadata/integrity/fresh audits justify the newer actual
+versions. Fresh actual all audit11→7, production2unchanged; scoped old-report guard
+fails for all4 target entries and passes against the resolved report. Remaining findings
+are explicit release work; version matches do not establish an exploit/incident.
+
+npm ci succeeds with lock bytes unchanged. Normal full backend8,439/500 unchanged skips,
+432 unchanged golden checks and launcher cleanup pass, preserving all1,118 target/JAR
+entries. The first frontend wrapper exits143 after a pass footer with no command exit/
+build receipt; its actual missing parent/children are verified before another attempt.
+Cause is unknown. A signal-observing external recorder keeps identical CLI/test settings
+and records a complete test0/build0/wrapper0/no-signal run:1,078/94files. New JS/CSS is
+byte-identical to base;313 Node guards pass. Original CRLF lock formatting is retained,
+with usual whitespace checks recognizing CR-at-EOL. Dev/WebSocket/preview/browser,
+independent review, cleanup and exact-head CI remain gates for this medium package.
+
+### Targeted lock runtime gates complete — 2026-12-07
+
+Accepted external dev smoke observes canceled StrictMode GET1/netERR_ABORTED, canonical
+GET2/default3 and one intended recursion POST/default4, with exact source/input checks;
+view switches/context close add no executions. Full library typing/q retention, browser
+HMR connection and installed ws8.23.1 control ping/pong,14px source and Code/Analysis/
+Playground step/answer retention pass. First smoke expects2 attempts instead of3, fails
+and cleans up; raw exact harness/freeze/log/receipt are preserved separately. A reviewed
+correction classifies only exact paths/methods/approaches and requires the extra GET to
+be canceled/notfinished; it does not blindly accept extra calls or arbitrary failures.
+
+Preview24helper cases+12canonical controls=36actual executions cover six registry-derived
+shapes, including the now-published long-valued Distinct owner;4zero-cache checks pass.
+The reusable probe's old int-only scope caption is corrected before this accepted run,
+without execution/app changes. Root directly views/hashes all6 PNGs, documenting phone
+panning/cropping limits. Both actual phases exit0; all21 frozen files, JAR and assets
+stay exact. Only verified owned dev/preview/backend groups are stopped; ports free.
+No new app source/input/budget/candidate changes. Independent final review and exact-head
+CI govern this package's publication; seven npm findings and broader release work remain.

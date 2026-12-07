@@ -1,0 +1,66 @@
+{
+  "started": "2026-12-07T17:07:49.241231+00:00",
+  "pid": 94365,
+  "commands": [
+    [
+      "npx",
+      "vitest",
+      "run"
+    ],
+    [
+      "npx",
+      "vite",
+      "build"
+    ]
+  ],
+  "sourceHashesBefore": {
+    "frontend/src/hooks/useProblemSession.js": "bc78da8e3b3129e9054b9a90f2725fac09d8095e656fe6bf870a1dcb38ad8ff7",
+    "frontend/src/hooks/useProblemSession.stringApproaches.test.jsx": "adc8eab6292ea85b6c6f71d7724eb48a1d7c09befa16c96c9cbb51a767b04abe",
+    "frontend/src/workspace/ApproachSelector.strings.test.jsx": "d795636956bfd8d8d3766f63ca683691c6429b0b822832c76d0f5856c7866f29",
+    "frontend/src/trace/longValues.contract.test.jsx": "cbefc26c994c73b29c7b03931727c8cfc60c38f97e4f330732e80d61c7151ac9",
+    "frontend/package-lock.json": "74e0c22a13856397779be56e840a83d5a30c80f553521bb9c6200824e43aa544",
+    "frontend/package.json": "2a15d6227879434a2d896946266d548c90a02e6fdae3e196f95df5b9bc257765",
+    "backend/pom.xml": "3affaf0a08e51c5e39243e6af9c5db42b442ae63d146945467bb97f776e434bb"
+  },
+  "phases": [
+    {
+      "name": "test",
+      "command": [
+        "npx",
+        "vitest",
+        "run"
+      ],
+      "started": "2026-12-07T17:07:49.242170+00:00",
+      "pid": 94366,
+      "processGroup": 94366,
+      "exit": 0,
+      "finished": "2026-12-07T17:09:39.829689+00:00"
+    },
+    {
+      "name": "build",
+      "command": [
+        "npx",
+        "vite",
+        "build"
+      ],
+      "started": "2026-12-07T17:09:39.830151+00:00",
+      "pid": 96058,
+      "processGroup": 96058,
+      "exit": 0,
+      "finished": "2026-12-07T17:09:44.651847+00:00"
+    }
+  ],
+  "testExit": 0,
+  "buildExit": 0,
+  "sourceHashesAfter": {
+    "frontend/src/hooks/useProblemSession.js": "bc78da8e3b3129e9054b9a90f2725fac09d8095e656fe6bf870a1dcb38ad8ff7",
+    "frontend/src/hooks/useProblemSession.stringApproaches.test.jsx": "adc8eab6292ea85b6c6f71d7724eb48a1d7c09befa16c96c9cbb51a767b04abe",
+    "frontend/src/workspace/ApproachSelector.strings.test.jsx": "d795636956bfd8d8d3766f63ca683691c6429b0b822832c76d0f5856c7866f29",
+    "frontend/src/trace/longValues.contract.test.jsx": "cbefc26c994c73b29c7b03931727c8cfc60c38f97e4f330732e80d61c7151ac9",
+    "frontend/package-lock.json": "74e0c22a13856397779be56e840a83d5a30c80f553521bb9c6200824e43aa544",
+    "frontend/package.json": "2a15d6227879434a2d896946266d548c90a02e6fdae3e196f95df5b9bc257765",
+    "backend/pom.xml": "3affaf0a08e51c5e39243e6af9c5db42b442ae63d146945467bb97f776e434bb"
+  },
+  "sourceUnchanged": true,
+  "finished": "2026-12-07T17:09:44.652772+00:00"
+}

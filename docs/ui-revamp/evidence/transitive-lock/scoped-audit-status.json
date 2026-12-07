@@ -1,0 +1,25 @@
+{
+  "checked": "2026-12-07T17:10:04.826304+00:00",
+  "results": [
+    {
+      "label": "red",
+      "command": [
+        "python3",
+        "/home/prem/validation/dsa-transitive-lock-dec07/check-scoped-audit.py",
+        "/home/prem/validation/dsa-dependency-preflight-dec07/npm-audit-all.json"
+      ],
+      "exit": 1,
+      "expected": 1
+    },
+    {
+      "label": "green",
+      "command": [
+        "python3",
+        "/home/prem/validation/dsa-transitive-lock-dec07/check-scoped-audit.py",
+        "/home/prem/validation/dsa-transitive-lock-dec07/audit-after-all.json"
+      ],
+      "exit": 0,
+      "expected": 0
+    }
+  ]
+}
