@@ -1,0 +1,268 @@
+{
+  "generated": "2026-12-07T16:13:56.362Z",
+  "realBackend": true,
+  "complete": true,
+  "localPackage": {
+    "packagedAt": "2026-12-07T16:07:52.204Z",
+    "sha256": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51"
+  },
+  "samplerHash": "c1868e298c53e5d42b7b69e24497110d3c42811d0ab0b1aa6cc852af0c466ef0",
+  "requests": 18,
+  "specifications": [
+    {
+      "form": "recursion",
+      "inputSpec": {
+        "fields": [
+          {
+            "name": "source",
+            "label": "Source",
+            "type": "STRING",
+            "defaultValue": "ababa",
+            "help": "Up to six source and ten target letters keeps every actual recursive call visible. A target longer than the source honestly has zero ways.",
+            "constraints": {
+              "minLength": 1,
+              "pattern": "[a-z]+",
+              "maxLength": 6,
+              "patternHint": "Lowercase letters a-z only."
+            }
+          },
+          {
+            "name": "target",
+            "label": "Target",
+            "type": "STRING",
+            "defaultValue": "aba",
+            "help": "Up to six source and ten target letters keeps every actual recursive call visible. A target longer than the source honestly has zero ways.",
+            "constraints": {
+              "minLength": 1,
+              "pattern": "[a-z]+",
+              "maxLength": 10,
+              "patternHint": "Lowercase letters a-z only."
+            }
+          }
+        ],
+        "maxSteps": 5000,
+        "maxBytes": 2000000
+      },
+      "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45"
+    },
+    {
+      "form": "memoization",
+      "inputSpec": {
+        "fields": [
+          {
+            "name": "source",
+            "label": "Source",
+            "type": "STRING",
+            "defaultValue": "rabbbit",
+            "help": "Up to ten source and nine target letters keeps the prefix memo trace within its budget. Null cells are unvisited; zero is a known count.",
+            "constraints": {
+              "minLength": 1,
+              "pattern": "[a-z]+",
+              "maxLength": 10,
+              "patternHint": "Lowercase letters a-z only."
+            }
+          },
+          {
+            "name": "target",
+            "label": "Target",
+            "type": "STRING",
+            "defaultValue": "rabbit",
+            "help": "Up to ten source and nine target letters keeps the prefix memo trace within its budget. Null cells are unvisited; zero is a known count.",
+            "constraints": {
+              "minLength": 1,
+              "pattern": "[a-z]+",
+              "maxLength": 9,
+              "patternHint": "Lowercase letters a-z only."
+            }
+          }
+        ],
+        "maxSteps": 5000,
+        "maxBytes": 2000000
+      },
+      "sourceHash": "507e512e7fdaa0c311daeb10d03cb16de3fb0e4aca70b13e87abbd82f3d7c345"
+    },
+    {
+      "form": "canonical",
+      "inputSpec": {
+        "fields": [
+          {
+            "name": "source",
+            "label": "Source",
+            "type": "STRING",
+            "defaultValue": "rabbbit",
+            "help": "",
+            "constraints": {
+              "minLength": 1,
+              "pattern": "[a-z]+",
+              "maxLength": 12,
+              "patternHint": "Lowercase letters a-z only."
+            }
+          },
+          {
+            "name": "target",
+            "label": "Target",
+            "type": "STRING",
+            "defaultValue": "rabbit",
+            "help": "",
+            "constraints": {
+              "minLength": 1,
+              "pattern": "[a-z]+",
+              "maxLength": 10,
+              "patternHint": "Lowercase letters a-z only."
+            }
+          }
+        ],
+        "maxSteps": 5000,
+        "maxBytes": 2000000
+      },
+      "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba"
+    }
+  ],
+  "rows": [
+    {
+      "form": "recursion",
+      "profile": "high",
+      "input": {
+        "source": "zzzzzz",
+        "target": "zzzzzzzzzz"
+      },
+      "expected": 0,
+      "steps": 446,
+      "fullBytes": 242624,
+      "deltaBytes": 143658,
+      "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "recursion",
+      "profile": "low",
+      "input": {
+        "source": "a",
+        "target": "a"
+      },
+      "expected": 1,
+      "steps": 12,
+      "fullBytes": 6690,
+      "deltaBytes": 4574,
+      "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "recursion",
+      "profile": "seeded",
+      "input": {
+        "source": "zh",
+        "target": "r"
+      },
+      "expected": 0,
+      "steps": 13,
+      "fullBytes": 7265,
+      "deltaBytes": 4909,
+      "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "memoization",
+      "profile": "high",
+      "input": {
+        "source": "zzzzzzzzzz",
+        "target": "zzzzzzzzz"
+      },
+      "expected": 10,
+      "steps": 383,
+      "fullBytes": 1576703,
+      "deltaBytes": 910314,
+      "sourceHash": "507e512e7fdaa0c311daeb10d03cb16de3fb0e4aca70b13e87abbd82f3d7c345",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "memoization",
+      "profile": "low",
+      "input": {
+        "source": "a",
+        "target": "a"
+      },
+      "expected": 1,
+      "steps": 12,
+      "fullBytes": 9798,
+      "deltaBytes": 6517,
+      "sourceHash": "507e512e7fdaa0c311daeb10d03cb16de3fb0e4aca70b13e87abbd82f3d7c345",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "memoization",
+      "profile": "seeded",
+      "input": {
+        "source": "zhbr",
+        "target": "xdnnhfpon"
+      },
+      "expected": 0,
+      "steps": 21,
+      "fullBytes": 47046,
+      "deltaBytes": 26128,
+      "sourceHash": "507e512e7fdaa0c311daeb10d03cb16de3fb0e4aca70b13e87abbd82f3d7c345",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "canonical",
+      "profile": "high",
+      "input": {
+        "source": "zzzzzzzzzz",
+        "target": "zzzzzzzzzz"
+      },
+      "expected": 1,
+      "steps": 102,
+      "fullBytes": 429542,
+      "deltaBytes": 411658,
+      "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "canonical",
+      "profile": "low",
+      "input": {
+        "source": "a",
+        "target": "a"
+      },
+      "expected": 1,
+      "steps": 3,
+      "fullBytes": 3340,
+      "deltaBytes": 2912,
+      "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    },
+    {
+      "form": "canonical",
+      "profile": "seeded",
+      "input": {
+        "source": "zhbr",
+        "target": "xdnnhfpond"
+      },
+      "expected": 0,
+      "steps": 42,
+      "fullBytes": 92536,
+      "deltaBytes": 85166,
+      "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+      "actualFrontendSampler": true,
+      "fullDeltaEqual": true,
+      "independentAnswerAndKnownCells": true
+    }
+  ],
+  "limits": "Three actual sampler profiles per Distinct Subsequences form; source compilation and exhaustive semantics are separate backend gates. Not all inputs, human/devices/performance/public rollout or project acceptance."
+}

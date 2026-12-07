@@ -1,0 +1,152 @@
+{
+  "finished": "2026-12-07T16:08:42.532543+00:00",
+  "readyForIndependentReviewAndCompatibility": true,
+  "mavenOwnershipReleased": true,
+  "noPersistentBackendService": true,
+  "focused": {
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "red": {
+    "registrationAndCanonicalMetadata": {
+      "tests": 2,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0
+    },
+    "verifiedStatementConstraint": {
+      "tests": 1,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "full": {
+    "suites": 85,
+    "tests": 8439,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 500
+  },
+  "goldens": {
+    "passed": true,
+    "goldenFiles": 431,
+    "checks": 432,
+    "changed": [],
+    "canonicalRuntimeSourceSpecExamplesAndSharedHelperUnchanged": true
+  },
+  "package": {
+    "jarSha256": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarSize": 22050554,
+    "classes": 625,
+    "resources": 493,
+    "allTargetFilesMatchJar": true
+  },
+  "targetDelta": {
+    "passed": true,
+    "baseJarSha256": "1f33231836a25d2266855b3ca261b848b316f74338e04084a47c333aecd7b3b5",
+    "missing": [],
+    "extra": [
+      "com/dsa/ui/approach/DistinctSubsequencesApproachProvider.class",
+      "com/dsa/ui/approach/DistinctSubsequencesRecursiveTracer.class",
+      "solutions/dp-approaches/distinct-subsequences/memoization.java",
+      "solutions/dp-approaches/distinct-subsequences/recursion.java"
+    ],
+    "changed": [
+      "com/dsa/ui/service/DpService.class",
+      "statements/distinct-subsequences.json"
+    ]
+  },
+  "startup": {
+    "pid": 116710,
+    "command": [
+      "java",
+      "-jar",
+      "/home/prem/dsa-p8/backend/target/dsa-backend-1.0.0.jar",
+      "--server.port=0"
+    ],
+    "cwd": "/home/prem/dsa-p8",
+    "started": "2026-12-07T16:07:58.943062+00:00",
+    "ephemeralPort": 41413,
+    "status": 200,
+    "stats": {
+      "catalogued": 431,
+      "traced": 431,
+      "untraced": 0,
+      "duplicateIds": {},
+      "orphanedTracerIds": []
+    },
+    "exitCode": 143,
+    "ownedProcessStopped": true,
+    "finished": "2026-12-07T16:08:03.089837+00:00"
+  },
+  "sourceHashes": {
+    "backend/src/main/java/com/dsa/ui/approach/DistinctSubsequencesApproachProvider.java": "11ebd8abe39b1934635c4be236147982a1125e7a4272ad98d354b9bfe1db7b28",
+    "backend/src/main/java/com/dsa/ui/approach/DistinctSubsequencesRecursiveTracer.java": "788ffd36a57b27fcccd76d547e29a4da3f1b54adf4041400e98e6c20392b7a52",
+    "backend/src/main/resources/solutions/dp-approaches/distinct-subsequences/recursion.java": "8589f3167277d5e9f10a03a1c7a93aae62539c0a3787062f241266d039e1b29c",
+    "backend/src/main/resources/solutions/dp-approaches/distinct-subsequences/memoization.java": "4aff0148dbd94544ce490a337a062aa82e7bf97e7a586eae27846495ffa448ba",
+    "backend/src/test/java/com/dsa/ui/approach/DistinctSubsequencesApproachesTest.java": "86b658e4d729f82f7d59230faa88c2099dfa2227a03ac07b94fc0b24cc5e60d4",
+    "backend/src/main/java/com/dsa/ui/service/DpService.java": "838a885de9888a7480ae532cd2cf8ef750a4b88eba55b8ed1187ed5cdac4b997",
+    "backend/src/main/resources/statements/distinct-subsequences.json": "b27c4fd5fd478b2c00eec7ba074d9364ede7b58058369c204941416c7b8bc357"
+  },
+  "approvedCaps": {
+    "recursion": {
+      "source": 6,
+      "target": 10,
+      "default": {
+        "source": "ababa",
+        "target": "aba"
+      },
+      "alternate": {
+        "source": "aaaaaa",
+        "target": "aaa"
+      }
+    },
+    "memoization": {
+      "source": 10,
+      "target": 9,
+      "default": {
+        "source": "rabbbit",
+        "target": "rabbit"
+      },
+      "alternate": {
+        "source": "babgbag",
+        "target": "bag"
+      }
+    },
+    "canonical": {
+      "source": 12,
+      "target": 10,
+      "sourceRuntimeSpecExamplesPreserved": true
+    }
+  },
+  "actualWitnesses": {
+    "recursionAllMatch6x6": {
+      "calls": 127,
+      "steps": 446
+    },
+    "recursionAllMatch6x10": {
+      "answer": "0",
+      "completeBothEncodingsBelowOriginalBudgets": true
+    },
+    "memoAllMatch10x9": {
+      "calls": 109,
+      "steps": 383,
+      "computedStates": 65,
+      "cacheHits": 44
+    },
+    "memoAllMatch10x5": {
+      "answer": "252",
+      "completeBothEncodingsBelowOriginalBudgets": true
+    }
+  },
+  "exclusions": [],
+  "limits": [
+    "Current owner UI counts stay within admitted small-domain bounds; all return/cache/count arithmetic remains long.",
+    "Arithmetic stress C(34,17)=2333606220 on exact non-recursive sources is outside UI caps and the linked official final-answer-fit domain, not an admitted API test.",
+    "Signed-long arithmetic, not arbitrary precision or new overflow semantics.",
+    "No future owner, deployment, browser, performance or real-device proof from backend tests alone."
+  ]
+}

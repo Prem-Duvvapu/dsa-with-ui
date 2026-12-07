@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const { createHash } = require('node:crypto');
 const { family, cases, maximum, oracle } = require('./dp-audit-profile.cjs');
 const api = process.env.BACKEND_URL || 'http://127.0.0.1:8923';
-const out = path.join(__dirname, family);
+const out = process.env.AUDIT_OUTPUT_DIR ? path.resolve(process.env.AUDIT_OUTPUT_DIR) : path.join(__dirname, family);
 async function request(route, input) {
   if (route.includes('/execute')) await new Promise(resolve => setTimeout(resolve, 1100));
   const response = await fetch(api + route, input === undefined ? undefined : {

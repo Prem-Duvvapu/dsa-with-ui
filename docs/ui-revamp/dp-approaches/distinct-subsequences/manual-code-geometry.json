@@ -1,0 +1,89 @@
+{
+  "scope": "Supplemental external geometry diagnosis; no production or accepted probe edits",
+  "cropped": {
+    "scrollY": 376,
+    "root": {
+      "x": 305.40625,
+      "y": 4.390625,
+      "width": 88,
+      "height": 26,
+      "top": 4.390625,
+      "right": 393.40625,
+      "bottom": 30.390625,
+      "left": 305.40625
+    },
+    "stage": {
+      "x": 90,
+      "y": -11.609375,
+      "width": 670.796875,
+      "height": 388,
+      "top": -11.609375,
+      "right": 760.796875,
+      "bottom": 376.390625,
+      "left": 90
+    },
+    "rootText": "i=2,j=3ways(i=2,j=3) #1",
+    "stageScrollTop": 0,
+    "stageScrollLeft": 0,
+    "svg": {
+      "x": 305.40625,
+      "y": 4.390625,
+      "width": 240,
+      "height": 88,
+      "top": 4.390625,
+      "right": 545.40625,
+      "bottom": 92.390625,
+      "left": 305.40625
+    },
+    "stageCalls": "Recursion tree, 1 calls explored"
+  },
+  "shown": {
+    "scrollY": 174,
+    "root": {
+      "x": 305.40625,
+      "y": 206.390625,
+      "width": 88,
+      "height": 26,
+      "top": 206.390625,
+      "right": 393.40625,
+      "bottom": 232.390625,
+      "left": 305.40625
+    },
+    "stage": {
+      "x": 90,
+      "y": 190.390625,
+      "width": 670.796875,
+      "height": 388,
+      "top": 190.390625,
+      "right": 760.796875,
+      "bottom": 578.390625,
+      "left": 90
+    },
+    "rootText": "i=2,j=3ways(i=2,j=3) #1",
+    "stageScrollTop": 0,
+    "stageScrollLeft": 0,
+    "svg": {
+      "x": 305.40625,
+      "y": 206.390625,
+      "width": 240,
+      "height": 88,
+      "top": 206.390625,
+      "right": 545.40625,
+      "bottom": 294.390625,
+      "left": 305.40625
+    },
+    "stageCalls": "Recursion tree, 1 calls explored"
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:5180/api/problems/distinct-subsequences/execute",
+      "body": null
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:5180/api/problems/distinct-subsequences/execute?approach=recursion",
+      "body": "{\"source\":\"mn\",\"target\":\"aba\"}"
+    }
+  ]
+}

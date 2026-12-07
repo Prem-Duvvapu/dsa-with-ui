@@ -1,0 +1,219 @@
+[
+  {
+    "phase": "api",
+    "started": "2026-12-07T16:12:39.959088+00:00",
+    "finished": "2026-12-07T16:13:35.017726+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/linear-grid-api.cjs"
+    ],
+    "options": {},
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "audit",
+    "started": "2026-12-07T16:39:32.434060+00:00",
+    "finished": "2026-12-07T16:39:32.647854+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/linear-grid-audit.cjs"
+    ],
+    "options": {},
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "boundaries",
+    "started": "2026-12-07T16:22:59.179106+00:00",
+    "finished": "2026-12-07T16:23:23.058495+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/distinct-subsequences-boundaries.cjs"
+    ],
+    "options": {},
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "chromium-maximum",
+    "started": "2026-12-07T16:17:40.744516+00:00",
+    "finished": "2026-12-07T16:18:44.776527+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+    ],
+    "options": {
+      "AUDIT_ENGINE": "chromium",
+      "AUDIT_MODE": "maximum",
+      "AUDIT_SIZES": "320x568,1366x768"
+    },
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "chromium-standard",
+    "started": "2026-12-07T16:13:56.448557+00:00",
+    "finished": "2026-12-07T16:15:27.962989+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+    ],
+    "options": {
+      "AUDIT_ENGINE": "chromium"
+    },
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "chromium-zoom",
+    "started": "2026-12-07T16:16:48.995998+00:00",
+    "finished": "2026-12-07T16:17:40.562425+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+    ],
+    "options": {
+      "AUDIT_ENGINE": "chromium",
+      "AUDIT_NATIVE_ZOOM": "2",
+      "AUDIT_SIZES": "640x1136,1366x768"
+    },
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "comparison",
+    "started": "2026-12-07T16:20:34.832201+00:00",
+    "finished": "2026-12-07T16:20:56.686826+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/linear-grid-comparison.cjs"
+    ],
+    "options": {},
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "compatibility",
+    "started": "2026-12-07T16:23:23.117687+00:00",
+    "finished": "2026-12-07T16:23:40.975249+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+    ],
+    "options": {
+      "DP_AUDIT_FAMILY": "edit-distance",
+      "AUDIT_ENGINE": "chromium",
+      "AUDIT_SIZES": "320x568",
+      "AUDIT_OUTPUT_DIR": "/home/prem/validation/dsa-distinct-subsequences-dec07/evidence/edit-distance-compatibility"
+    },
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "firefox-maximum",
+    "started": "2026-12-07T16:18:45.055850+00:00",
+    "finished": "2026-12-07T16:20:34.749660+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+    ],
+    "options": {
+      "AUDIT_ENGINE": "firefox",
+      "AUDIT_MODE": "maximum",
+      "AUDIT_SIZES": "320x568,1366x768"
+    },
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "firefox-standard",
+    "started": "2026-12-07T16:15:28.406279+00:00",
+    "finished": "2026-12-07T16:16:48.412429+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/linear-grid-journey.cjs"
+    ],
+    "options": {
+      "AUDIT_ENGINE": "firefox",
+      "AUDIT_SIZES": "390x844,1366x768"
+    },
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "navigation",
+    "started": "2026-12-07T16:21:44.901717+00:00",
+    "finished": "2026-12-07T16:22:59.081181+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/distinct-subsequences-navigation.cjs"
+    ],
+    "options": {},
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "recovery",
+    "started": "2026-12-07T16:20:56.746694+00:00",
+    "finished": "2026-12-07T16:21:44.772392+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/distinct-subsequences-recovery.cjs"
+    ],
+    "options": {},
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  },
+  {
+    "phase": "sampler-api",
+    "started": "2026-12-07T16:13:35.073759+00:00",
+    "finished": "2026-12-07T16:13:56.393519+00:00",
+    "command": [
+      "node",
+      "docs/ui-revamp/dp-approaches/distinct-subsequences-api.cjs"
+    ],
+    "options": {},
+    "exit": 0,
+    "sourcesUnchanged": true,
+    "jarBefore": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarAfter": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51",
+    "jarUnchanged": true
+  }
+]

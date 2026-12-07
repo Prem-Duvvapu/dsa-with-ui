@@ -1,0 +1,70 @@
+{
+  "reviewed": "2026-12-07T16:39:32.367854+00:00",
+  "screenshots": [
+    {
+      "file": "chromium-320-dark-navigation-editor.png",
+      "sha256": "1f24ad9079d7810c35ef5bb0e8d555f077c7a8e6e5cd004909c11d2bc7a8d43f",
+      "viewedBy": "root via view_image",
+      "scope": "editor-and-input-echo"
+    },
+    {
+      "file": "chromium-320-dark-navigation-source.png",
+      "sha256": "ced394b15667f36e25a00e30473c7310bdd35c6e34c187273519212581f8c620",
+      "viewedBy": "root via view_image",
+      "scope": "committed-code-source"
+    },
+    {
+      "file": "chromium-1366-light-navigation-editor.png",
+      "sha256": "f80aa36e52657140649e43ef6ce0c8d52707c02205163f03f277194448c2e87d",
+      "viewedBy": "root via view_image",
+      "scope": "editor-and-input-echo"
+    },
+    {
+      "file": "chromium-1366-light-navigation-source.png",
+      "sha256": "5137252df7c29bc364c6d985b173f51a358e481ca8d739bbbeeef8c6e2578eff",
+      "viewedBy": "root via view_image",
+      "scope": "committed-code-source"
+    },
+    {
+      "file": "firefox-320-dark-navigation-editor.png",
+      "sha256": "f97415eed3be6b0129be94b9b84bfaa38a8a8dc7eabfe4b4fe0a27de8f89a8c5",
+      "viewedBy": "root via view_image",
+      "scope": "editor-and-input-echo"
+    },
+    {
+      "file": "firefox-320-dark-navigation-source.png",
+      "sha256": "fdf41d58a89bedef73f4a5762945567803af8ba5d3a9c66422e14fff56ec32ee",
+      "viewedBy": "root via view_image",
+      "scope": "committed-code-source"
+    },
+    {
+      "file": "firefox-1366-light-navigation-editor.png",
+      "sha256": "a234eed6057edadadc37e2060abe3b8a478defe831a9f80082ba60dfe46db2e7",
+      "viewedBy": "root via view_image",
+      "scope": "editor-and-input-echo"
+    },
+    {
+      "file": "firefox-1366-light-navigation-source.png",
+      "sha256": "33b971f73b4fc063afbf88289be70ccd1606658c26fcbc24ffbbe3daa8c78b2f",
+      "viewedBy": "root via view_image",
+      "scope": "committed-code-source"
+    },
+    {
+      "file": "canonical-maximum-320-dark.png",
+      "sha256": "a0a97eba95cd24281fd8d766e8aa8fc870f2f74ad912615a0875b5ef2ec0f298",
+      "viewedBy": "root via view_image",
+      "scope": "canonical maximum viewport"
+    },
+    {
+      "file": "canonical-maximum-1366-light.png",
+      "sha256": "b504d1b3bb00ff4b225077c403e0eb8dc1e859876d0012a8ee41a331ed455f3c",
+      "viewedBy": "root via view_image",
+      "scope": "canonical maximum viewport"
+    }
+  ],
+  "limits": [
+    "Phone editor image shows committed echo and Source while later Target edit is below viewport; exact Target is separately asserted by DOM geometry/session probe.",
+    "Source images certify visible code/active line; the desktop diagram root is behind the rail at this capture scroll, explained by independent supplemental geometry and clean diagram-visible PNG.",
+    "Canonical phone table uses local horizontal/vertical panning; whole table is not simultaneously in the viewport."
+  ]
+}

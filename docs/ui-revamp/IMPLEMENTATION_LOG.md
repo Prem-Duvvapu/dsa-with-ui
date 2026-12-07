@@ -3712,3 +3712,57 @@ arithmetic, and output equality does not establish memory/performance neutrality
 Inventory remains26 verified/merged,29 planned,1 different formulation. Distinct preflight
 continues read-only; no owner implementation begins before the helper's verified merge.
 Full project completion remains open.
+
+### Distinct Subsequences resumed after long-helper publication — 2026-12-07
+
+The owner reactivated the completion goal. #244 is merged as `0788ab9`, with exact-head
+push/PR CI46583640123/46583657739 and post-merge CI46583915208 passing. A fresh owner
+branch starts from that main. This is progress toward the full project, not completion.
+Distinct retains its existing long prefix-table canonical/source/spec/examples while
+adding real recursion and memoization. Missing registration and wrong canonical metadata
+fail meaningful RED first; the detail HTTP seam also fails on the omitted signed32-bit
+final-answer condition. The official LeetCode115 page is re-read today before restoring
+that condition alone, preserving examples and long return types. Agent roles separate
+backend/Maven, browser/evidence and independent review; root owns exact-source oracle,
+frontend full validation, docs and publication. Proposed limits and inventory status
+remain unaccepted until actual complete runtime/source/API/UI proof passes.
+
+### Distinct local gates completed — 2026-12-07
+
+Actual long-valued skip-first recursion and nullable memoization preserve canonical
+runtime/source/spec/examples. Registration/metadata RED2/2 and detail-statement RED1/1
+precede11 focused GREEN; normal full backend8,439/85suites/500 unchanged skips,432
+unchanged golden checks,1,078 frontend tests/94files plus build,313 Node guards pass.
+Standalone exact Java17 resources pass1,107 recursive combination-oracle cases and1,143
+plus3 explicitly out-of-domain binomial stress cases each for memo/canonical, with no
+helper/class injection. Shared instrumentation and production frontend are unchanged.
+
+Registry capture has487 approaches/431 owners,974 example executions/1,948 full-delta
+payloads. All1,936 unrelated payloads remain byte-identical; four old canonical payloads
+change only intended presentation/complexity/teaching fields. Source/runtime/spec/input/
+anchors/examples remain exact. Frozen JAR `7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51` matches all1,118target entries; only2classes/2source resources are new,
+with DpService.class and the authored statement resource changed. Stats stay431/431.
+
+All66 standalone API executions pass, max full/delta1,576,703/910,314bytes.60 browser
+rows comprise34 standard/native200%/maximum,4 comparison,8 recovery,4 navigation,
+8 boundary and2 prior-Edit compatibility rows. Navigation spans12 contexts/64 requests;
+recovery40 and boundaries16 actual requests are recorded. Comparison has no persisted
+numeric request tally; do not infer zero requests from that absence.14 selected PNGs are
+directly inspected. Phone trees/tables use local panning/vertical scrolling; no claim
+that every node/cell or later Target edit fits a single screenshot is made.
+
+All12 runtime phases and the final audit exit0 with frozen source/JAR/assets. The local
+service PIDs later disappear before the incomplete supplemental geometry diagnostic
+has a receipt; actual process absence/portsfree and unchanged JAR/source hashes are
+verified before restarting the same frozen build for diagnosis/audit. No Maven/rebuild
+or app/probe change is made. A misencoded supplemental URL times out and a Welcome-
+overlaid diagnostic image is excluded; the corrected base64url/dismissed-Welcome check
+proves the Code-view root was behind the45px rail at capture scroll376, and is visible
+after scrolling its stage. A root golden map-key mismatch is likewise an external
+verification correction, not an app/golden defect. Failed/incomplete attempts remain
+external. Main phase evidence is not relabelled or overwritten.
+
+Only Distinct's canonicalComplexity, alternativeStatus and alternativeSafetyBounds
+inventory fields change;27 locally verified,28 planned,1 different formulation. All137
+prior LCS/LPS/Edit/long-helper evidence files stay byte-identical. Final independent
+review and exact-head CI govern publication; full project acceptance remains open.

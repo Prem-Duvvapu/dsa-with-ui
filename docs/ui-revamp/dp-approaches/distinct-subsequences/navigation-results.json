@@ -1,0 +1,1449 @@
+{
+  "generated": "2026-12-07T16:22:59.029Z",
+  "realBackend": true,
+  "buildMode": "production-preview",
+  "servedBuild": {
+    "assets": [
+      "/assets/index-BW7qIb8i.js",
+      "/assets/index-DL2roZqZ.css"
+    ]
+  },
+  "localPackage": {
+    "packagedAt": "2026-12-07T16:07:52.204Z",
+    "sha256": "7ae5cc0a590d10773cc0cdfdcc37dad96d6fcc1dcbe3f1650f1bf6ceb95b5a51"
+  },
+  "rows": [
+    {
+      "engine": "chromium",
+      "width": 320,
+      "theme": "dark",
+      "passed": true,
+      "screenshots": [
+        "chromium-320-dark-navigation-editor.png",
+        "chromium-320-dark-navigation-source.png"
+      ],
+      "warmRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:21:46.598Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:21:47.699Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "abc",
+            "target": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "ac",
+            "source": "abc"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:21:48.798Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "ababa"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 99
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:21:49.898Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:21:50.999Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:21:52.099Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:21:53.199Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "uv"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 14
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:21:54.298Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:21:55.399Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "uv"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 14
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:21:56.498Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "mn"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "mn"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:21:57.599Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "waytoolong"
+          },
+          "status": 400,
+          "resolvedInput": null,
+          "sourceHash": null,
+          "stepCount": null
+        }
+      ],
+      "coldPartialRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:21:59.696Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:00.797Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        }
+      ],
+      "coldNoInputRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:22:01.897Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:02.997Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "abc",
+            "target": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "ac",
+            "source": "abc"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:04.096Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "ababa"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 99
+        }
+      ],
+      "problemId": "distinct-subsequences",
+      "bareRequestedDefaults": true,
+      "partialDefaultsBothDirections": true,
+      "reverseCanonicalEmptyMapResetsDirtyDraft": true,
+      "backForward": true,
+      "realPostBodyDelayPreservesLaterSecondEdit": true,
+      "rejectedLinkKeepsCommittedIdentity": true,
+      "currentSourceAndStep": true,
+      "coldCanonicalSummaryCannotSupplyUnknownRecursiveEditor": true,
+      "coldDetailReleaseFillsOnlyRequestedDefaults": true,
+      "coldNoInputResetRetiresOldDraftBeforeLateEdits": true,
+      "noOverflowOrPageErrors": true
+    },
+    {
+      "engine": "chromium",
+      "width": 1366,
+      "theme": "light",
+      "passed": true,
+      "screenshots": [
+        "chromium-1366-light-navigation-editor.png",
+        "chromium-1366-light-navigation-source.png"
+      ],
+      "warmRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:22:05.198Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:06.297Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "abc",
+            "target": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "ac",
+            "source": "abc"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:07.397Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "ababa"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 99
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:08.497Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:09.597Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:10.697Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:11.795Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "uv"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 14
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:12.896Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:13.997Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "uv"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 14
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:15.096Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "mn"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "mn"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:16.197Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "waytoolong"
+          },
+          "status": 400,
+          "resolvedInput": null,
+          "sourceHash": null,
+          "stepCount": null
+        }
+      ],
+      "coldPartialRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:22:17.297Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:18.396Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        }
+      ],
+      "coldNoInputRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:22:19.497Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:20.597Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "abc",
+            "target": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "ac",
+            "source": "abc"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:21.695Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "ababa"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 99
+        }
+      ],
+      "problemId": "distinct-subsequences",
+      "bareRequestedDefaults": true,
+      "partialDefaultsBothDirections": true,
+      "reverseCanonicalEmptyMapResetsDirtyDraft": true,
+      "backForward": true,
+      "realPostBodyDelayPreservesLaterSecondEdit": true,
+      "rejectedLinkKeepsCommittedIdentity": true,
+      "currentSourceAndStep": true,
+      "coldCanonicalSummaryCannotSupplyUnknownRecursiveEditor": true,
+      "coldDetailReleaseFillsOnlyRequestedDefaults": true,
+      "coldNoInputResetRetiresOldDraftBeforeLateEdits": true,
+      "noOverflowOrPageErrors": true
+    },
+    {
+      "engine": "firefox",
+      "width": 320,
+      "theme": "dark",
+      "passed": true,
+      "screenshots": [
+        "firefox-320-dark-navigation-editor.png",
+        "firefox-320-dark-navigation-source.png"
+      ],
+      "warmRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:22:24.189Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:25.289Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "abc",
+            "target": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "ac",
+            "source": "abc"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:26.390Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "ababa"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 99
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:27.490Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:28.590Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:29.690Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:30.794Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "uv"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 14
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:32.903Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:32.991Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "uv"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 14
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:34.091Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "mn"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "mn"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:35.191Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "waytoolong"
+          },
+          "status": 400,
+          "resolvedInput": null,
+          "sourceHash": null,
+          "stepCount": null
+        }
+      ],
+      "coldPartialRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:22:36.300Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:37.401Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        }
+      ],
+      "coldNoInputRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:22:38.501Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:39.601Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "abc",
+            "target": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "ac",
+            "source": "abc"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:40.699Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "ababa"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 99
+        }
+      ],
+      "problemId": "distinct-subsequences",
+      "bareRequestedDefaults": true,
+      "partialDefaultsBothDirections": true,
+      "reverseCanonicalEmptyMapResetsDirtyDraft": true,
+      "backForward": true,
+      "realPostBodyDelayPreservesLaterSecondEdit": true,
+      "rejectedLinkKeepsCommittedIdentity": true,
+      "currentSourceAndStep": true,
+      "coldCanonicalSummaryCannotSupplyUnknownRecursiveEditor": true,
+      "coldDetailReleaseFillsOnlyRequestedDefaults": true,
+      "coldNoInputResetRetiresOldDraftBeforeLateEdits": true,
+      "noOverflowOrPageErrors": true
+    },
+    {
+      "engine": "firefox",
+      "width": 1366,
+      "theme": "light",
+      "passed": true,
+      "screenshots": [
+        "firefox-1366-light-navigation-editor.png",
+        "firefox-1366-light-navigation-source.png"
+      ],
+      "warmRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:22:41.800Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:42.901Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "abc",
+            "target": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "ac",
+            "source": "abc"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:44.001Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "ababa"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 99
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:45.100Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:46.200Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:47.301Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:48.401Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "uv"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 14
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:49.503Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:50.601Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "uv"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "uv"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 14
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:51.701Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "mn"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "mn"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:52.801Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "waytoolong"
+          },
+          "status": 400,
+          "resolvedInput": null,
+          "sourceHash": null,
+          "stepCount": null
+        }
+      ],
+      "coldPartialRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:22:53.948Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:55.049Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {
+            "source": "xy"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "xy"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 13
+        }
+      ],
+      "coldNoInputRequests": [
+        {
+          "dispatchedAt": "2026-12-07T16:22:56.148Z",
+          "method": "GET",
+          "approach": "canonical",
+          "input": null,
+          "status": 200,
+          "resolvedInput": {
+            "target": "rabbit",
+            "source": "rabbbit"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 44
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:57.249Z",
+          "method": "POST",
+          "approach": "canonical",
+          "input": {
+            "source": "abc",
+            "target": "ac"
+          },
+          "status": 200,
+          "resolvedInput": {
+            "target": "ac",
+            "source": "abc"
+          },
+          "sourceHash": "7f94195767bc07cdd95668cf87df56b60c1f7f9f9d1c5d7836637a50c6aa57ba",
+          "stepCount": 8
+        },
+        {
+          "dispatchedAt": "2026-12-07T16:22:58.347Z",
+          "method": "POST",
+          "approach": "recursion",
+          "input": {},
+          "status": 200,
+          "resolvedInput": {
+            "target": "aba",
+            "source": "ababa"
+          },
+          "sourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+          "stepCount": 99
+        }
+      ],
+      "problemId": "distinct-subsequences",
+      "bareRequestedDefaults": true,
+      "partialDefaultsBothDirections": true,
+      "reverseCanonicalEmptyMapResetsDirtyDraft": true,
+      "backForward": true,
+      "realPostBodyDelayPreservesLaterSecondEdit": true,
+      "rejectedLinkKeepsCommittedIdentity": true,
+      "currentSourceAndStep": true,
+      "coldCanonicalSummaryCannotSupplyUnknownRecursiveEditor": true,
+      "coldDetailReleaseFillsOnlyRequestedDefaults": true,
+      "coldNoInputResetRetiresOldDraftBeforeLateEdits": true,
+      "noOverflowOrPageErrors": true
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "chromium-320-dark-navigation-editor.png",
+      "engine": "chromium",
+      "width": 320,
+      "theme": "dark",
+      "phase": "editor-and-input-echo",
+      "scope": "viewport",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "scroll": {
+        "x": 0,
+        "y": 1401
+      },
+      "targetRect": {
+        "top": 61.0625,
+        "right": 304,
+        "bottom": 147.0625,
+        "left": 16,
+        "width": 288,
+        "height": 86
+      },
+      "railRect": {
+        "top": 0,
+        "right": 320,
+        "bottom": 49,
+        "left": 0,
+        "width": 320,
+        "height": 49
+      },
+      "inputRects": [
+        {
+          "id": ":r5:-source-input",
+          "value": "mn",
+          "rect": {
+            "top": 420.03125,
+            "right": 285,
+            "bottom": 464.03125,
+            "left": 33,
+            "width": 252,
+            "height": 44
+          }
+        },
+        {
+          "id": ":r5:-target-input",
+          "value": "zz",
+          "rect": {
+            "top": 601.21875,
+            "right": 285,
+            "bottom": 645.21875,
+            "left": 33,
+            "width": 252,
+            "height": 44
+          }
+        }
+      ],
+      "expectedDraft": {
+        "source": "mn",
+        "target": "zz"
+      },
+      "expectedCommittedInput": {
+        "target": "aba",
+        "source": "mn"
+      },
+      "inspected": true
+    },
+    {
+      "file": "chromium-320-dark-navigation-source.png",
+      "engine": "chromium",
+      "width": 320,
+      "theme": "dark",
+      "phase": "committed-code-source",
+      "scope": "viewport",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "scroll": {
+        "x": 0,
+        "y": 735
+      },
+      "targetRect": {
+        "top": 61.25,
+        "right": 286,
+        "bottom": 357.859375,
+        "left": 34,
+        "width": 252,
+        "height": 296.609375
+      },
+      "railRect": {
+        "top": 0,
+        "right": 320,
+        "bottom": 49,
+        "left": 0,
+        "width": 320,
+        "height": 49
+      },
+      "inputRects": [],
+      "expectedSourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+      "inspected": true
+    },
+    {
+      "file": "chromium-1366-light-navigation-editor.png",
+      "engine": "chromium",
+      "width": 1366,
+      "theme": "light",
+      "phase": "editor-and-input-echo",
+      "scope": "viewport",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "scroll": {
+        "x": 0,
+        "y": 907
+      },
+      "targetRect": {
+        "top": 88.890625,
+        "right": 1334,
+        "bottom": 132.890625,
+        "left": 32,
+        "width": 1302,
+        "height": 44
+      },
+      "railRect": {
+        "top": 0,
+        "right": 1366,
+        "bottom": 45,
+        "left": 0,
+        "width": 1366,
+        "height": 45
+      },
+      "inputRects": [
+        {
+          "id": ":r5:-source-input",
+          "value": "mn",
+          "rect": {
+            "top": 276.28125,
+            "right": 1307,
+            "bottom": 320.28125,
+            "left": 57,
+            "width": 1250,
+            "height": 44
+          }
+        },
+        {
+          "id": ":r5:-target-input",
+          "value": "zz",
+          "rect": {
+            "top": 395.078125,
+            "right": 1307,
+            "bottom": 439.078125,
+            "left": 57,
+            "width": 1250,
+            "height": 44
+          }
+        }
+      ],
+      "expectedDraft": {
+        "source": "mn",
+        "target": "zz"
+      },
+      "expectedCommittedInput": {
+        "target": "aba",
+        "source": "mn"
+      },
+      "inspected": true
+    },
+    {
+      "file": "chromium-1366-light-navigation-source.png",
+      "engine": "chromium",
+      "width": 1366,
+      "theme": "light",
+      "phase": "committed-code-source",
+      "scope": "viewport",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "scroll": {
+        "x": 0,
+        "y": 376
+      },
+      "targetRect": {
+        "top": 56.578125,
+        "right": 1307.984375,
+        "bottom": 549.984375,
+        "left": 818.796875,
+        "width": 489.1875,
+        "height": 493.40625
+      },
+      "railRect": {
+        "top": 0,
+        "right": 1366,
+        "bottom": 45,
+        "left": 0,
+        "width": 1366,
+        "height": 45
+      },
+      "inputRects": [],
+      "expectedSourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+      "inspected": true
+    },
+    {
+      "file": "firefox-320-dark-navigation-editor.png",
+      "engine": "firefox",
+      "width": 320,
+      "theme": "dark",
+      "phase": "editor-and-input-echo",
+      "scope": "viewport",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "scroll": {
+        "x": 0,
+        "y": 1401
+      },
+      "targetRect": {
+        "top": 61.100006103515625,
+        "right": 304,
+        "bottom": 147.10000610351562,
+        "left": 16,
+        "width": 288,
+        "height": 86
+      },
+      "railRect": {
+        "top": 0,
+        "right": 320,
+        "bottom": 49,
+        "left": 0,
+        "width": 320,
+        "height": 49
+      },
+      "inputRects": [
+        {
+          "id": ":r5:-source-input",
+          "value": "mn",
+          "rect": {
+            "top": 420.1000061035156,
+            "right": 285,
+            "bottom": 464.1000061035156,
+            "left": 33,
+            "width": 252,
+            "height": 44
+          }
+        },
+        {
+          "id": ":r5:-target-input",
+          "value": "zz",
+          "rect": {
+            "top": 601.2999877929688,
+            "right": 285,
+            "bottom": 645.2999877929688,
+            "left": 33,
+            "width": 252,
+            "height": 44
+          }
+        }
+      ],
+      "expectedDraft": {
+        "source": "mn",
+        "target": "zz"
+      },
+      "expectedCommittedInput": {
+        "target": "aba",
+        "source": "mn"
+      },
+      "inspected": true
+    },
+    {
+      "file": "firefox-320-dark-navigation-source.png",
+      "engine": "firefox",
+      "width": 320,
+      "theme": "dark",
+      "phase": "committed-code-source",
+      "scope": "viewport",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "scroll": {
+        "x": 0,
+        "y": 735
+      },
+      "targetRect": {
+        "top": 61.30000305175781,
+        "right": 286,
+        "bottom": 357.8999786376953,
+        "left": 34,
+        "width": 252,
+        "height": 296.5999755859375
+      },
+      "railRect": {
+        "top": 0,
+        "right": 320,
+        "bottom": 49,
+        "left": 0,
+        "width": 320,
+        "height": 49
+      },
+      "inputRects": [],
+      "expectedSourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+      "inspected": true
+    },
+    {
+      "file": "firefox-1366-light-navigation-editor.png",
+      "engine": "firefox",
+      "width": 1366,
+      "theme": "light",
+      "phase": "editor-and-input-echo",
+      "scope": "viewport",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "scroll": {
+        "x": 0,
+        "y": 907
+      },
+      "targetRect": {
+        "top": 88.89999389648438,
+        "right": 1334,
+        "bottom": 132.89999389648438,
+        "left": 32,
+        "width": 1302,
+        "height": 44
+      },
+      "railRect": {
+        "top": 0,
+        "right": 1366,
+        "bottom": 45,
+        "left": 0,
+        "width": 1366,
+        "height": 45
+      },
+      "inputRects": [
+        {
+          "id": ":r5:-source-input",
+          "value": "mn",
+          "rect": {
+            "top": 276.29998779296875,
+            "right": 1307,
+            "bottom": 320.29998779296875,
+            "left": 57,
+            "width": 1250,
+            "height": 44
+          }
+        },
+        {
+          "id": ":r5:-target-input",
+          "value": "zz",
+          "rect": {
+            "top": 395.1000061035156,
+            "right": 1307,
+            "bottom": 439.1000061035156,
+            "left": 57,
+            "width": 1250,
+            "height": 44
+          }
+        }
+      ],
+      "expectedDraft": {
+        "source": "mn",
+        "target": "zz"
+      },
+      "expectedCommittedInput": {
+        "target": "aba",
+        "source": "mn"
+      },
+      "inspected": true
+    },
+    {
+      "file": "firefox-1366-light-navigation-source.png",
+      "engine": "firefox",
+      "width": 1366,
+      "theme": "light",
+      "phase": "committed-code-source",
+      "scope": "viewport",
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "scroll": {
+        "x": 0,
+        "y": 376
+      },
+      "targetRect": {
+        "top": 56.600006103515625,
+        "right": 1308,
+        "bottom": 550,
+        "left": 818.7999877929688,
+        "width": 489.20001220703125,
+        "height": 493.3999938964844
+      },
+      "railRect": {
+        "top": 0,
+        "right": 1366,
+        "bottom": 45,
+        "left": 0,
+        "width": 1366,
+        "height": 45
+      },
+      "inputRects": [],
+      "expectedSourceHash": "08fd8bdea8c53d26d232e1b6d74dd3085dc8e93507a839c8f50092e38d2eca45",
+      "inspected": true
+    }
+  ],
+  "delayMechanism": "Only real upstream response bodies are delayed; exact actual responses are fulfilled unchanged. All executions paced1100ms globally within this script.",
+  "limits": "Four automated engine/viewport rows; not real-device, human-screen-reader, learner, performance or all-input acceptance."
+}

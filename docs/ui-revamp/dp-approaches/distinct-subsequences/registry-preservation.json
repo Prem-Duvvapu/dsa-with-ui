@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "baseline": "Merged #244; its captured before/after1,940 payloads were identical",
+  "beforeManifestSha256": "4c2a2a930626445c899dbdf079cd58e25d8dbed9eedecb6df188a46a582e60ac",
+  "afterManifestSha256": "4c6c0889e5d05a72d7d2dd2a122b4659b4a50fd85b51fe1cb0670542556a05de",
+  "cataloguedOwners": 431,
+  "beforeApproaches": 485,
+  "afterApproaches": 487,
+  "beforePayloads": 1940,
+  "afterPayloads": 1948,
+  "unrelatedPayloadsByteIdentical": 1936,
+  "intendedCanonicalPresentationChanges": [
+    {
+      "key": "distinct-subsequences__canonical__alternate__delta",
+      "responseChanges": [
+        "approachLabel",
+        "complexity"
+      ],
+      "summaryChanges": [
+        "complexity",
+        "label",
+        "summary",
+        "teaching"
+      ],
+      "canonicalStepsCodeInputAnchorsSpecExamplesAndAnnotatedSourceUnchanged": true
+    },
+    {
+      "key": "distinct-subsequences__canonical__alternate__full",
+      "responseChanges": [
+        "approachLabel",
+        "complexity"
+      ],
+      "summaryChanges": [
+        "complexity",
+        "label",
+        "summary",
+        "teaching"
+      ],
+      "canonicalStepsCodeInputAnchorsSpecExamplesAndAnnotatedSourceUnchanged": true
+    },
+    {
+      "key": "distinct-subsequences__canonical__default__delta",
+      "responseChanges": [
+        "approachLabel",
+        "complexity"
+      ],
+      "summaryChanges": [
+        "complexity",
+        "label",
+        "summary",
+        "teaching"
+      ],
+      "canonicalStepsCodeInputAnchorsSpecExamplesAndAnnotatedSourceUnchanged": true
+    },
+    {
+      "key": "distinct-subsequences__canonical__default__full",
+      "responseChanges": [
+        "approachLabel",
+        "complexity"
+      ],
+      "summaryChanges": [
+        "complexity",
+        "label",
+        "summary",
+        "teaching"
+      ],
+      "canonicalStepsCodeInputAnchorsSpecExamplesAndAnnotatedSourceUnchanged": true
+    }
+  ],
+  "newAlternativePayloads": [
+    "distinct-subsequences__memoization__alternate__delta",
+    "distinct-subsequences__memoization__alternate__full",
+    "distinct-subsequences__memoization__default__delta",
+    "distinct-subsequences__memoization__default__full",
+    "distinct-subsequences__recursion__alternate__delta",
+    "distinct-subsequences__recursion__alternate__full",
+    "distinct-subsequences__recursion__default__delta",
+    "distinct-subsequences__recursion__default__full"
+  ],
+  "scope": "Canonical runtime/source/spec/examples/anchors preserved; corrected metadata and new teaching/Tabulation label expected. Authored statement constraint is separate from this summaryView snapshot and tested at detail HTTP boundary."
+}

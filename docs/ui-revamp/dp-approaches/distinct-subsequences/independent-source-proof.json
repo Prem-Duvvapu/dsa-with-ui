@@ -1,0 +1,42 @@
+{
+  "generated": "2026-12-07T16:01:54.622491+00:00",
+  "oracle": "Direct enumeration of fixed-length source position combinations; selected repeated-a stress uses exact Python math.comb",
+  "reports": [
+    {
+      "form": "recursion",
+      "sourcePath": "backend/src/main/resources/solutions/dp-approaches/distinct-subsequences/recursion.java",
+      "sha256": "8589f3167277d5e9f10a03a1c7a93aae62539c0a3787062f241266d039e1b29c",
+      "context": "Exact complete public Solution resource, Java17, no project helper or class injection",
+      "combinationOracleCases": 1107,
+      "arithmeticStressCases": 0,
+      "includesEmptySourceAndTarget": true,
+      "publicReturnType": "long",
+      "result": "1107 exact source cases passed",
+      "scope": "Position-combination oracle; extra binomial stress is outside UI and official signed32 final-answer domain, not an input-limit or arbitrary1000-character certification."
+    },
+    {
+      "form": "memoization",
+      "sourcePath": "backend/src/main/resources/solutions/dp-approaches/distinct-subsequences/memoization.java",
+      "sha256": "4aff0148dbd94544ce490a337a062aa82e7bf97e7a586eae27846495ffa448ba",
+      "context": "Exact complete public Solution resource, Java17, no project helper or class injection",
+      "combinationOracleCases": 1143,
+      "arithmeticStressCases": 3,
+      "includesEmptySourceAndTarget": true,
+      "publicReturnType": "long",
+      "result": "1146 exact source cases passed",
+      "scope": "Position-combination oracle; extra binomial stress is outside UI and official signed32 final-answer domain, not an input-limit or arbitrary1000-character certification."
+    },
+    {
+      "form": "canonical",
+      "sourcePath": "backend/src/main/resources/solutions/dp/distinct-subsequences.java",
+      "sha256": "1b28c6bcb787956ed5f1feb01b7a7a3d496466b0a09e93de3a732a3233d51130",
+      "context": "Exact complete public Solution resource, Java17, no project helper or class injection",
+      "combinationOracleCases": 1143,
+      "arithmeticStressCases": 3,
+      "includesEmptySourceAndTarget": true,
+      "publicReturnType": "long",
+      "result": "1146 exact source cases passed",
+      "scope": "Position-combination oracle; extra binomial stress is outside UI and official signed32 final-answer domain, not an input-limit or arbitrary1000-character certification."
+    }
+  ]
+}

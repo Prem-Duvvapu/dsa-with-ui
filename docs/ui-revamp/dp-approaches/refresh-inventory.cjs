@@ -69,7 +69,7 @@ function requestedCandidateUiVerified(problemId) {
   });
 }
 function linearGridCandidateUiVerified(problemId, folder = 'linear-grid') {
-  const profile = ['circular-activity-obstacles','falling-triangle','subset-family','capacity-family','coin-family','lcs','lps','edit-distance'].includes(folder) ? require(`./${folder}-cases.cjs`) : null;
+  const profile = ['circular-activity-obstacles','falling-triangle','subset-family','capacity-family','coin-family','lcs','lps','edit-distance','distinct-subsequences'].includes(folder) ? require(`./${folder}-cases.cjs`) : null;
   const candidate = profile?.cases.find(c=>c.id===problemId);
   if (profile && !candidate) return false;
   const rootsFor = form => typeof candidate?.roots === 'function'
@@ -92,8 +92,8 @@ function linearGridCandidateUiVerified(problemId, folder = 'linear-grid') {
     ['firefox-maximum-zoom1', 'firefox', 1, ['320x568','1366x768']]
   ];
   const identity = JSON.stringify(comparison.servedBuild?.assets);
-  if(folder==='lcs'||folder==='lps'||folder==='edit-distance'){
-    const names=['input-recovery-results.json','sampler-api-results.json','api-results.json','navigation-results.json'];
+  if(folder==='lcs'||folder==='lps'||folder==='edit-distance'||folder==='distinct-subsequences'){
+    const names=['input-recovery-results.json','sampler-api-results.json','api-results.json','navigation-results.json',...(folder==='distinct-subsequences'?['boundary-results.json']:[])];
     const documents=names.map(name=>{
       const file=path.join(__dirname,folder,name);
       return fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):null;
@@ -101,8 +101,9 @@ function linearGridCandidateUiVerified(problemId, folder = 'linear-grid') {
     if(documents.some(document=>!document))return false;
     const validate=folder==='lcs'?require('./lcs-evidence-contract.cjs').validateLcsEvidenceManifest
       :folder==='lps'?require('./lps-evidence-contract.cjs').validateLpsEvidenceManifest
-        :require('./edit-distance-evidence-contract.cjs').validateEditDistanceEvidenceManifest;
-    if(!validate({recovery:documents[0],sampler:documents[1],transport:documents[2],navigation:documents[3],assets:comparison.servedBuild?.assets}))return false;
+        :folder==='edit-distance'?require('./edit-distance-evidence-contract.cjs').validateEditDistanceEvidenceManifest
+          :require('./distinct-subsequences-evidence-contract.cjs').validateDistinctSubsequencesEvidenceManifest;
+    if(!validate({recovery:documents[0],sampler:documents[1],transport:documents[2],navigation:documents[3],...(folder==='distinct-subsequences'?{boundaries:documents[4]}:{}),assets:comparison.servedBuild?.assets}))return false;
   }
   return expected.every(([name, engine, zoom, sizes]) => {
     const file = path.join(__dirname, folder, `${name}.json`);
@@ -128,7 +129,7 @@ function linearGridCandidateUiVerified(problemId, folder = 'linear-grid') {
 // These profiles declare stronger, mandatory proofs. An older generic manifest
 // must not short-circuit them; derive the owners from their authored profiles.
 function rolloutCandidateUiVerified(problemId) {
-  const required = ['lcs','lps','edit-distance'].find(folder =>
+  const required = ['lcs','lps','edit-distance','distinct-subsequences'].find(folder =>
     require(`./${folder}-cases.cjs`).cases.some(candidate => candidate.id === problemId));
   if (required) return linearGridCandidateUiVerified(problemId, required);
   return candidateUiVerified(problemId) || requestedCandidateUiVerified(problemId)
