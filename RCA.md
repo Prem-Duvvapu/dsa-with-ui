@@ -2526,3 +2526,20 @@ All109 focused routing cases,1,080 frontend tests,313 Node evidence tests,8,439 
 cases/500 unchanged skips,432 unchanged golden checks, launcher and build pass. Browser
 verification and publication are tracked in docs/ui-revamp/evidence/router-upgrade/VERIFICATION.md;
 preliminary harness failures cannot be promoted to complete runtime proof.
+
+### RCA-076 follow-up — 2026-12-16 supported frontend tooling and Node LTS
+
+After Router#248, six development npm findings remain. Upgrade Vite7.3.8,
+Vitest5.1.2 and semver6.3.2 with supported Node24 LTS. Project engines/.nvmrc,
+CI, Docker and README agree on24.x. Actual candidate and installed full/production
+audits both return0; production declarations and resolved React18/Router7 are unchanged.
+Old tinypool/vite-node/execa dependencies are removed rather than hidden by overrides.
+
+The newer runner exposes a synchronous history test exceeding its unchanged5s deadline:
+1,079/1,080 full cases pass, and the unchanged isolated near-limit test also times out.
+Cache its stable Next-page control, keep all99 clicks and4999/49-entry/seek4998 assertions,
+and add attachment/enabled/final-disabled guards. All seven targeted history tests and
+then1,080 full tests pass. No worker/timeout/isolation/mock-default relaxation or app
+performance change is claimed. Backend8,439/500 skips,432 unchanged goldens,313 Node
+checks, build and launcher pass. Browser/publication evidence and interrupted process
+receipts are tracked in docs/ui-revamp/evidence/frontend-toolchain/VERIFICATION.md.
