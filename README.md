@@ -119,6 +119,9 @@ Open **http://localhost:5174**.
 
 ### Locally
 
+Frontend tooling requires **Node.js 24 LTS** (see `.nvmrc`). CI and the Docker build use
+Node 24; run `nvm use` when using nvm before installing frontend dependencies.
+
 ```bash
 ./start.sh                            # installs frontend deps if needed; Ctrl+C stops both
                                      # Linux/WSL use setsid; macOS falls back to perl setpgrp,

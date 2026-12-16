@@ -29,7 +29,13 @@ describe('StepHistory (P6a)', () => {
   it('reaches the final step of a near-limit run and seeks to it', () => {
     const onSeek = vi.fn();
     render(<StepHistory steps={run(4999)} current={0} onSeek={onSeek} />);
-    for (let i = 0; i < 99; i++) fireEvent.click(screen.getByRole('button', { name: 'Next page' }));
+    const nextPage = screen.getByRole('button', { name: 'Next page' });
+    for (let i = 0; i < 99; i++) {
+      expect(nextPage).toBeInTheDocument();
+      expect(nextPage).toBeEnabled();
+      fireEvent.click(nextPage);
+    }
+    expect(nextPage).toBeDisabled();
     const last = entries().at(-1);
     expect(last).toHaveTextContent('Step 4999narration 4999');
     expect(entries()).toHaveLength(49);

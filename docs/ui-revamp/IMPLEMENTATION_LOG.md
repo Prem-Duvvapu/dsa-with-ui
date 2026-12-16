@@ -3893,3 +3893,48 @@ lockfiles; the older five-entry expectation fails before the fresh baseline comp
 reconciles8→6. Production2→0 remains the package's objective. Next development dependency
 and backend security repairs remain open. Final six-gate review and exact-head push/PR
 CI govern publishing; mainCI is checked after squash merge. Full project remains open.
+
+### Frontend toolchain security package — 2026-12-16
+
+Router#248 merged7f9b7bd after push/PR CI49683292552/49683340045; post-main
+CI49683608019 passes. The active completion goal continues with the remaining six
+development dependency findings and EOL Node20 runtime. Fresh primary release policies
+support Node24LTS, Vite7.3 and Vitest5.1; selected24.24.0/7.3.8/5.1.2 with semver6.3.2.
+The local official Node archive matches its SHA256 manifest; global Node is untouched.
+Project24.x, .nvmrc, CI, Docker and README align. Candidate/installed full and production
+npm audits return0, npm ci/ls0; production package objects stay exact.
+
+The first full suite fails only the synchronous4,999-step history test's unchanged5s
+budget; an unchanged isolated run reproduces it. Reusing the stable Next button avoids
+99 repeated document-wide role scans while keeping99 clicks and all original final
+assertions; attachment/enabled/final-disabled checks are added. Targeted7/7 then full
+1,080/94 pass with default runner settings. No app-performance claim or assertion,
+timeout, worker, isolation or clearMocks relaxation. Failed receipts remain external.
+The accepted sequential run also passes69 focused,313 Node,8,439 backend cases/500 skips,
+432 unchanged goldens, build and launcher, source hashes unchanged. All1,118 JAR entries
+match the tested target; browser runs use the same frozen Jar without Maven/rebuilds.
+
+Both original browser journeys pass individually, but their wrapper later receives
+SIG15 between phases. PIDs are authoritatively absent, ports free and all1,743 frozen files
+verified before continuing only missing suites. The first resume also receivesSIG15
+mid-navigation; incomplete rows are not a completed suite. A detached supervisor isolates
+the remaining-only runner, records actual child exit, and preserves previous receipts.
+Cause of termination is unknown; no test settings or app artifacts change. Exact final
+browser counts, visual inspection, served identity and publication are recorded in
+evidence/frontend-toolchain/VERIFICATION.md once terminal. Broader project remains open.
+
+### Frontend tooling runtime complete — 2026-12-16
+
+Accepted phase exits are0 for2development +2preview +4navigation +8recovery rows;
+35+32+64+40=171 admitted attempts,37+32+64+40=173 browser request events. Two extra
+Firefox canceled GETs have no observed response; one preview unknown-id browser outcome
+is unspecified despite upstream404/fulfillment. Raw counts/initial storage/analytics
+observations remain disclosed. Eight current PNGs directly viewed; served assets exact.
+
+Both SIG15 interruptions are preserved with unknown cause and their incomplete phases
+excluded. Actual absent processes/free ports and frozen hashes are checked before retries.
+Detached supervisor records remaining runner0, source/JAR unchanged and owned cleanup.
+All1,743 frozen identities match at close. Subsequent changes only add CI frontend image
+build and a .dockerignore excluding host modules/dist, because local Docker lacks WSL
+integration. Actual container build must pass in CI; no local Docker/Compose claim.
+Final review, exact-head push/PR and post-mainCI remain publication gates. Full goal open.

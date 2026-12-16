@@ -1,0 +1,96 @@
+{
+  "base": "7f9b7bd1d0133e04ee2bd6881cf8e93c5162e7f8",
+  "node": "24.24.0",
+  "vite": "7.3.8",
+  "vitest": "5.1.2",
+  "semver": "6.3.2",
+  "baselineAudit": {
+    "full": 6,
+    "production": 0
+  },
+  "installedAndPublicationAudit": {
+    "full": 0,
+    "production": 0
+  },
+  "tests": {
+    "focused": 69,
+    "focusedFiles": 6,
+    "frontend": 1080,
+    "frontendFiles": 94,
+    "nodeEvidence": 313,
+    "backend": 8439,
+    "backendSkipped": 500,
+    "golden": 432
+  },
+  "runtime": {
+    "phases": [
+      {
+        "name": "dev-journey",
+        "rows": 2,
+        "admitted": 35,
+        "wireRequests": 37,
+        "requestCounts": {
+          "admitted": 35,
+          "upstreamComplete": 35,
+          "browserCompleted": 30,
+          "browserFailed": 5,
+          "fulfilled": 35
+        },
+        "passed": true
+      },
+      {
+        "name": "preview-journey",
+        "rows": 2,
+        "admitted": 32,
+        "wireRequests": 32,
+        "requestCounts": {
+          "admitted": 32,
+          "upstreamComplete": 32,
+          "browserCompleted": 29,
+          "browserFailed": 2,
+          "fulfilled": 32
+        },
+        "passed": true
+      },
+      {
+        "name": "preview-navigation-attempt2",
+        "rows": 4,
+        "admitted": 64,
+        "wireRequests": 64,
+        "requestCounts": null,
+        "passed": true
+      },
+      {
+        "name": "preview-recovery",
+        "rows": 8,
+        "admitted": 40,
+        "wireRequests": 40,
+        "requestCounts": null,
+        "passed": true
+      }
+    ],
+    "rows": 16,
+    "admitted": 171,
+    "wireRequests": 173,
+    "unchangedFrozenFiles": 1743,
+    "remainingSupervisorExit": 0,
+    "originalWrapperInterrupted": true,
+    "firstResumeInterrupted": true,
+    "servicesStopped": true
+  },
+  "previewAssets": {
+    "/assets/index-CqznRGXC.js": {
+      "sha256": "17d927806f2abcd38d4077079a11afd6e887dd75656cfbaa4471a7fdddd648db",
+      "bytes": 401169
+    },
+    "/assets/index-D7wjyL7c.css": {
+      "sha256": "87b1d184e5ee673399e10a1db271129c28e7355ba88da7ff3d224744cc46dbba",
+      "bytes": 98865
+    }
+  },
+  "directlyViewedPngs": 8,
+  "sourceNote": "All1743 original frozen files matched at runtime-close. Only subsequent CI Docker-build step changes an old hash; new .dockerignore excludes host dependencies. App/test/dependency/assets/backend bytes unchanged after proof.",
+  "browserOutcomeLimits": "Preview observer records29 completed+2 failed+1 unspecified for32 admitted; unspecified is unknown-idGET with upstream404/fulfilled. Dev observer35 admitted,37 wire events includes2additionalFirefoxcanceledGETs with no observed response. Raw init storage errors/local analytics404 diagnostics disclosed.",
+  "localDocker": "Unavailable in WSL; actual frontend image-build required in CI before merge. No local Docker/Compose runtime certification.",
+  "publication": "Independent review and exact-commit push/PR/mainCI required. Full goal remains open."
+}
