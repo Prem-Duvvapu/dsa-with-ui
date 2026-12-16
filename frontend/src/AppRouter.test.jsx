@@ -20,11 +20,10 @@ vi.mock('./components/Dashboard.jsx', () => ({
 }));
 
 describe('AppRouter', () => {
-  const routerFuture = { v7_startTransition: true, v7_relativeSplatPath: true };
 
   it('renders problem view when navigating to /problem/:id', () => {
     render(
-      <MemoryRouter initialEntries={['/problem/kadane-algo']} future={routerFuture}>
+      <MemoryRouter initialEntries={['/problem/kadane-algo']}>
         <AppRouter />
       </MemoryRouter>
     );
@@ -35,7 +34,7 @@ describe('AppRouter', () => {
 
   it('renders the dashboard at the root path /', () => {
     render(
-      <MemoryRouter initialEntries={['/']} future={routerFuture}>
+      <MemoryRouter initialEntries={['/']}>
         <AppRouter />
       </MemoryRouter>
     );
@@ -45,7 +44,7 @@ describe('AppRouter', () => {
 
   it('redirects unmatched wildcard route * to / (the dashboard)', () => {
     render(
-      <MemoryRouter initialEntries={['/some/unknown/deep/path']} future={routerFuture}>
+      <MemoryRouter initialEntries={['/some/unknown/deep/path']}>
         <AppRouter />
       </MemoryRouter>
     );

@@ -14,7 +14,7 @@ const CATALOG_TITLES = CATALOG.map(p => p.title);
 
 async function renderDashboard() {
   const result = render(
-    <MemoryRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <MemoryRouter>
       <Dashboard />
     </MemoryRouter>
   );

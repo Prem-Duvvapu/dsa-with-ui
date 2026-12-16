@@ -40,7 +40,7 @@ beforeEach(() => {
 afterEach(() => { vi.unstubAllGlobals(); vi.restoreAllMocks(); });
 function mount(path = '/problem/frog-jump') {
   function Probe() { location = useLocation(); return null; }
-  render(<MemoryRouter initialEntries={[path]} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+  render(<MemoryRouter initialEntries={[path]}>
     <AppRouter /><Probe />
   </MemoryRouter>);
 }

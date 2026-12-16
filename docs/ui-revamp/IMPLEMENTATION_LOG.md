@@ -3849,3 +3849,47 @@ is claimed for this logic-only package. External raw receipts are in
 /home/prem/validation/dsa-router-security-dec07/url-final-router6-* and merge-*.
 Exact-head push/PR and post-merge CI remain publication gates. Full completion is open;
 no next implementation package starts in this publication-only turn.
+
+### Supported Router package resumed — 2026-12-15
+
+#247 merged84d1c83, exact-head push/PR CI47886860037/47886896622 and post-main
+CI47887262085 passed. The owner resumes the active completion goal and requests merging
+current work. Fresh baseline remains production npm audit2 and full7; versioned primary
+metadata still selects Router7.18.7 (Node>=20, React>=18). The isolated graph changes only
+core/DOM versions, removes @remix-run/router, adds cookie1.1.1/set-cookie-parser2.7.3,
+and reclassifies optional type-peer flags. All four#246 fixes remain exact; npm ci and
+installed npm ls succeed. Installed production audit0, full5 (2moderate/1high/2critical)
+leave the Vite/Vitest toolchain repair explicitly pending.
+
+Only18 production/test wrapper files lose obsolete future props/shared constant; all
+assertions/settings remain. React18, declarative routes/imports, default transitions and
+#247's hook implementation are preserved. Actual109 focused tests, full1,080/94files,
+313 Node tests,8,439 backend cases/500 unchanged skips,432 unchanged golden checks,
+launcher cleanup and build pass. Full source hashes remain unchanged across the run.
+The unchanged7ae5cc0a... JAR's1,118 runtime entries match tested target/classes. New JS
+index-Ddci10QW.js414.19kB/132.65kB gzip adds18.19kB/6.40kB; CSS is unchanged.
+
+Browser proof is recorded separately against a frozen source/JAR/build. Earlier external
+harness attempts are preserved, not overwritten or promoted. No application edits follow
+the passing automated run. See evidence/router-upgrade/VERIFICATION.md for exact attempt
+limits, accepted runtime results once complete, and publication gates. The DP inventory
+is unchanged; whole-project completion and broader release acceptance remain open.
+
+### Router runtime gates completed; publication refresh — 2026-12-16
+
+All four accepted browser phases exit0:2development +2preview rows,4navigation rows
+across12contexts,8recovery rows. Actual admitted counts35+32+64+40=171; raw browser
+execute events36+32+64+40=172 include one extra canceled Firefox unknown-id GET with
+no response observed. Do not count that wire-only event as an admitted execution.
+Sixteen PNGs are directly viewed (12new +4selected navigation); screenshot crops and
+local source scrolling are recorded explicitly. All1,743 frozen files, tested JAR and
+served assets remain exact; only verified owned service groups stop and ports are free.
+Expected unknown404/rejected400/local-preview analytics logs and two external theme-init
+storage errors per new journey remain disclosed; no console/whole-journal-error-free claim.
+
+Publication refresh still reports production audit0. Its full audit now reports6;
+the same-day original lock reports8. Newly reported semver affects both unchanged
+lockfiles; the older five-entry expectation fails before the fresh baseline comparison
+reconciles8→6. Production2→0 remains the package's objective. Next development dependency
+and backend security repairs remain open. Final six-gate review and exact-head push/PR
+CI govern publishing; mainCI is checked after squash merge. Full project remains open.

@@ -1,0 +1,128 @@
+{
+  "base": "84d1c831d074328181f2c8a037a21bf55e415f6d",
+  "selectedRouterVersion": "7.18.7",
+  "auditAsOf": "2026-12-16",
+  "productionAuditBefore": 2,
+  "productionAuditAfter": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "fullAuditBefore": {
+    "info": 0,
+    "low": 0,
+    "moderate": 4,
+    "high": 2,
+    "critical": 2,
+    "total": 8
+  },
+  "fullAuditAfter": {
+    "info": 0,
+    "low": 0,
+    "moderate": 3,
+    "high": 1,
+    "critical": 2,
+    "total": 6
+  },
+  "remainingDependencyEntries": [
+    "esbuild",
+    "semver",
+    "tinypool",
+    "vite",
+    "vite-node",
+    "vitest"
+  ],
+  "tests": {
+    "focusedRouting": 109,
+    "focusedFiles": 10,
+    "frontendPassed": 1080,
+    "frontendFiles": 94,
+    "nodeEvidencePassed": 313,
+    "backendCases": 8439,
+    "backendSuites": 85,
+    "backendFailures": 0,
+    "backendErrors": 0,
+    "backendSkipped": 500,
+    "goldenChecks": 432
+  },
+  "browserPhases": [
+    {
+      "name": "dev-journey",
+      "rows": 2,
+      "passed": true,
+      "admittedExecuteRequests": 35,
+      "browserExecuteRequestEvents": 36,
+      "requestCounts": {
+        "admitted": 35,
+        "upstreamComplete": 35,
+        "browserCompleted": 30,
+        "browserFailed": 5,
+        "fulfilled": 35
+      },
+      "receiptSha256": "d7ba375238f56991e534bcfc02cb05e5052a095948f2ccda0362861ec908e70c"
+    },
+    {
+      "name": "preview-journey",
+      "rows": 2,
+      "passed": true,
+      "admittedExecuteRequests": 32,
+      "browserExecuteRequestEvents": 32,
+      "requestCounts": {
+        "admitted": 32,
+        "upstreamComplete": 32,
+        "browserCompleted": 30,
+        "browserFailed": 2,
+        "fulfilled": 32
+      },
+      "receiptSha256": "3c45420ab38dab9572eb4dc53eb2c1df0c9b0b7545b11e91071db6215ed49e79"
+    },
+    {
+      "name": "preview-navigation",
+      "rows": 4,
+      "passed": true,
+      "admittedExecuteRequests": 64,
+      "browserExecuteRequestEvents": 64,
+      "requestCounts": null,
+      "receiptSha256": "de0e25d4d775fe29c55dceb5ef2b8e215a40676ec4ac16b9630218dab345a32e"
+    },
+    {
+      "name": "preview-recovery",
+      "rows": 8,
+      "passed": true,
+      "admittedExecuteRequests": 40,
+      "browserExecuteRequestEvents": 40,
+      "requestCounts": null,
+      "receiptSha256": "0bc5c231ea72c9edbb9f6bcb3c09f2dbbf6012ffa61fe2d14b195d36991a5eac"
+    }
+  ],
+  "browserRows": 16,
+  "admittedExecuteAttempts": 171,
+  "browserExecuteRequestEvents": 172,
+  "wireOnlyExtraRequest": {
+    "phase": "dev-journey",
+    "requestId": 59,
+    "method": "GET",
+    "path": "/api/problems/does-not-exist/execute",
+    "failure": "NS_BINDING_ABORTED",
+    "responseObserved": false
+  },
+  "directlyInspectedPngs": 16,
+  "frozenFileCount": 1743,
+  "sourceAndJarUnchanged": true,
+  "ownedServicesStopped": true,
+  "previewAssets": {
+    "/assets/index-DL2roZqZ.css": {
+      "sha256": "eb4f6bec44a27d20c1b4344ebae01871fcd0d3575962dc49cc3d2ee9324b1fe7",
+      "bytes": 99092
+    },
+    "/assets/index-Ddci10QW.js": {
+      "sha256": "9cedd47254f5dcd880e886ce547730cfcca424eb6ff5ce929d9bb470ef96618f",
+      "bytes": 414364
+    }
+  },
+  "rawHarnessInitializationStorageErrorsPerJourney": 2,
+  "limits": "Local automated desktop-browser evidence only. Raw journal includes initial storage errors and expected404/analytics diagnostics. No whole-project/public-deployment/human/accessibility/performance certification."
+}

@@ -23,7 +23,7 @@ function Harness() {
 }
 
 const mount = (path = '/') => render(
-  <MemoryRouter initialEntries={[path]} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+  <MemoryRouter initialEntries={[path]}>
     <Routes><Route path="/" element={<Harness />} /></Routes>
   </MemoryRouter>
 );
@@ -128,7 +128,7 @@ function concurrentHarness() {
   render(
     <MemoryRouter initialEntries={[{
       pathname: '/library', search: '?q=base&keep=committed', state: { owner: 'committed' },
-    }]} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    }]}>
       <Suspense fallback={<p>Suspended destination</p>}><Editor /></Suspense>
     </MemoryRouter>
   );
