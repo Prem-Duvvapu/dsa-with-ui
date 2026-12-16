@@ -13,7 +13,7 @@ const catalog = Array.from({ length: 63 }, (_, index) => ({ id: `problem-${index
 function Destination() { const { problems } = useCatalog(); return <p>Selected from {problems.length}</p>; }
 function Location() { const location = useLocation(); return <output data-testid="location">{location.pathname}{location.search}</output>; }
 function mount(path = '/') {
-  return render(<MemoryRouter initialEntries={[path]} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}><CatalogProvider><Routes><Route path="/" element={<AlgorithmLibrary />} /><Route path="/problem/:id" element={<Destination />} /></Routes><Location /></CatalogProvider></MemoryRouter>);
+  return render(<MemoryRouter initialEntries={[path]}><CatalogProvider><Routes><Route path="/" element={<AlgorithmLibrary />} /><Route path="/problem/:id" element={<Destination />} /></Routes><Location /></CatalogProvider></MemoryRouter>);
 }
 beforeEach(() => { localStorage.clear(); sessionStorage.clear(); vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => catalog })); });
 afterEach(() => vi.unstubAllGlobals());

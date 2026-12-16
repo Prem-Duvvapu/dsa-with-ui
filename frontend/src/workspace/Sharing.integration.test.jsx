@@ -41,7 +41,7 @@ async function ready(initialView = 'playground') {
   window.history.replaceState(null, '', `/problem/frog-jump?${new URLSearchParams({
     approach: 'memoization', input: encodeInput(fixture.runs.memoization.resolvedInput), step: '3', view: initialView
   })}`);
-  view = render(<BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}><AppRouter /></BrowserRouter>);
+  view = render(<BrowserRouter><AppRouter /></BrowserRouter>);
   await waitFor(() => expect(screen.getByRole('slider', { name: 'Seek to step' })).toHaveValue('2'));
 }
 

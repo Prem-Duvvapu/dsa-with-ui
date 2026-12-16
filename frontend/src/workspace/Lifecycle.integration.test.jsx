@@ -22,7 +22,7 @@ function Probe() {
 
 function renderApp(path) {
   return render(
-    <MemoryRouter initialEntries={[path]} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <MemoryRouter initialEntries={[path]}>
       <Routes>
         <Route path="/problem/:id" element={<ProblemWorkspace />} />
         <Route path="/" element={<p>Library home</p>} />

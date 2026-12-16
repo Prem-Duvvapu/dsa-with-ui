@@ -21,7 +21,7 @@ function Probe() {
   return null;
 }
 const renderAt = (path) => render(
-  <MemoryRouter initialEntries={[path]} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+  <MemoryRouter initialEntries={[path]}>
     <Routes><Route path="/problem/:id" element={<ProblemWorkspace />} /></Routes>
     <Probe />
   </MemoryRouter>

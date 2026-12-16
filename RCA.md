@@ -2507,3 +2507,22 @@ in `docs/ui-revamp/dp-approaches/distinct-subsequences/VERIFICATION.md`.
   supported backend BOM and broader release assessment remain open. Do not describe a
   green scoped predicate or behavior suite as a clean full dependency graph.
   `docs/ui-revamp/evidence/transitive-lock/VERIFICATION.md` records evidence/exclusions.
+
+### RCA-076 follow-up — 2026-12-15 production Router support and advisories
+
+The four-transitive repair did not fix Router's two production audit entries. Upstream
+security policy no longer supports6.x; the fresh versioned metadata supports7.18.7 on
+Node>=20/React>=18. This package upgrades the existing DOM dependency and its exact core,
+retains React18/declarative routes/imports and the#247 commit-only URL ownership repair,
+and removes obsolete future props from18 production/test wrapper files. Default
+transition behavior stays enabled; assertions, timeouts and worker settings are unchanged.
+
+The actual locked production audit changes from2 affected entries/exit1 to0/exit0;
+the same-day publication audit remains nonzero at6 development entries, including
+newly reported existing semver; the Dec15 snapshot had5. Those repairs remain separate.
+No reachable exploit, backend security repair or whole-project clearance is inferred.
+The candidate graph and installed graph match, including preserved#246 transitive fixes.
+All109 focused routing cases,1,080 frontend tests,313 Node evidence tests,8,439 backend
+cases/500 unchanged skips,432 unchanged golden checks, launcher and build pass. Browser
+verification and publication are tracked in docs/ui-revamp/evidence/router-upgrade/VERIFICATION.md;
+preliminary harness failures cannot be promoted to complete runtime proof.

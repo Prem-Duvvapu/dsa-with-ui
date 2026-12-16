@@ -67,7 +67,7 @@ function mount(path = `/problem/${problemId}`, { summaryOnly = false, strict = f
   const catalogEntry = summaryOnly ? { id: problemId, title: metadata.title,
     dsType: metadata.dsType, traced: true, inputSpec: metadata.inputSpec } : metadata;
   const wrapper = ({ children }) => {
-    const content = <MemoryRouter initialEntries={[path]} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    const content = <MemoryRouter initialEntries={[path]}>
       <Routes><Route path="/problem/:id" element={<>{children}<Probe /></>} /></Routes>
     </MemoryRouter>;
     return strict ? <StrictMode>{content}</StrictMode> : content;

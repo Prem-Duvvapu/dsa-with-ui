@@ -62,7 +62,7 @@ afterEach(() => { vi.unstubAllGlobals(); vi.restoreAllMocks(); });
 function mount(path = '/problem/climbing-stairs', strict = false) {
   function Probe() { location = useLocation(); navigate = useNavigate(); return null; }
   const wrapper = ({ children }) => {
-    const content = <MemoryRouter initialEntries={[path]} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    const content = <MemoryRouter initialEntries={[path]}>
       <Routes><Route path="/problem/:id" element={<>{children}<Probe /></>} /></Routes>
     </MemoryRouter>;
     return strict ? <StrictMode>{content}</StrictMode> : content;

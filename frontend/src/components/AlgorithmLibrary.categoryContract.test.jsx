@@ -16,7 +16,7 @@ const catalog = contract.map(({ category }, index) => ({
 beforeEach(() => vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => catalog })));
 afterEach(() => vi.unstubAllGlobals());
 function mount() {
-  render(<MemoryRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+  render(<MemoryRouter>
     <CatalogProvider><AlgorithmLibrary /></CatalogProvider>
   </MemoryRouter>);
 }
