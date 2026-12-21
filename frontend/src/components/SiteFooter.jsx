@@ -11,6 +11,12 @@ export default function SiteFooter({ children }) {
     <footer className={styles.siteFooter}>
       <div className={styles.siteFooterInner}>
         {children && <p className={styles.siteFooterNote}>{children}</p>}
+        <p>
+          <a className={styles.siteFooterLink} href="https://github.com/Prem-Duvvapu/dsa-with-ui/issues"
+            target="_blank" rel="noreferrer" aria-label="Report an issue (opens in a new tab)">
+            Report an issue
+          </a>
+        </p>
         <p>developed by Prem Duvvapu</p>
       </div>
     </footer>

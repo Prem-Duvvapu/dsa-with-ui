@@ -24,6 +24,53 @@
 
 .scroller { overflow-x: auto; }
 
+.comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  align-content: center;
+  align-items: start;
+  gap: var(--space-md);
+}
+
+.comparisonPanel {
+  min-inline-size: 0;
+  overflow-x: auto;
+  padding: 4px;
+}
+
+.comparisonPanel:focus-visible {
+  outline: 2px solid var(--probe);
+  outline-offset: -2px;
+}
+
+.comparisonTable {
+  border-spacing: 3px;
+  color: var(--bench-ink);
+  font: 700 var(--text-sm, 0.8rem) var(--font-code);
+}
+
+.comparisonTable caption {
+  color: var(--bench-ink);
+  font-weight: 700;
+  margin-block-end: var(--space-xs);
+  text-align: start;
+  white-space: nowrap;
+}
+
+.comparisonTable td {
+  min-inline-size: 1.75rem;
+  block-size: 1.75rem;
+  text-align: center;
+  border: 1px solid var(--bench-rule);
+  border-radius: 4px;
+  background: var(--bench-fill);
+}
+
+.comparisonTable .sourceCell {
+  border-color: var(--probe);
+  background: color-mix(in srgb, var(--probe) 15%, transparent);
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(var(--grid-columns), minmax(var(--grid-cell, 36px), 1fr));

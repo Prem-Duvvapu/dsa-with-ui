@@ -54,3 +54,21 @@ describe('GridCompanion', () => {
     expect(screen.getAllByText('1')).toHaveLength(2); expect(screen.queryByText('9')).not.toBeInTheDocument();
   });
 });
+
+describe('Nearest-one distance grids', () => {
+  it.each(['nearest-cell-1', 'distance-nearest-1'])('renders both matrices for %s even at 9 by 9', (id) => {
+    const grid = Array.from({ length: 9 }, () => Array(9).fill(0));
+    grid[0][0] = 1;
+    const gridState = grid.map((row, r) => row.map((_, c) => r + c));
+    render(<GridCanvas problem={{ id }} resolvedInput={{ grid }} step={{ gridState }} />);
+    expect(screen.getByRole('table', { name: 'Input grid' })).toBeInTheDocument();
+    expect(screen.getByRole('table', { name: 'Distance grid' })).toBeInTheDocument();
+    expect(screen.getAllByRole('cell')).toHaveLength(162);
+  });
+
+  it('does not infer an input grid from the distances or the default for an offline trace', () => {
+    render(<GridCanvas problem={{ id: 'nearest-cell-1', defaultGrid: [[1]] }} step={{ gridState: [[0]] }} />);
+    expect(screen.queryByRole('table', { name: 'Input grid' })).not.toBeInTheDocument();
+    expect(screen.getByText('0')).toBeInTheDocument();
+  });
+});

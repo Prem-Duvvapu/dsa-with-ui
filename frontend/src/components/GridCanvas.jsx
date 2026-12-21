@@ -3,6 +3,8 @@ import React from 'react';
 import { Crown } from 'lucide-react';
 import { lastPayload } from '../trace/lastPayload';
 
+const NEAREST_ONE_IDS = new Set(['nearest-cell-1', 'distance-nearest-1']);
+
 /**
  * 2D grid / matrix visualizer.
  *
@@ -19,15 +21,16 @@ import { lastPayload } from '../trace/lastPayload';
  * itself was invisible: `Stack`/`Queue` heroes had no companion that read
  * `gridState` at all. See `canvas/companions.js`'s `runHasGrid` check.
  */
-export default function GridCanvas({ problem, currentStep, step, variant = 'hero', title = 'Grid', steps, currentStepIndex }) {
+export default function GridCanvas({ problem, currentStep, step, variant = 'hero', title = 'Grid', steps, currentStepIndex, resolvedInput }) {
   const activeStep = currentStep || step;
   // Absence is not "show the default". Tracers restate a structure only on the steps
   // that change it, so falling through to the catalogue default drew the CATALOGUE's
   // data over the caller's own input. Measured app-wide: 1506 steps across 142 of 232
   // problems. The default is honest only before any step has emitted anything.
-  const gridState = lastPayload(steps, currentStepIndex, 'gridState', activeStep)
-    || problem?.defaultGrid;
+  const stepGrid = lastPayload(steps, currentStepIndex, 'gridState', activeStep);
+  const gridState = stepGrid || problem?.defaultGrid;
   const isCompanion = variant === 'companion';
+  const isNearestOne = !isCompanion && NEAREST_ONE_IDS.has(problem?.id);
 
   if (!gridState || !gridState.length) {
     if (isCompanion) {
@@ -45,7 +48,20 @@ export default function GridCanvas({ problem, currentStep, step, variant = 'hero
     );
   }
 
-  const isSudoku = gridState.length === 9 && gridState[0]?.length === 9;
+  // Both aliases emit distances on the trace and accept a separate input grid.
+  // Read the original from the accepted run, never from the editable draft or a guess
+  // made from the distances. Offline samples may have no known input at all.
+  const inputGrid = resolvedInput?.grid;
+  if (isNearestOne && stepGrid?.length && Array.isArray(inputGrid) && inputGrid[0]?.length) {
+    return (
+      <div className={`${styles.wrap} ${styles.comparison}`}>
+        <DistanceGrid title="Input grid" values={inputGrid} showSources />
+        <DistanceGrid title="Distance grid" values={stepGrid} />
+      </div>
+    );
+  }
+
+  const isSudoku = !isNearestOne && gridState.length === 9 && gridState[0]?.length === 9;
   const isChessboard = gridState.length === 4 && gridState[0]?.length === 4
     && (problem?.id === 'n-queens' || problem?.title?.toLowerCase().includes('queen'));
   const cellSize = isCompanion ? 22 : null;
@@ -96,6 +112,25 @@ export default function GridCanvas({ problem, currentStep, step, variant = 'hero
  */
 export function GridCompanion(props) {
   return <GridCanvas {...props} variant="companion" title={props.title || 'Grid'} />;
+}
+
+function DistanceGrid({ title, values, showSources = false }) {
+  return (
+    <div className={styles.comparisonPanel} role="region" aria-label={`Scroll ${title.toLowerCase()}`} tabIndex={0}>
+      <table className={styles.comparisonTable}>
+        <caption>{title}</caption>
+        <tbody>
+          {values.map((row, r) => (
+            <tr key={r}>
+              {row.map((value, c) => (
+                <td key={c} className={showSources && value === 1 ? styles.sourceCell : undefined}>{value}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
 }
 
 function renderQueenCell(rIdx, cIdx, val) {

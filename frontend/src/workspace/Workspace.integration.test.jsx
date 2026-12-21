@@ -885,3 +885,61 @@ describe('Workspace comparison panel', () => {
     expect(screen.getByRole('dialog', { name: /command palette/i })).toBeInTheDocument();
   });
 });
+
+describe('Nearest-one distance workspace', () => {
+  const inputGrid = [[0, 1], [0, 0]];
+  const problemId = 'distance-nearest-1';
+  const nearestOne = {
+    ...problem(problemId, 'Distance of Nearest Cell Having 1', 'Graphs', 'Matrix'),
+    inputSpec: { fields: [
+      { name: 'grid', label: 'Grid', type: 'INT_GRID', defaultValue: inputGrid,
+        constraints: { maxRows: 10, maxCols: 10, values: [0, 1] } }
+    ] }
+  };
+
+  function cellsFor(label) {
+    return within(screen.getByRole('table', { name: label })).getAllByRole('cell')
+      .map(cell => cell.textContent);
+  }
+
+  beforeEach(() => {
+    vi.stubGlobal('fetch', vi.fn((url, options) => {
+      if (url === '/api/problems') return Promise.resolve(ok([nearestOne]));
+      if (url === '/api/problems/distance-nearest-1') return Promise.resolve(ok(nearestOne));
+      if (url === '/api/problems/distance-nearest-1/execute') {
+        const grid = options?.method === 'POST' ? JSON.parse(options.body).grid : inputGrid;
+        const distances = grid[0][0] === 1 ? [[0, 0], [1, 1]] : [[1, 0], [2, 1]];
+        return Promise.resolve(ok({
+          encoding: 'delta', truncated: false, resolvedInput: { grid },
+          steps: [{ stepNumber: 1, activeLine: 1, keyframe: true, dsType: 'Matrix',
+            variables: {}, description: 'Return the distances.', gridState: distances }]
+        }));
+      }
+      return Promise.resolve(notFound());
+    }));
+  });
+
+  it('shows the original input beside distances and changes both only on the next accepted run', async () => {
+    renderApp('/problem/distance-nearest-1');
+    await screen.findByRole('table', { name: 'Input grid' });
+    expect(cellsFor('Input grid')).toEqual(['0', '1', '0', '0']);
+    expect(cellsFor('Distance grid')).toEqual(['1', '0', '2', '1']);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Cell row 1, column 1, value 0' }));
+    expect(cellsFor('Input grid')).toEqual(['0', '1', '0', '0']);
+    expect(cellsFor('Distance grid')).toEqual(['1', '0', '2', '1']);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Run input' }));
+    await waitFor(() => expect(cellsFor('Input grid')).toEqual(['1', '1', '0', '0']));
+    expect(cellsFor('Distance grid')).toEqual(['0', '0', '1', '1']);
+  });
+
+  it('links the page footer to the repository issue tracker without replacing the workspace', async () => {
+    renderApp('/problem/distance-nearest-1');
+    await screen.findByText('Return the distances.');
+    const footer = screen.getByRole('contentinfo');
+    const report = within(footer).getByRole('link', { name: /report an issue/i });
+    expect(report).toHaveAttribute('href', 'https://github.com/Prem-Duvvapu/dsa-with-ui/issues');
+    expect(report).toHaveAttribute('target', '_blank');
+  });
+});
