@@ -912,7 +912,9 @@ describe('Nearest-one distance workspace', () => {
         return Promise.resolve(ok({
           encoding: 'delta', truncated: false, resolvedInput: { grid },
           steps: [{ stepNumber: 1, activeLine: 1, keyframe: true, dsType: 'Matrix',
-            variables: {}, description: 'Return the distances.', gridState: distances }]
+            variables: {}, description: 'Return the distances.', gridState: distances },
+          { stepNumber: 2, activeLine: 1, keyframe: true, dsType: 'Matrix',
+            variables: {}, description: 'Distance grid complete.', gridState: distances }]
         }));
       }
       return Promise.resolve(notFound());
@@ -932,6 +934,17 @@ describe('Nearest-one distance workspace', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Run input' }));
     await waitFor(() => expect(cellsFor('Input grid')).toEqual(['1', '1', '0', '0']));
     expect(cellsFor('Distance grid')).toEqual(['0', '0', '1', '1']);
+  });
+
+  it('lets the focused grid own scroll keys without stepping the animation', async () => {
+    renderApp('/problem/distance-nearest-1');
+    const grid = await screen.findByRole('region', { name: 'Scroll input grid' });
+    const seek = screen.getByRole('slider', { name: 'Seek to step' });
+    expect(seek).toHaveValue('0');
+    grid.focus();
+    fireEvent.keyDown(grid, { key: 'ArrowRight', code: 'ArrowRight' });
+    fireEvent.keyDown(grid, { key: 'End', code: 'End' });
+    expect(seek).toHaveValue('0');
   });
 
   it('links the page footer to the repository issue tracker without replacing the workspace', async () => {

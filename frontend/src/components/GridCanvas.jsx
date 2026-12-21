@@ -4,6 +4,7 @@ import { Crown } from 'lucide-react';
 import { lastPayload } from '../trace/lastPayload';
 
 const NEAREST_ONE_IDS = new Set(['nearest-cell-1', 'distance-nearest-1']);
+const GRID_SCROLL_KEYS = new Set(['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End', ' ']);
 
 /**
  * 2D grid / matrix visualizer.
@@ -115,8 +116,15 @@ export function GridCompanion(props) {
 }
 
 function DistanceGrid({ title, values, showSources = false }) {
+  const keepScrollKeysLocal = (event) => {
+    // Preserve native scrolling without letting the global player consume these keys.
+    if (!event.metaKey && !event.ctrlKey && !event.altKey && GRID_SCROLL_KEYS.has(event.key)) {
+      event.stopPropagation();
+    }
+  };
   return (
-    <div className={styles.comparisonPanel} role="region" aria-label={`Scroll ${title.toLowerCase()}`} tabIndex={0}>
+    <div className={styles.comparisonPanel} role="region" aria-label={`Scroll ${title.toLowerCase()}`}
+      tabIndex={0} onKeyDown={keepScrollKeysLocal}>
       <table className={styles.comparisonTable}>
         <caption>{title}</caption>
         <tbody>
