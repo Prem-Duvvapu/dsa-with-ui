@@ -57,10 +57,16 @@
   white-space: nowrap;
 }
 
+.comparisonTable th,
 .comparisonTable td {
   min-inline-size: 1.75rem;
   block-size: 1.75rem;
   text-align: center;
+}
+
+.comparisonTable th { color: var(--bench-ink-dim); }
+
+.comparisonTable td {
   border: 1px solid var(--bench-rule);
   border-radius: 4px;
   background: var(--bench-fill);

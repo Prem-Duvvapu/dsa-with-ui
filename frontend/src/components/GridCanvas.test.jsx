@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import '@testing-library/jest-dom';
 import { describe, expect, it } from 'vitest';
 import GridCanvas, { GridCompanion } from './GridCanvas';
@@ -61,9 +61,13 @@ describe('Nearest-one distance grids', () => {
     grid[0][0] = 1;
     const gridState = grid.map((row, r) => row.map((_, c) => r + c));
     render(<GridCanvas problem={{ id }} resolvedInput={{ grid }} step={{ gridState }} />);
-    expect(screen.getByRole('table', { name: 'Input grid' })).toBeInTheDocument();
-    expect(screen.getByRole('table', { name: 'Distance grid' })).toBeInTheDocument();
-    expect(screen.getAllByRole('cell')).toHaveLength(162);
+    for (const title of ['Input grid', 'Distance grid']) {
+      const table = within(screen.getByRole('table', { name: title }));
+      expect(table.getByRole('rowheader', { name: 'Row 8' })).toHaveTextContent('8');
+      expect(table.getByRole('columnheader', { name: 'Column 0' })).toHaveTextContent('0');
+      expect(table.getByRole('columnheader', { name: 'Column 8' })).toHaveTextContent('8');
+      expect(table.getAllByRole('cell')).toHaveLength(81);
+    }
   });
 
   it('does not infer an input grid from the distances or the default for an offline trace', () => {

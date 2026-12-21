@@ -127,9 +127,16 @@ function DistanceGrid({ title, values, showSources = false }) {
       tabIndex={0} onKeyDown={keepScrollKeysLocal}>
       <table className={styles.comparisonTable}>
         <caption>{title}</caption>
+        <thead>
+          <tr>
+            <th scope="col" aria-label="Row / column">r/c</th>
+            {values[0].map((_, c) => <th key={c} scope="col" aria-label={`Column ${c}`}>{c}</th>)}
+          </tr>
+        </thead>
         <tbody>
           {values.map((row, r) => (
             <tr key={r}>
+              <th scope="row" aria-label={`Row ${r}`}>{r}</th>
               {row.map((value, c) => (
                 <td key={c} className={showSources && value === 1 ? styles.sourceCell : undefined}>{value}</td>
               ))}
