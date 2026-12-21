@@ -31,3 +31,4 @@
 .siteFooterInner { width: min(var(--width-workspace), calc(100% - 2 * var(--gutter))); margin-inline: auto; padding: 20px 0 28px; font-size: var(--type-meta); color: var(--ink-secondary); }
 .siteFooterInner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 .siteFooterNote { color: var(--ink-secondary); }
+.siteFooterLink { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }

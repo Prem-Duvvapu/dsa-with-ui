@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import '@testing-library/jest-dom';
 import { describe, expect, it } from 'vitest';
 import GridCanvas, { GridCompanion } from './GridCanvas';
@@ -52,5 +52,27 @@ describe('GridCompanion', () => {
     const steps = [{ gridState: [[1, 0], [0, 1]] }, { description: 'narration only' }];
     render(<GridCanvas problem={{ defaultGrid: [[9, 9], [9, 9]] }} steps={steps} currentStepIndex={1} currentStep={steps[1]} />);
     expect(screen.getAllByText('1')).toHaveLength(2); expect(screen.queryByText('9')).not.toBeInTheDocument();
+  });
+});
+
+describe('Nearest-one distance grids', () => {
+  it.each(['nearest-cell-1', 'distance-nearest-1'])('renders both matrices for %s even at 9 by 9', (id) => {
+    const grid = Array.from({ length: 9 }, () => Array(9).fill(0));
+    grid[0][0] = 1;
+    const gridState = grid.map((row, r) => row.map((_, c) => r + c));
+    render(<GridCanvas problem={{ id }} resolvedInput={{ grid }} step={{ gridState }} />);
+    for (const title of ['Input grid', 'Distance grid']) {
+      const table = within(screen.getByRole('table', { name: title }));
+      expect(table.getByRole('rowheader', { name: 'Row 8' })).toHaveTextContent('8');
+      expect(table.getByRole('columnheader', { name: 'Column 0' })).toHaveTextContent('0');
+      expect(table.getByRole('columnheader', { name: 'Column 8' })).toHaveTextContent('8');
+      expect(table.getAllByRole('cell')).toHaveLength(81);
+    }
+  });
+
+  it('does not infer an input grid from the distances or the default for an offline trace', () => {
+    render(<GridCanvas problem={{ id: 'nearest-cell-1', defaultGrid: [[1]] }} step={{ gridState: [[0]] }} />);
+    expect(screen.queryByRole('table', { name: 'Input grid' })).not.toBeInTheDocument();
+    expect(screen.getByText('0')).toBeInTheDocument();
   });
 });
